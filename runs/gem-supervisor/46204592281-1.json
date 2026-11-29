@@ -1,0 +1,2333 @@
+{
+  "target_id": "gem-supervisor",
+  "run_id": 46204592281,
+  "run_attempt": 1,
+  "run_url": "https://github.com/rsmp-nordic/rsmp_validator/actions/runs/46204592281",
+  "event": "schedule",
+  "completed_at": "2026-11-29T00:05:45Z",
+  "status": "passed",
+  "passed_cells": 80,
+  "total_cells": 80,
+  "cells": [
+    {
+      "core": "3.1.2",
+      "completed_at": "2026-11-29T00:04:43Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.2-sxl-1.0.10-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.2-sxl-1.0.10-run-46204592281-25-1.json",
+      "report_artifact_id": 15286688347,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.10"
+      }
+    },
+    {
+      "core": "3.1.2",
+      "completed_at": "2026-11-29T00:04:51Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.2-sxl-1.0.13-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.2-sxl-1.0.13-run-46204592281-25-1.json",
+      "report_artifact_id": 15287520246,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.13"
+      }
+    },
+    {
+      "core": "3.1.2",
+      "completed_at": "2026-11-29T00:04:24Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.2-sxl-1.0.14-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.2-sxl-1.0.14-run-46204592281-25-1.json",
+      "report_artifact_id": 15287072204,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.14"
+      }
+    },
+    {
+      "core": "3.1.2",
+      "completed_at": "2026-11-29T00:04:48Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.2-sxl-1.0.15-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.2-sxl-1.0.15-run-46204592281-25-1.json",
+      "report_artifact_id": 15286708324,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.15"
+      }
+    },
+    {
+      "core": "3.1.2",
+      "completed_at": "2026-11-29T00:04:44Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.2-sxl-1.0.7-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.2-sxl-1.0.7-run-46204592281-25-1.json",
+      "report_artifact_id": 15287012843,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.7"
+      }
+    },
+    {
+      "core": "3.1.2",
+      "completed_at": "2026-11-29T00:04:28Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.2-sxl-1.0.8-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.2-sxl-1.0.8-run-46204592281-25-1.json",
+      "report_artifact_id": 15286783023,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.8"
+      }
+    },
+    {
+      "core": "3.1.2",
+      "completed_at": "2026-11-29T00:04:49Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.2-sxl-1.0.9-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.2-sxl-1.0.9-run-46204592281-25-1.json",
+      "report_artifact_id": 15287281350,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.9"
+      }
+    },
+    {
+      "core": "3.1.2",
+      "completed_at": "2026-11-29T00:04:40Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.2-sxl-1.1.0-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.2-sxl-1.1.0-run-46204592281-25-1.json",
+      "report_artifact_id": 15286144322,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.1.0"
+      }
+    },
+    {
+      "core": "3.1.2",
+      "completed_at": "2026-11-29T00:04:40Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.2-sxl-1.2.0-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.2-sxl-1.2.0-run-46204592281-25-1.json",
+      "report_artifact_id": 15286664811,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.2.0"
+      }
+    },
+    {
+      "core": "3.1.2",
+      "completed_at": "2026-11-29T00:04:43Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.2-sxl-1.2.1-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.2-sxl-1.2.1-run-46204592281-25-1.json",
+      "report_artifact_id": 15287396000,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.2.1"
+      }
+    },
+    {
+      "core": "3.1.3",
+      "completed_at": "2026-11-29T00:05:33Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.3-sxl-1.0.10-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.3-sxl-1.0.10-run-46204592281-25-1.json",
+      "report_artifact_id": 15286938875,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.10"
+      }
+    },
+    {
+      "core": "3.1.3",
+      "completed_at": "2026-11-29T00:05:03Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.3-sxl-1.0.13-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.3-sxl-1.0.13-run-46204592281-25-1.json",
+      "report_artifact_id": 15287097180,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.13"
+      }
+    },
+    {
+      "core": "3.1.3",
+      "completed_at": "2026-11-29T00:05:10Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.3-sxl-1.0.14-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.3-sxl-1.0.14-run-46204592281-25-1.json",
+      "report_artifact_id": 15286318927,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.14"
+      }
+    },
+    {
+      "core": "3.1.3",
+      "completed_at": "2026-11-29T00:05:32Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.3-sxl-1.0.15-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.3-sxl-1.0.15-run-46204592281-25-1.json",
+      "report_artifact_id": 15287386041,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.15"
+      }
+    },
+    {
+      "core": "3.1.3",
+      "completed_at": "2026-11-29T00:05:33Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.3-sxl-1.0.7-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.3-sxl-1.0.7-run-46204592281-25-1.json",
+      "report_artifact_id": 15287535191,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.7"
+      }
+    },
+    {
+      "core": "3.1.3",
+      "completed_at": "2026-11-29T00:04:49Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.3-sxl-1.0.8-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.3-sxl-1.0.8-run-46204592281-25-1.json",
+      "report_artifact_id": 15286899094,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.8"
+      }
+    },
+    {
+      "core": "3.1.3",
+      "completed_at": "2026-11-29T00:05:05Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.3-sxl-1.0.9-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.3-sxl-1.0.9-run-46204592281-25-1.json",
+      "report_artifact_id": 15287435848,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.9"
+      }
+    },
+    {
+      "core": "3.1.3",
+      "completed_at": "2026-11-29T00:05:15Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.3-sxl-1.1.0-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.3-sxl-1.1.0-run-46204592281-25-1.json",
+      "report_artifact_id": 15286184188,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.1.0"
+      }
+    },
+    {
+      "core": "3.1.3",
+      "completed_at": "2026-11-29T00:05:08Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.3-sxl-1.2.0-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.3-sxl-1.2.0-run-46204592281-25-1.json",
+      "report_artifact_id": 15287301347,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.2.0"
+      }
+    },
+    {
+      "core": "3.1.3",
+      "completed_at": "2026-11-29T00:04:36Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.3-sxl-1.2.1-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.3-sxl-1.2.1-run-46204592281-25-1.json",
+      "report_artifact_id": 15286428783,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.2.1"
+      }
+    },
+    {
+      "core": "3.1.4",
+      "completed_at": "2026-11-29T00:04:55Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.4-sxl-1.0.10-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.4-sxl-1.0.10-run-46204592281-25-1.json",
+      "report_artifact_id": 15286229094,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.10"
+      }
+    },
+    {
+      "core": "3.1.4",
+      "completed_at": "2026-11-29T00:05:21Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.4-sxl-1.0.13-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.4-sxl-1.0.13-run-46204592281-25-1.json",
+      "report_artifact_id": 15287196732,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.13"
+      }
+    },
+    {
+      "core": "3.1.4",
+      "completed_at": "2026-11-29T00:05:28Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.4-sxl-1.0.14-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.4-sxl-1.0.14-run-46204592281-25-1.json",
+      "report_artifact_id": 15286869249,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.14"
+      }
+    },
+    {
+      "core": "3.1.4",
+      "completed_at": "2026-11-29T00:04:44Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.4-sxl-1.0.15-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.4-sxl-1.0.15-run-46204592281-25-1.json",
+      "report_artifact_id": 15287191684,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.15"
+      }
+    },
+    {
+      "core": "3.1.4",
+      "completed_at": "2026-11-29T00:04:48Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.4-sxl-1.0.7-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.4-sxl-1.0.7-run-46204592281-25-1.json",
+      "report_artifact_id": 15287530101,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.7"
+      }
+    },
+    {
+      "core": "3.1.4",
+      "completed_at": "2026-11-29T00:05:25Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.4-sxl-1.0.8-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.4-sxl-1.0.8-run-46204592281-25-1.json",
+      "report_artifact_id": 15287251440,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.8"
+      }
+    },
+    {
+      "core": "3.1.4",
+      "completed_at": "2026-11-29T00:05:01Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.4-sxl-1.0.9-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.4-sxl-1.0.9-run-46204592281-25-1.json",
+      "report_artifact_id": 15286992830,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.9"
+      }
+    },
+    {
+      "core": "3.1.4",
+      "completed_at": "2026-11-29T00:04:59Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.4-sxl-1.1.0-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.4-sxl-1.1.0-run-46204592281-25-1.json",
+      "report_artifact_id": 15287057344,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.1.0"
+      }
+    },
+    {
+      "core": "3.1.4",
+      "completed_at": "2026-11-29T00:05:23Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.4-sxl-1.2.0-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.4-sxl-1.2.0-run-46204592281-25-1.json",
+      "report_artifact_id": 15287216613,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.2.0"
+      }
+    },
+    {
+      "core": "3.1.4",
+      "completed_at": "2026-11-29T00:04:48Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.4-sxl-1.2.1-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.4-sxl-1.2.1-run-46204592281-25-1.json",
+      "report_artifact_id": 15287042376,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.2.1"
+      }
+    },
+    {
+      "core": "3.1.5",
+      "completed_at": "2026-11-29T00:05:20Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.5-sxl-1.0.10-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.5-sxl-1.0.10-run-46204592281-25-1.json",
+      "report_artifact_id": 15287286520,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.10"
+      }
+    },
+    {
+      "core": "3.1.5",
+      "completed_at": "2026-11-29T00:05:13Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.5-sxl-1.0.13-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.5-sxl-1.0.13-run-46204592281-25-1.json",
+      "report_artifact_id": 15286769712,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.13"
+      }
+    },
+    {
+      "core": "3.1.5",
+      "completed_at": "2026-11-29T00:05:13Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.5-sxl-1.0.14-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.5-sxl-1.0.14-run-46204592281-25-1.json",
+      "report_artifact_id": 15287097209,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.14"
+      }
+    },
+    {
+      "core": "3.1.5",
+      "completed_at": "2026-11-29T00:05:25Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.5-sxl-1.0.15-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.5-sxl-1.0.15-run-46204592281-25-1.json",
+      "report_artifact_id": 15287291373,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.15"
+      }
+    },
+    {
+      "core": "3.1.5",
+      "completed_at": "2026-11-29T00:05:10Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.5-sxl-1.0.7-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.5-sxl-1.0.7-run-46204592281-25-1.json",
+      "report_artifact_id": 15287122054,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.7"
+      }
+    },
+    {
+      "core": "3.1.5",
+      "completed_at": "2026-11-29T00:05:27Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.5-sxl-1.0.8-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.5-sxl-1.0.8-run-46204592281-25-1.json",
+      "report_artifact_id": 15286204171,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.8"
+      }
+    },
+    {
+      "core": "3.1.5",
+      "completed_at": "2026-11-29T00:05:18Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.5-sxl-1.0.9-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.5-sxl-1.0.9-run-46204592281-25-1.json",
+      "report_artifact_id": 15286724939,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.9"
+      }
+    },
+    {
+      "core": "3.1.5",
+      "completed_at": "2026-11-29T00:04:59Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.5-sxl-1.1.0-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.5-sxl-1.1.0-run-46204592281-25-1.json",
+      "report_artifact_id": 15286958769,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.1.0"
+      }
+    },
+    {
+      "core": "3.1.5",
+      "completed_at": "2026-11-29T00:05:05Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.5-sxl-1.2.0-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.5-sxl-1.2.0-run-46204592281-25-1.json",
+      "report_artifact_id": 15286588422,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.2.0"
+      }
+    },
+    {
+      "core": "3.1.5",
+      "completed_at": "2026-11-29T00:05:02Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.1.5-sxl-1.2.1-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.1.5-sxl-1.2.1-run-46204592281-25-1.json",
+      "report_artifact_id": 15287341211,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.2.1"
+      }
+    },
+    {
+      "core": "3.2.0",
+      "completed_at": "2026-11-29T00:05:30Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.0-sxl-1.0.10-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.0-sxl-1.0.10-run-46204592281-25-1.json",
+      "report_artifact_id": 15286899204,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.10"
+      }
+    },
+    {
+      "core": "3.2.0",
+      "completed_at": "2026-11-29T00:05:21Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.0-sxl-1.0.13-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.0-sxl-1.0.13-run-46204592281-25-1.json",
+      "report_artifact_id": 15287296447,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.13"
+      }
+    },
+    {
+      "core": "3.2.0",
+      "completed_at": "2026-11-29T00:05:00Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.0-sxl-1.0.14-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.0-sxl-1.0.14-run-46204592281-25-1.json",
+      "report_artifact_id": 15286678297,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.14"
+      }
+    },
+    {
+      "core": "3.2.0",
+      "completed_at": "2026-11-29T00:05:03Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.0-sxl-1.0.15-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.0-sxl-1.0.15-run-46204592281-25-1.json",
+      "report_artifact_id": 15286759703,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.15"
+      }
+    },
+    {
+      "core": "3.2.0",
+      "completed_at": "2026-11-29T00:05:16Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.0-sxl-1.0.7-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.0-sxl-1.0.7-run-46204592281-25-1.json",
+      "report_artifact_id": 15286943815,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.7"
+      }
+    },
+    {
+      "core": "3.2.0",
+      "completed_at": "2026-11-29T00:05:04Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.0-sxl-1.0.8-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.0-sxl-1.0.8-run-46204592281-25-1.json",
+      "report_artifact_id": 15286308976,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.8"
+      }
+    },
+    {
+      "core": "3.2.0",
+      "completed_at": "2026-11-29T00:05:21Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.0-sxl-1.0.9-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.0-sxl-1.0.9-run-46204592281-25-1.json",
+      "report_artifact_id": 15287540178,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.9"
+      }
+    },
+    {
+      "core": "3.2.0",
+      "completed_at": "2026-11-29T00:04:49Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.0-sxl-1.1.0-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.0-sxl-1.1.0-run-46204592281-25-1.json",
+      "report_artifact_id": 15287430844,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.1.0"
+      }
+    },
+    {
+      "core": "3.2.0",
+      "completed_at": "2026-11-29T00:04:44Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.0-sxl-1.2.0-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.0-sxl-1.2.0-run-46204592281-25-1.json",
+      "report_artifact_id": 15287500341,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.2.0"
+      }
+    },
+    {
+      "core": "3.2.0",
+      "completed_at": "2026-11-29T00:05:16Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.0-sxl-1.2.1-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.0-sxl-1.2.1-run-46204592281-25-1.json",
+      "report_artifact_id": 15285964630,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.2.1"
+      }
+    },
+    {
+      "core": "3.2.1",
+      "completed_at": "2026-11-29T00:05:02Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.1-sxl-1.0.10-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.1-sxl-1.0.10-run-46204592281-25-1.json",
+      "report_artifact_id": 15286909045,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.10"
+      }
+    },
+    {
+      "core": "3.2.1",
+      "completed_at": "2026-11-29T00:04:57Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.1-sxl-1.0.13-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.1-sxl-1.0.13-run-46204592281-25-1.json",
+      "report_artifact_id": 15286729880,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.13"
+      }
+    },
+    {
+      "core": "3.2.1",
+      "completed_at": "2026-11-29T00:04:51Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.1-sxl-1.0.14-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.1-sxl-1.0.14-run-46204592281-25-1.json",
+      "report_artifact_id": 15287336175,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.14"
+      }
+    },
+    {
+      "core": "3.2.1",
+      "completed_at": "2026-11-29T00:05:18Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.1-sxl-1.0.15-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.1-sxl-1.0.15-run-46204592281-25-1.json",
+      "report_artifact_id": 15287147028,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.15"
+      }
+    },
+    {
+      "core": "3.2.1",
+      "completed_at": "2026-11-29T00:05:18Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.1-sxl-1.0.7-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.1-sxl-1.0.7-run-46204592281-25-1.json",
+      "report_artifact_id": 15287525213,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.7"
+      }
+    },
+    {
+      "core": "3.2.1",
+      "completed_at": "2026-11-29T00:05:07Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.1-sxl-1.0.8-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.1-sxl-1.0.8-run-46204592281-25-1.json",
+      "report_artifact_id": 15286759710,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.8"
+      }
+    },
+    {
+      "core": "3.2.1",
+      "completed_at": "2026-11-29T00:05:19Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.1-sxl-1.0.9-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.1-sxl-1.0.9-run-46204592281-25-1.json",
+      "report_artifact_id": 15287341241,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.9"
+      }
+    },
+    {
+      "core": "3.2.1",
+      "completed_at": "2026-11-29T00:04:58Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.1-sxl-1.1.0-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.1-sxl-1.1.0-run-46204592281-25-1.json",
+      "report_artifact_id": 15286658287,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.1.0"
+      }
+    },
+    {
+      "core": "3.2.1",
+      "completed_at": "2026-11-29T00:04:48Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.1-sxl-1.2.0-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.1-sxl-1.2.0-run-46204592281-25-1.json",
+      "report_artifact_id": 15287326257,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.2.0"
+      }
+    },
+    {
+      "core": "3.2.1",
+      "completed_at": "2026-11-29T00:05:04Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.1-sxl-1.2.1-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.1-sxl-1.2.1-run-46204592281-25-1.json",
+      "report_artifact_id": 15286179141,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.2.1"
+      }
+    },
+    {
+      "core": "3.2.2",
+      "completed_at": "2026-11-29T00:04:51Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.2-sxl-1.0.10-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.2-sxl-1.0.10-run-46204592281-25-1.json",
+      "report_artifact_id": 15287037404,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.10"
+      }
+    },
+    {
+      "core": "3.2.2",
+      "completed_at": "2026-11-29T00:05:44Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.2-sxl-1.0.13-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.2-sxl-1.0.13-run-46204592281-25-1.json",
+      "report_artifact_id": 15287455789,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.13"
+      }
+    },
+    {
+      "core": "3.2.2",
+      "completed_at": "2026-11-29T00:05:44Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.2-sxl-1.0.14-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.2-sxl-1.0.14-run-46204592281-25-1.json",
+      "report_artifact_id": 15287176844,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.14"
+      }
+    },
+    {
+      "core": "3.2.2",
+      "completed_at": "2026-11-29T00:05:18Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.2-sxl-1.0.15-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.2-sxl-1.0.15-run-46204592281-25-1.json",
+      "report_artifact_id": 15287306361,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.15"
+      }
+    },
+    {
+      "core": "3.2.2",
+      "completed_at": "2026-11-29T00:05:02Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.2-sxl-1.0.7-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.2-sxl-1.0.7-run-46204592281-25-1.json",
+      "report_artifact_id": 15286982096,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.7"
+      }
+    },
+    {
+      "core": "3.2.2",
+      "completed_at": "2026-11-29T00:04:49Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.2-sxl-1.0.8-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.2-sxl-1.0.8-run-46204592281-25-1.json",
+      "report_artifact_id": 15286548584,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.8"
+      }
+    },
+    {
+      "core": "3.2.2",
+      "completed_at": "2026-11-29T00:05:17Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.2-sxl-1.0.9-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.2-sxl-1.0.9-run-46204592281-25-1.json",
+      "report_artifact_id": 15287331204,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.9"
+      }
+    },
+    {
+      "core": "3.2.2",
+      "completed_at": "2026-11-29T00:05:38Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.2-sxl-1.1.0-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.2-sxl-1.1.0-run-46204592281-25-1.json",
+      "report_artifact_id": 15287072416,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.1.0"
+      }
+    },
+    {
+      "core": "3.2.2",
+      "completed_at": "2026-11-29T00:05:36Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.2-sxl-1.2.0-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.2-sxl-1.2.0-run-46204592281-25-1.json",
+      "report_artifact_id": 15286882742,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.2.0"
+      }
+    },
+    {
+      "core": "3.2.2",
+      "completed_at": "2026-11-29T00:05:33Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.2.2-sxl-1.2.1-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.2.2-sxl-1.2.1-run-46204592281-25-1.json",
+      "report_artifact_id": 15286089226,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.2.1"
+      }
+    },
+    {
+      "core": "3.3.0",
+      "completed_at": "2026-11-29T00:05:33Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "passed"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.3.0-sxl-1.0.10-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.3.0-sxl-1.0.10-run-46204592281-25-1.json",
+      "report_artifact_id": 15286997904,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.10"
+      }
+    },
+    {
+      "core": "3.3.0",
+      "completed_at": "2026-11-29T00:05:30Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "passed"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.3.0-sxl-1.0.13-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.3.0-sxl-1.0.13-run-46204592281-25-1.json",
+      "report_artifact_id": 15287112149,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.13"
+      }
+    },
+    {
+      "core": "3.3.0",
+      "completed_at": "2026-11-29T00:05:32Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "passed"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.3.0-sxl-1.0.14-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.3.0-sxl-1.0.14-run-46204592281-25-1.json",
+      "report_artifact_id": 15287386038,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.14"
+      }
+    },
+    {
+      "core": "3.3.0",
+      "completed_at": "2026-11-29T00:05:33Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "passed"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.3.0-sxl-1.0.15-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.3.0-sxl-1.0.15-run-46204592281-25-1.json",
+      "report_artifact_id": 15287515284,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.15"
+      }
+    },
+    {
+      "core": "3.3.0",
+      "completed_at": "2026-11-29T00:05:37Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "passed"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.3.0-sxl-1.0.7-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.3.0-sxl-1.0.7-run-46204592281-25-1.json",
+      "report_artifact_id": 15287027822,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.7"
+      }
+    },
+    {
+      "core": "3.3.0",
+      "completed_at": "2026-11-29T00:05:45Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "passed"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.3.0-sxl-1.0.8-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.3.0-sxl-1.0.8-run-46204592281-25-1.json",
+      "report_artifact_id": 15286089255,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.8"
+      }
+    },
+    {
+      "core": "3.3.0",
+      "completed_at": "2026-11-29T00:05:37Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "passed"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.3.0-sxl-1.0.9-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.3.0-sxl-1.0.9-run-46204592281-25-1.json",
+      "report_artifact_id": 15287112167,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.0.9"
+      }
+    },
+    {
+      "core": "3.3.0",
+      "completed_at": "2026-11-29T00:05:32Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "passed"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.3.0-sxl-1.1.0-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.3.0-sxl-1.1.0-run-46204592281-25-1.json",
+      "report_artifact_id": 15287042501,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.1.0"
+      }
+    },
+    {
+      "core": "3.3.0",
+      "completed_at": "2026-11-29T00:05:40Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "passed"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.3.0-sxl-1.2.0-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.3.0-sxl-1.2.0-run-46204592281-25-1.json",
+      "report_artifact_id": 15286488798,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.2.0"
+      }
+    },
+    {
+      "core": "3.3.0",
+      "completed_at": "2026-11-29T00:05:36Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "passed"
+      },
+      "log_artifact": "validator-gem-supervisor-ubuntu-latest-core-3.3.0-sxl-1.2.1-run-46204592281-25-1.log",
+      "report_artifact": "compliance-gem-supervisor-ubuntu-latest-core-3.3.0-sxl-1.2.1-run-46204592281-25-1.json",
+      "report_artifact_id": 15287525255,
+      "failures": [],
+      "sxls": {
+        "tlc": "1.2.1"
+      }
+    }
+  ]
+}
