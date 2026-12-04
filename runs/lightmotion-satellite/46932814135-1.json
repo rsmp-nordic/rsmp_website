@@ -143,6 +143,122 @@
       "report_artifact": "compliance-lightmotion-satellite-core-3.1.2-run-46932814135-871-1.json",
       "report_artifact_id": 15636390682,
       "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 513,
+          "bytes": 115481,
+          "by_type": {
+            "Version": {
+              "count": 6,
+              "payload_bytes": 2016,
+              "min_payload_bytes": 336,
+              "max_payload_bytes": 336
+            },
+            "MessageAck": {
+              "count": 249,
+              "payload_bytes": 31872,
+              "min_payload_bytes": 128,
+              "max_payload_bytes": 128
+            },
+            "Watchdog": {
+              "count": 14,
+              "payload_bytes": 1582,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 30,
+              "payload_bytes": 8305,
+              "min_payload_bytes": 276,
+              "max_payload_bytes": 277
+            },
+            "Alarm": {
+              "count": 25,
+              "payload_bytes": 8303,
+              "min_payload_bytes": 329,
+              "max_payload_bytes": 334
+            },
+            "CommandResponse": {
+              "count": 69,
+              "payload_bytes": 29358,
+              "min_payload_bytes": 314,
+              "max_payload_bytes": 572
+            },
+            "StatusUpdate": {
+              "count": 61,
+              "payload_bytes": 16889,
+              "min_payload_bytes": 239,
+              "max_payload_bytes": 350
+            },
+            "StatusResponse": {
+              "count": 53,
+              "payload_bytes": 15760,
+              "min_payload_bytes": 222,
+              "max_payload_bytes": 636
+            },
+            "MessageNotAck": {
+              "count": 6,
+              "payload_bytes": 883,
+              "min_payload_bytes": 144,
+              "max_payload_bytes": 163
+            }
+          }
+        },
+        "sent": {
+          "messages": 513,
+          "bytes": 88365,
+          "by_type": {
+            "MessageAck": {
+              "count": 257,
+              "payload_bytes": 21331,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 6,
+              "payload_bytes": 948,
+              "min_payload_bytes": 158,
+              "max_payload_bytes": 158
+            },
+            "Watchdog": {
+              "count": 7,
+              "payload_bytes": 791,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusUnsubscribe": {
+              "count": 55,
+              "payload_bytes": 13970,
+              "min_payload_bytes": 173,
+              "max_payload_bytes": 3481
+            },
+            "CommandRequest": {
+              "count": 73,
+              "payload_bytes": 27068,
+              "min_payload_bytes": 143,
+              "max_payload_bytes": 514
+            },
+            "StatusSubscribe": {
+              "count": 55,
+              "payload_bytes": 11431,
+              "min_payload_bytes": 181,
+              "max_payload_bytes": 259
+            },
+            "Alarm": {
+              "count": 5,
+              "payload_bytes": 929,
+              "min_payload_bytes": 178,
+              "max_payload_bytes": 216
+            },
+            "StatusRequest": {
+              "count": 55,
+              "payload_bytes": 11384,
+              "min_payload_bytes": 166,
+              "max_payload_bytes": 404
+            }
+          }
+        }
+      },
       "sxls": {
         "tlc": "1.2.1"
       }
@@ -281,6 +397,122 @@
       "report_artifact": "compliance-lightmotion-satellite-core-3.1.3-run-46932814135-871-1.json",
       "report_artifact_id": 15635516896,
       "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 518,
+          "bytes": 116123,
+          "by_type": {
+            "Version": {
+              "count": 6,
+              "payload_bytes": 2016,
+              "min_payload_bytes": 336,
+              "max_payload_bytes": 336
+            },
+            "MessageAck": {
+              "count": 251,
+              "payload_bytes": 32128,
+              "min_payload_bytes": 128,
+              "max_payload_bytes": 128
+            },
+            "Watchdog": {
+              "count": 15,
+              "payload_bytes": 1695,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 30,
+              "payload_bytes": 7825,
+              "min_payload_bytes": 260,
+              "max_payload_bytes": 261
+            },
+            "Alarm": {
+              "count": 25,
+              "payload_bytes": 8303,
+              "min_payload_bytes": 329,
+              "max_payload_bytes": 334
+            },
+            "CommandResponse": {
+              "count": 70,
+              "payload_bytes": 29786,
+              "min_payload_bytes": 314,
+              "max_payload_bytes": 572
+            },
+            "StatusUpdate": {
+              "count": 61,
+              "payload_bytes": 16889,
+              "min_payload_bytes": 239,
+              "max_payload_bytes": 350
+            },
+            "StatusResponse": {
+              "count": 54,
+              "payload_bytes": 16080,
+              "min_payload_bytes": 223,
+              "max_payload_bytes": 656
+            },
+            "MessageNotAck": {
+              "count": 6,
+              "payload_bytes": 883,
+              "min_payload_bytes": 144,
+              "max_payload_bytes": 163
+            }
+          }
+        },
+        "sent": {
+          "messages": 519,
+          "bytes": 89272,
+          "by_type": {
+            "MessageAck": {
+              "count": 260,
+              "payload_bytes": 21580,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 6,
+              "payload_bytes": 948,
+              "min_payload_bytes": 158,
+              "max_payload_bytes": 158
+            },
+            "Watchdog": {
+              "count": 8,
+              "payload_bytes": 904,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusUnsubscribe": {
+              "count": 55,
+              "payload_bytes": 13970,
+              "min_payload_bytes": 173,
+              "max_payload_bytes": 3481
+            },
+            "CommandRequest": {
+              "count": 74,
+              "payload_bytes": 27441,
+              "min_payload_bytes": 143,
+              "max_payload_bytes": 514
+            },
+            "StatusSubscribe": {
+              "count": 55,
+              "payload_bytes": 11431,
+              "min_payload_bytes": 181,
+              "max_payload_bytes": 259
+            },
+            "Alarm": {
+              "count": 5,
+              "payload_bytes": 929,
+              "min_payload_bytes": 178,
+              "max_payload_bytes": 216
+            },
+            "StatusRequest": {
+              "count": 56,
+              "payload_bytes": 11550,
+              "min_payload_bytes": 166,
+              "max_payload_bytes": 404
+            }
+          }
+        }
+      },
       "sxls": {
         "tlc": "1.2.1"
       }
@@ -419,6 +651,122 @@
       "report_artifact": "compliance-lightmotion-satellite-core-3.1.4-run-46932814135-871-1.json",
       "report_artifact_id": 15636162157,
       "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 530,
+          "bytes": 118952,
+          "by_type": {
+            "Version": {
+              "count": 7,
+              "payload_bytes": 2352,
+              "min_payload_bytes": 336,
+              "max_payload_bytes": 336
+            },
+            "MessageAck": {
+              "count": 254,
+              "payload_bytes": 32512,
+              "min_payload_bytes": 128,
+              "max_payload_bytes": 128
+            },
+            "Watchdog": {
+              "count": 15,
+              "payload_bytes": 1695,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 31,
+              "payload_bytes": 8086,
+              "min_payload_bytes": 260,
+              "max_payload_bytes": 261
+            },
+            "Alarm": {
+              "count": 26,
+              "payload_bytes": 8636,
+              "min_payload_bytes": 329,
+              "max_payload_bytes": 334
+            },
+            "StatusUpdate": {
+              "count": 67,
+              "payload_bytes": 18392,
+              "min_payload_bytes": 239,
+              "max_payload_bytes": 350
+            },
+            "CommandResponse": {
+              "count": 70,
+              "payload_bytes": 29786,
+              "min_payload_bytes": 314,
+              "max_payload_bytes": 572
+            },
+            "StatusResponse": {
+              "count": 54,
+              "payload_bytes": 16080,
+              "min_payload_bytes": 223,
+              "max_payload_bytes": 656
+            },
+            "MessageNotAck": {
+              "count": 6,
+              "payload_bytes": 883,
+              "min_payload_bytes": 144,
+              "max_payload_bytes": 163
+            }
+          }
+        },
+        "sent": {
+          "messages": 531,
+          "bytes": 90565,
+          "by_type": {
+            "MessageAck": {
+              "count": 269,
+              "payload_bytes": 22327,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 7,
+              "payload_bytes": 1106,
+              "min_payload_bytes": 158,
+              "max_payload_bytes": 158
+            },
+            "Watchdog": {
+              "count": 8,
+              "payload_bytes": 904,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusUnsubscribe": {
+              "count": 56,
+              "payload_bytes": 14154,
+              "min_payload_bytes": 173,
+              "max_payload_bytes": 3481
+            },
+            "StatusSubscribe": {
+              "count": 56,
+              "payload_bytes": 11623,
+              "min_payload_bytes": 181,
+              "max_payload_bytes": 259
+            },
+            "CommandRequest": {
+              "count": 74,
+              "payload_bytes": 27441,
+              "min_payload_bytes": 143,
+              "max_payload_bytes": 514
+            },
+            "Alarm": {
+              "count": 5,
+              "payload_bytes": 929,
+              "min_payload_bytes": 178,
+              "max_payload_bytes": 216
+            },
+            "StatusRequest": {
+              "count": 56,
+              "payload_bytes": 11550,
+              "min_payload_bytes": 166,
+              "max_payload_bytes": 404
+            }
+          }
+        }
+      },
       "sxls": {
         "tlc": "1.2.1"
       }
@@ -557,6 +905,128 @@
       "report_artifact": "compliance-lightmotion-satellite-core-3.1.5-run-46932814135-871-1.json",
       "report_artifact_id": 15636500352,
       "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 542,
+          "bytes": 121729,
+          "by_type": {
+            "Version": {
+              "count": 7,
+              "payload_bytes": 2352,
+              "min_payload_bytes": 336,
+              "max_payload_bytes": 336
+            },
+            "MessageAck": {
+              "count": 260,
+              "payload_bytes": 33280,
+              "min_payload_bytes": 128,
+              "max_payload_bytes": 128
+            },
+            "Watchdog": {
+              "count": 16,
+              "payload_bytes": 1808,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 33,
+              "payload_bytes": 8574,
+              "min_payload_bytes": 244,
+              "max_payload_bytes": 261
+            },
+            "Alarm": {
+              "count": 26,
+              "payload_bytes": 8636,
+              "min_payload_bytes": 329,
+              "max_payload_bytes": 334
+            },
+            "StatusUpdate": {
+              "count": 68,
+              "payload_bytes": 18645,
+              "min_payload_bytes": 239,
+              "max_payload_bytes": 350
+            },
+            "CommandResponse": {
+              "count": 72,
+              "payload_bytes": 30929,
+              "min_payload_bytes": 314,
+              "max_payload_bytes": 572
+            },
+            "StatusResponse": {
+              "count": 54,
+              "payload_bytes": 16080,
+              "min_payload_bytes": 223,
+              "max_payload_bytes": 656
+            },
+            "MessageNotAck": {
+              "count": 6,
+              "payload_bytes": 883,
+              "min_payload_bytes": 144,
+              "max_payload_bytes": 163
+            }
+          }
+        },
+        "sent": {
+          "messages": 542,
+          "bytes": 93471,
+          "by_type": {
+            "MessageAck": {
+              "count": 275,
+              "payload_bytes": 22825,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 7,
+              "payload_bytes": 1106,
+              "min_payload_bytes": 158,
+              "max_payload_bytes": 158
+            },
+            "Watchdog": {
+              "count": 9,
+              "payload_bytes": 1017,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusUnsubscribe": {
+              "count": 56,
+              "payload_bytes": 14154,
+              "min_payload_bytes": 173,
+              "max_payload_bytes": 3481
+            },
+            "AggregatedStatusRequest": {
+              "count": 2,
+              "payload_bytes": 286,
+              "min_payload_bytes": 143,
+              "max_payload_bytes": 143
+            },
+            "StatusSubscribe": {
+              "count": 56,
+              "payload_bytes": 12594,
+              "min_payload_bytes": 192,
+              "max_payload_bytes": 292
+            },
+            "CommandRequest": {
+              "count": 76,
+              "payload_bytes": 28468,
+              "min_payload_bytes": 143,
+              "max_payload_bytes": 514
+            },
+            "Alarm": {
+              "count": 5,
+              "payload_bytes": 929,
+              "min_payload_bytes": 178,
+              "max_payload_bytes": 216
+            },
+            "StatusRequest": {
+              "count": 56,
+              "payload_bytes": 11550,
+              "min_payload_bytes": 166,
+              "max_payload_bytes": 404
+            }
+          }
+        }
+      },
       "sxls": {
         "tlc": "1.2.1"
       }
@@ -695,6 +1165,128 @@
       "report_artifact": "compliance-lightmotion-satellite-core-3.2.0-run-46932814135-871-1.json",
       "report_artifact_id": 15635295536,
       "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 613,
+          "bytes": 684354,
+          "by_type": {
+            "Version": {
+              "count": 8,
+              "payload_bytes": 2688,
+              "min_payload_bytes": 336,
+              "max_payload_bytes": 336
+            },
+            "MessageAck": {
+              "count": 290,
+              "payload_bytes": 37120,
+              "min_payload_bytes": 128,
+              "max_payload_bytes": 128
+            },
+            "Watchdog": {
+              "count": 17,
+              "payload_bytes": 1921,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 34,
+              "payload_bytes": 8835,
+              "min_payload_bytes": 244,
+              "max_payload_bytes": 261
+            },
+            "Alarm": {
+              "count": 27,
+              "payload_bytes": 8969,
+              "min_payload_bytes": 329,
+              "max_payload_bytes": 334
+            },
+            "StatusUpdate": {
+              "count": 91,
+              "payload_bytes": 534123,
+              "min_payload_bytes": 239,
+              "max_payload_bytes": 36806
+            },
+            "CommandResponse": {
+              "count": 83,
+              "payload_bytes": 36182,
+              "min_payload_bytes": 313,
+              "max_payload_bytes": 572
+            },
+            "StatusResponse": {
+              "count": 57,
+              "payload_bytes": 53020,
+              "min_payload_bytes": 223,
+              "max_payload_bytes": 36433
+            },
+            "MessageNotAck": {
+              "count": 6,
+              "payload_bytes": 883,
+              "min_payload_bytes": 144,
+              "max_payload_bytes": 163
+            }
+          }
+        },
+        "sent": {
+          "messages": 613,
+          "bytes": 105390,
+          "by_type": {
+            "MessageAck": {
+              "count": 316,
+              "payload_bytes": 26228,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 8,
+              "payload_bytes": 1264,
+              "min_payload_bytes": 158,
+              "max_payload_bytes": 158
+            },
+            "Watchdog": {
+              "count": 10,
+              "payload_bytes": 1130,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusUnsubscribe": {
+              "count": 63,
+              "payload_bytes": 15403,
+              "min_payload_bytes": 173,
+              "max_payload_bytes": 3481
+            },
+            "AggregatedStatusRequest": {
+              "count": 2,
+              "payload_bytes": 286,
+              "min_payload_bytes": 143,
+              "max_payload_bytes": 143
+            },
+            "StatusSubscribe": {
+              "count": 63,
+              "payload_bytes": 13977,
+              "min_payload_bytes": 192,
+              "max_payload_bytes": 292
+            },
+            "CommandRequest": {
+              "count": 87,
+              "payload_bytes": 33480,
+              "min_payload_bytes": 143,
+              "max_payload_bytes": 535
+            },
+            "Alarm": {
+              "count": 5,
+              "payload_bytes": 929,
+              "min_payload_bytes": 178,
+              "max_payload_bytes": 216
+            },
+            "StatusRequest": {
+              "count": 59,
+              "payload_bytes": 12080,
+              "min_payload_bytes": 166,
+              "max_payload_bytes": 404
+            }
+          }
+        }
+      },
       "sxls": {
         "tlc": "1.2.1"
       }
@@ -833,6 +1425,128 @@
       "report_artifact": "compliance-lightmotion-satellite-core-3.2.1-run-46932814135-871-1.json",
       "report_artifact_id": 15634941146,
       "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 613,
+          "bytes": 690295,
+          "by_type": {
+            "Version": {
+              "count": 8,
+              "payload_bytes": 2688,
+              "min_payload_bytes": 336,
+              "max_payload_bytes": 336
+            },
+            "MessageAck": {
+              "count": 290,
+              "payload_bytes": 37120,
+              "min_payload_bytes": 128,
+              "max_payload_bytes": 128
+            },
+            "Watchdog": {
+              "count": 17,
+              "payload_bytes": 1921,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 34,
+              "payload_bytes": 8835,
+              "min_payload_bytes": 244,
+              "max_payload_bytes": 261
+            },
+            "Alarm": {
+              "count": 27,
+              "payload_bytes": 8969,
+              "min_payload_bytes": 329,
+              "max_payload_bytes": 334
+            },
+            "StatusUpdate": {
+              "count": 91,
+              "payload_bytes": 539668,
+              "min_payload_bytes": 239,
+              "max_payload_bytes": 37202
+            },
+            "CommandResponse": {
+              "count": 83,
+              "payload_bytes": 36182,
+              "min_payload_bytes": 313,
+              "max_payload_bytes": 572
+            },
+            "StatusResponse": {
+              "count": 57,
+              "payload_bytes": 53416,
+              "min_payload_bytes": 223,
+              "max_payload_bytes": 36829
+            },
+            "MessageNotAck": {
+              "count": 6,
+              "payload_bytes": 883,
+              "min_payload_bytes": 144,
+              "max_payload_bytes": 163
+            }
+          }
+        },
+        "sent": {
+          "messages": 613,
+          "bytes": 105390,
+          "by_type": {
+            "MessageAck": {
+              "count": 316,
+              "payload_bytes": 26228,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 8,
+              "payload_bytes": 1264,
+              "min_payload_bytes": 158,
+              "max_payload_bytes": 158
+            },
+            "Watchdog": {
+              "count": 10,
+              "payload_bytes": 1130,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusUnsubscribe": {
+              "count": 63,
+              "payload_bytes": 15403,
+              "min_payload_bytes": 173,
+              "max_payload_bytes": 3481
+            },
+            "AggregatedStatusRequest": {
+              "count": 2,
+              "payload_bytes": 286,
+              "min_payload_bytes": 143,
+              "max_payload_bytes": 143
+            },
+            "StatusSubscribe": {
+              "count": 63,
+              "payload_bytes": 13977,
+              "min_payload_bytes": 192,
+              "max_payload_bytes": 292
+            },
+            "CommandRequest": {
+              "count": 87,
+              "payload_bytes": 33480,
+              "min_payload_bytes": 143,
+              "max_payload_bytes": 535
+            },
+            "Alarm": {
+              "count": 5,
+              "payload_bytes": 929,
+              "min_payload_bytes": 178,
+              "max_payload_bytes": 216
+            },
+            "StatusRequest": {
+              "count": 59,
+              "payload_bytes": 12080,
+              "min_payload_bytes": 166,
+              "max_payload_bytes": 404
+            }
+          }
+        }
+      },
       "sxls": {
         "tlc": "1.2.1"
       }
@@ -971,6 +1685,128 @@
       "report_artifact": "compliance-lightmotion-satellite-core-3.2.2-run-46932814135-871-1.json",
       "report_artifact_id": 15636827302,
       "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 611,
+          "bytes": 658441,
+          "by_type": {
+            "Version": {
+              "count": 8,
+              "payload_bytes": 2688,
+              "min_payload_bytes": 336,
+              "max_payload_bytes": 336
+            },
+            "MessageAck": {
+              "count": 290,
+              "payload_bytes": 37120,
+              "min_payload_bytes": 128,
+              "max_payload_bytes": 128
+            },
+            "Watchdog": {
+              "count": 17,
+              "payload_bytes": 1921,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 34,
+              "payload_bytes": 8835,
+              "min_payload_bytes": 244,
+              "max_payload_bytes": 261
+            },
+            "Alarm": {
+              "count": 27,
+              "payload_bytes": 8969,
+              "min_payload_bytes": 329,
+              "max_payload_bytes": 334
+            },
+            "StatusUpdate": {
+              "count": 89,
+              "payload_bytes": 507420,
+              "min_payload_bytes": 239,
+              "max_payload_bytes": 37598
+            },
+            "CommandResponse": {
+              "count": 83,
+              "payload_bytes": 36182,
+              "min_payload_bytes": 313,
+              "max_payload_bytes": 572
+            },
+            "StatusResponse": {
+              "count": 57,
+              "payload_bytes": 53812,
+              "min_payload_bytes": 223,
+              "max_payload_bytes": 37225
+            },
+            "MessageNotAck": {
+              "count": 6,
+              "payload_bytes": 883,
+              "min_payload_bytes": 144,
+              "max_payload_bytes": 163
+            }
+          }
+        },
+        "sent": {
+          "messages": 611,
+          "bytes": 105222,
+          "by_type": {
+            "MessageAck": {
+              "count": 314,
+              "payload_bytes": 26062,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 8,
+              "payload_bytes": 1264,
+              "min_payload_bytes": 158,
+              "max_payload_bytes": 158
+            },
+            "Watchdog": {
+              "count": 10,
+              "payload_bytes": 1130,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusUnsubscribe": {
+              "count": 63,
+              "payload_bytes": 15403,
+              "min_payload_bytes": 173,
+              "max_payload_bytes": 3481
+            },
+            "AggregatedStatusRequest": {
+              "count": 2,
+              "payload_bytes": 286,
+              "min_payload_bytes": 143,
+              "max_payload_bytes": 143
+            },
+            "StatusSubscribe": {
+              "count": 63,
+              "payload_bytes": 13977,
+              "min_payload_bytes": 192,
+              "max_payload_bytes": 292
+            },
+            "CommandRequest": {
+              "count": 87,
+              "payload_bytes": 33480,
+              "min_payload_bytes": 143,
+              "max_payload_bytes": 535
+            },
+            "Alarm": {
+              "count": 5,
+              "payload_bytes": 929,
+              "min_payload_bytes": 178,
+              "max_payload_bytes": 216
+            },
+            "StatusRequest": {
+              "count": 59,
+              "payload_bytes": 12080,
+              "min_payload_bytes": 166,
+              "max_payload_bytes": 404
+            }
+          }
+        }
+      },
       "sxls": {
         "tlc": "1.2.1"
       }
@@ -1109,9 +1945,138 @@
       "report_artifact": "compliance-lightmotion-satellite-core-3.3.0-run-46932814135-871-1.json",
       "report_artifact_id": 15636748144,
       "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 623,
+          "bytes": 746534,
+          "by_type": {
+            "Version": {
+              "count": 8,
+              "payload_bytes": 2688,
+              "min_payload_bytes": 336,
+              "max_payload_bytes": 336
+            },
+            "MessageAck": {
+              "count": 291,
+              "payload_bytes": 37248,
+              "min_payload_bytes": 128,
+              "max_payload_bytes": 128
+            },
+            "Watchdog": {
+              "count": 17,
+              "payload_bytes": 1921,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "ComponentList": {
+              "count": 8,
+              "payload_bytes": 8304,
+              "min_payload_bytes": 1038,
+              "max_payload_bytes": 1038
+            },
+            "AggregatedStatus": {
+              "count": 34,
+              "payload_bytes": 6761,
+              "min_payload_bytes": 198,
+              "max_payload_bytes": 199
+            },
+            "Alarm": {
+              "count": 27,
+              "payload_bytes": 8969,
+              "min_payload_bytes": 329,
+              "max_payload_bytes": 334
+            },
+            "StatusUpdate": {
+              "count": 92,
+              "payload_bytes": 588749,
+              "min_payload_bytes": 239,
+              "max_payload_bytes": 37994
+            },
+            "CommandResponse": {
+              "count": 83,
+              "payload_bytes": 36180,
+              "min_payload_bytes": 313,
+              "max_payload_bytes": 572
+            },
+            "StatusResponse": {
+              "count": 57,
+              "payload_bytes": 54208,
+              "min_payload_bytes": 223,
+              "max_payload_bytes": 37621
+            },
+            "MessageNotAck": {
+              "count": 6,
+              "payload_bytes": 883,
+              "min_payload_bytes": 144,
+              "max_payload_bytes": 163
+            }
+          }
+        },
+        "sent": {
+          "messages": 622,
+          "bytes": 106676,
+          "by_type": {
+            "MessageAck": {
+              "count": 325,
+              "payload_bytes": 26975,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 8,
+              "payload_bytes": 1848,
+              "min_payload_bytes": 231,
+              "max_payload_bytes": 231
+            },
+            "Watchdog": {
+              "count": 10,
+              "payload_bytes": 1130,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusUnsubscribe": {
+              "count": 63,
+              "payload_bytes": 15403,
+              "min_payload_bytes": 173,
+              "max_payload_bytes": 3481
+            },
+            "AggregatedStatusRequest": {
+              "count": 2,
+              "payload_bytes": 234,
+              "min_payload_bytes": 117,
+              "max_payload_bytes": 117
+            },
+            "StatusSubscribe": {
+              "count": 63,
+              "payload_bytes": 13977,
+              "min_payload_bytes": 192,
+              "max_payload_bytes": 292
+            },
+            "CommandRequest": {
+              "count": 87,
+              "payload_bytes": 33478,
+              "min_payload_bytes": 143,
+              "max_payload_bytes": 535
+            },
+            "Alarm": {
+              "count": 5,
+              "payload_bytes": 929,
+              "min_payload_bytes": 178,
+              "max_payload_bytes": 216
+            },
+            "StatusRequest": {
+              "count": 59,
+              "payload_bytes": 12080,
+              "min_payload_bytes": 166,
+              "max_payload_bytes": 404
+            }
+          }
+        }
+      },
       "sxls": {
         "tlc": "1.2.1"
       }
     }
-  ]
+  ],
+  "started_at": "2026-12-02T17:19:08Z"
 }

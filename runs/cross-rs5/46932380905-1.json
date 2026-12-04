@@ -143,9 +143,132 @@
       "report_artifact": "compliance-cross-rs5-core-3.2.0-run-46932380905-165-1.json",
       "report_artifact_id": 15635365468,
       "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 801,
+          "bytes": 181595,
+          "by_type": {
+            "Version": {
+              "count": 8,
+              "payload_bytes": 1560,
+              "min_payload_bytes": 195,
+              "max_payload_bytes": 195
+            },
+            "MessageAck": {
+              "count": 345,
+              "payload_bytes": 28635,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 82,
+              "payload_bytes": 9266,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 21,
+              "payload_bytes": 5680,
+              "min_payload_bytes": 270,
+              "max_payload_bytes": 271
+            },
+            "Alarm": {
+              "count": 23,
+              "payload_bytes": 9738,
+              "min_payload_bytes": 298,
+              "max_payload_bytes": 527
+            },
+            "StatusUpdate": {
+              "count": 153,
+              "payload_bytes": 41926,
+              "min_payload_bytes": 249,
+              "max_payload_bytes": 487
+            },
+            "CommandResponse": {
+              "count": 104,
+              "payload_bytes": 43625,
+              "min_payload_bytes": 294,
+              "max_payload_bytes": 553
+            },
+            "StatusResponse": {
+              "count": 58,
+              "payload_bytes": 39306,
+              "min_payload_bytes": 225,
+              "max_payload_bytes": 21776
+            },
+            "MessageNotAck": {
+              "count": 7,
+              "payload_bytes": 1058,
+              "min_payload_bytes": 129,
+              "max_payload_bytes": 171
+            }
+          }
+        },
+        "sent": {
+          "messages": 800,
+          "bytes": 131354,
+          "by_type": {
+            "MessageAck": {
+              "count": 448,
+              "payload_bytes": 37184,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 8,
+              "payload_bytes": 1248,
+              "min_payload_bytes": 156,
+              "max_payload_bytes": 156
+            },
+            "Watchdog": {
+              "count": 13,
+              "payload_bytes": 1469,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusUnsubscribe": {
+              "count": 78,
+              "payload_bytes": 18180,
+              "min_payload_bytes": 173,
+              "max_payload_bytes": 3481
+            },
+            "AggregatedStatusRequest": {
+              "count": 2,
+              "payload_bytes": 286,
+              "min_payload_bytes": 143,
+              "max_payload_bytes": 143
+            },
+            "StatusSubscribe": {
+              "count": 78,
+              "payload_bytes": 17123,
+              "min_payload_bytes": 192,
+              "max_payload_bytes": 292
+            },
+            "CommandRequest": {
+              "count": 108,
+              "payload_bytes": 41857,
+              "min_payload_bytes": 143,
+              "max_payload_bytes": 535
+            },
+            "Alarm": {
+              "count": 5,
+              "payload_bytes": 929,
+              "min_payload_bytes": 178,
+              "max_payload_bytes": 216
+            },
+            "StatusRequest": {
+              "count": 60,
+              "payload_bytes": 12278,
+              "min_payload_bytes": 166,
+              "max_payload_bytes": 404
+            }
+          }
+        }
+      },
       "sxls": {
         "tlc": "1.2.1"
       }
     }
-  ]
+  ],
+  "started_at": "2026-12-02T17:13:00Z"
 }
