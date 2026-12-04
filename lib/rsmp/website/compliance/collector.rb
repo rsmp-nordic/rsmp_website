@@ -30,7 +30,8 @@ module RSMP
         end
 
         def collect
-          previous_summary = @full ? empty_summary : @store.read_summary
+          saved_summary = @store.read_summary
+          previous_summary = @full ? empty_summary : saved_summary
           stored_runs = @full ? {} : @store.read_runs_by_target
           reports = @github.reports_since(
             since: since_for(previous_summary), known_artifact_ids: stored_artifact_ids(stored_runs)
@@ -44,7 +45,9 @@ module RSMP
             previous_summary: previous_summary,
             now: @now
           ).to_h
-          traffic = NightlyTraffic.new(summary.fetch('targets'), summary_runs).nights
+          traffic = NightlyTraffic.new(summary.fetch('targets'), summary_runs).intervals(
+            previous: published_traffic, last_collection: parse_time(saved_summary['generated_at']), as_of: @now
+          )
           write_data(summary, new_runs, traffic)
           summary
         end
@@ -157,6 +160,11 @@ module RSMP
           @store.write_summary(summary)
           runs.each { |target_id, target_runs| target_runs.each { |run| @store.write_run(target_id, run) } }
           write_website_summary(summary, traffic)
+        end
+
+        def published_traffic
+          path = File.join(@website_dir, '_data', 'compliance', 'traffic.json')
+          File.exist?(path) ? JSON.parse(File.read(path)) : []
         end
 
         def write_website_summary(summary, traffic)

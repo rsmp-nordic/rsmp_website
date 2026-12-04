@@ -1,7 +1,7 @@
-{% assign night = site.data.compliance.traffic | first %}
-{% if night %}
+{% assign period = site.data.compliance.traffic | first %}
+{% if period %}
 <div class="testhub-statistics" data-traffic-statistics>
-  <p>Night starting <time datetime="{{ night.date }}">{{ night.date }}</time></p>
+  {% include compliance_collection_period.html period=period %}
   <div class="traffic-controls" hidden>
     <fieldset>
       <legend>Tests</legend>
@@ -20,12 +20,12 @@
       </div>
     </fieldset>
   </div>
-  {% for entry in night.groups %}
+  {% for entry in period.groups %}
     {% assign role = entry[0] %}
     {% assign group = entry[1] %}
     <div data-role="{{ role }}"{% unless role == 'all' %} hidden{% endunless %}>
       {% if group.measured > 0 %}
-        <table aria-label="Testhub statistics for {{ night.date }}, {% if role == 'all' %}all tests{% else %}{{ role }} tests{% endif %}">
+        <table aria-label="Testhub statistics for {% if role == 'all' %}all tests{% else %}{{ role }} tests{% endif %}">
           <thead><tr><th scope="col">Message type</th><th scope="col">Sent</th><th scope="col">Received</th><th scope="col">Total</th></tr></thead>
           <tbody>
             {% assign types = group.by_type | sort %}
@@ -44,5 +44,5 @@
   {% endfor %}
 </div>
 {% else %}
-<p>Nightly traffic statistics will appear when the collector receives traffic counts.</p>
+<p>Traffic statistics will appear when the collector receives traffic counts.</p>
 {% endif %}

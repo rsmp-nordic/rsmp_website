@@ -49,7 +49,7 @@ The validator connects using the traffic light controller SXL.
 
 ## Testhub Statistics
 
-Sent and received are from the validator’s perspective. Site tests exercise a site or controller. Supervisor tests exercise a central system. Nights are grouped by workflow start date in Copenhagen. Payload sizes are JSON bytes before framing.
+Sent and received are from the validator’s perspective. Site tests exercise a site or controller. Supervisor tests exercise a central system. Each Core/SXL report contributes its tests and messages to the totals for the period shown. Payload sizes are JSON bytes before framing.
 
 {% include compliance_traffic.html %}
 
