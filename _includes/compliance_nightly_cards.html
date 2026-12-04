@@ -2,7 +2,6 @@
 {% if period %}
   {% assign all = period.groups.all %}
   <section class="compliance-nightly" aria-label="Collection totals">
-    {% include compliance_collection_period.html period=period %}
     <div class="compliance-nightly-cards">
       <div role="group" aria-labelledby="nightly-tests-label">
         <strong id="nightly-tests-label">Tests run</strong>
@@ -22,5 +21,6 @@
         {% endif %}
       </div>
     </div>
+    {% include compliance_collection_period.html period=period %}
   </section>
 {% endif %}

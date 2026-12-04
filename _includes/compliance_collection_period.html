@@ -4,5 +4,5 @@
   {% assign hours = seconds | divided_by: 3600.0 | round %}
   <p>Within the last {{ hours }} hours · <time datetime="{{ include.period.from }}">{{ include.period.from | date: "%-d %b %H:%M" }}</time> – <time datetime="{{ include.period.to }}">{{ include.period.to | date: "%-d %b %H:%M %Z" }}</time></p>
 {% else %}
-  <p>Night of <time datetime="{{ include.period.date }}">{{ include.period.date | date: "%-d %B %Y" }}</time></p>
+  <p><time datetime="{{ include.period.date }}">{{ include.period.date | date: "%-d %B %Y" }}</time></p>
 {% endif %}
