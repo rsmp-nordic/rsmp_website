@@ -1,9 +1,45 @@
 require_relative 'support/compliance_fixtures'
 
 describe RSMP::Website::Compliance::Collector do
-  it 'backfills traffic once and totals scheduled reports by the Copenhagen start date and tested role' do
-    at = '2026-06-17T22:30:00Z' # 00:30 on June 18 in Copenhagen
-    site = ComplianceFixtures.report(at: '2026-06-19T00:05:00Z', status: 'failed')
+  it 'uses the most recent collection at least twenty hours ago, including after repeated manual runs' do
+    first = Time.utc(2026, 6, 17, 7)
+    next_day = first + 25 * 3600
+    before = ComplianceFixtures.report(at: first.iso8601)
+    after = ComplianceFixtures.report(sxl: '1.0.15', at: next_day.iso8601)
+    late = ComplianceFixtures.report(id: 43, at: (next_day - 60).iso8601)
+    [before, after, late].each { |report| report['test_outcomes'] = { 'a' => 'passed' } }
+    source = ComplianceFixtures::Reports.new([before])
+    Dir.mktmpdir do |dir|
+      options = { github: source, website_dir: dir, data_dir: File.join(dir, 'data'), source_repo: 'example/devices' }
+      collect = lambda do |at|
+        subject.new(**options, now: at).collect
+        JSON.parse(File.read(File.join(dir, '_data/compliance/traffic.json'))).first
+      end
+
+      initial = collect.call(first)
+      expect(initial['from']).to be == (first - 24 * 3600).iso8601
+      expect(initial.dig('groups', 'all', 'tests_run')).to be == 1
+
+      source.reports = [after]
+      daily = collect.call(next_day)
+      expect(daily.values_at('from', 'to')).to be == [first.iso8601, next_day.iso8601]
+      expect(daily.dig('groups', 'all', 'tests_run')).to be == 1
+
+      source.reports = [late]
+      10.times { |minute| collect.call(next_day + (minute + 1) * 60) }
+      manual = collect.call(next_day + 600)
+      expect(manual.values_at('from', 'to')).to be == [first.iso8601, (next_day + 600).iso8601]
+      expect(manual.dig('groups', 'all', 'tests_run')).to be == 2
+
+      following = collect.call(next_day + 20 * 3600 + 60)
+      expect(following['from']).to be == (next_day + 60).iso8601
+      expect(following.dig('groups', 'all', 'tests_run')).to be == 0
+    end
+  end
+
+  it 'backfills traffic once and totals scheduled reports by completion time and tested role' do
+    at = '2026-06-16T19:00:00Z'
+    site = ComplianceFixtures.report(at: '2026-06-17T00:05:00Z', status: 'failed')
     site.merge!('report_artifact_id' => 101, 'workflow_started_at' => at)
     site['test_outcomes'] = { 'a' => 'passed', 'b' => 'failed', 'c' => 'skipped' }
     site['traffic'] = {
@@ -23,7 +59,7 @@ describe RSMP::Website::Compliance::Collector do
     source = ComplianceFixtures::Reports.new([site, supervisor, legacy, pr])
     Dir.mktmpdir do |dir|
       collector = subject.new(github: source, website_dir: dir, data_dir: File.join(dir, 'data'),
-                              source_repo: 'example/devices', now: Time.utc(2026, 6, 19))
+                              source_repo: 'example/devices', now: Time.utc(2026, 6, 17, 8))
       collector.collect
       path = File.join(dir, 'data/runs/demo/42-1.json')
       record = JSON.parse(File.read(path))
@@ -34,7 +70,7 @@ describe RSMP::Website::Compliance::Collector do
       expect(JSON.parse(File.read(path))['cells'].first.fetch('traffic')).to be == site['traffic']
       stats = File.join(dir, '_data/compliance/traffic.json')
       nights = JSON.parse(File.read(stats))
-      expect(nights.map { |night| night['date'] }).to be == ['2026-06-18']
+      expect(nights.first.values_at('from', 'to')).to be == %w[2026-06-16T08:00:00Z 2026-06-17T08:00:00Z]
       groups = nights.first.fetch('groups')
       expect(groups['all']['tests_run']).to be == nil
       expect(groups['supervisor']['tests_run']).to be == 2
@@ -51,7 +87,7 @@ describe RSMP::Website::Compliance::Collector do
       legacy['test_outcomes'] = { 'a' => 'passed', 'b' => 'passed', 'c' => 'skipped' }
       source.reports = [site, supervisor, legacy, pr]
       subject.new(github: source, website_dir: dir, data_dir: File.join(dir, 'data'),
-                  source_repo: 'example/devices', now: Time.utc(2026, 6, 19), full: true).collect
+                  source_repo: 'example/devices', now: Time.utc(2026, 6, 17, 8), full: true).collect
       all = JSON.parse(File.read(stats)).first.dig('groups', 'all')
       expect(all['tests_run']).to be == 6
       expect(all.dig('total', 'sent', 'count') + all.dig('total', 'received', 'count')).to be == 4

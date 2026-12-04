@@ -61,6 +61,27 @@ module ComplianceRenderingSpec
 end
 
 describe 'Compliance table rendering' do
+  it 'shows the same elapsed hours and exact collection window on both statistics sections' do
+    from = '2026-12-03T07:00:00Z'
+    to = '2026-12-04T08:10:00Z'
+    group = { 'reports' => 0, 'measured' => 0, 'tests_run' => 0 }
+    traffic = [{ 'from' => from, 'to' => to, 'groups' => { 'all' => group } }]
+    Dir.mktmpdir do |dir|
+      site = Jekyll::Site.new(Jekyll.configuration(
+        'config' => [], 'source' => File.expand_path('..', __dir__), 'destination' => dir, 'quiet' => true
+      ))
+      template = site.liquid_renderer.file(__FILE__).parse(
+        '{% include compliance_nightly_cards.html %}{% include compliance_traffic.html %}'
+      )
+      data = { 'site' => { 'data' => { 'compliance' => { 'traffic' => traffic } } } }
+      html = Nokogiri::HTML.fragment(template.render!(data, registers: { site: site }))
+      periods = html.css('p').select { |p| p.text.include?('Within the last 25 hours') }
+      expect(periods.size).to be == 2
+      periods.each { |p| expect(p.css('time').map { |time| time['datetime'] }).to be == [from, to] }
+      expect(html.css('[data-nightly-count]').map(&:text)).to be == %w[0 0]
+    end
+  end
+
   it 'only shows All controls and panels when they combine multiple historically tested versions' do
     [1, 2].product([1, 2]).each do |core_count, sxl_count|
       reports = [ComplianceRenderingSpec.report]

@@ -1,14 +1,13 @@
 # frozen_string_literal: true
 
 require 'time'
-require 'tzinfo'
 
 module RSMP
   module Website
     module Compliance
-      # Statistics for the last seven scheduled nights, grouped by the tested peer.
+      # Statistics for the last seven collection intervals, grouped by the tested peer.
       class NightlyTraffic
-        ZONE = TZInfo::Timezone.get('Europe/Copenhagen')
+        MINIMUM_SPAN = 20 * 60 * 60
         DIRECTIONS = %w[sent received].freeze
 
         def initialize(targets, runs_by_target)
@@ -16,39 +15,62 @@ module RSMP
           @runs_by_target = runs_by_target
         end
 
-        def nights
-          by_date = Hash.new { |hash, date| hash[date] = [] }
+        def intervals(previous:, last_collection:, as_of:)
+          # Previously published daily records have no collection boundaries.
+          windows = previous.filter_map do |entry|
+            [Time.iso8601(entry.fetch('from')), Time.iso8601(entry.fetch('to'))] if entry['from'] && entry['to']
+          end
+          finish = Time.at(as_of.to_i).utc
+          # Preserve short manual collections as candidate cutoffs, even when
+          # more than seven of them fall within the last twenty hours.
+          cutoffs = Array(previous.first&.fetch('collection_times', [])).map { |time| Time.iso8601(time) }
+          cutoffs.concat(windows.flatten).append(last_collection, finish)
+          cutoffs = cutoffs.compact.uniq.sort
+          start = cutoffs.reverse.find { |time| time <= finish - MINIMUM_SPAN } || finish - 86_400
+          windows = ([[start, finish]] + windows.reject { |from, _to| from == start }).first(7)
+
+          totals = windows.to_h { |window| [window, empty_groups] }
+          each_scheduled_report do |kind, cell, completed|
+            next if completed <= windows.last.first || completed > finish
+
+            tests = cell['test_outcomes']&.count { |_id, outcome| %w[passed failed errored].include?(outcome) }
+            totals.each do |(from, to), groups|
+              next unless from < completed && completed <= to
+
+              [groups['all'], groups[kind]].each { |group| add_report(group, cell['traffic'], tests) }
+            end
+          end
+          periods = totals.map do |(from, to), groups|
+            { 'from' => from.utc.iso8601, 'to' => to.utc.iso8601, 'groups' => groups }
+          end
+          periods.first['collection_times'] = cutoffs.select { |time| start < time && time <= finish }.map(&:iso8601)
+          periods
+        end
+
+        private
+
+        def each_scheduled_report
           @targets.each do |target|
             kind = target['kind']
             next unless %w[site supervisor].include?(kind)
 
             @runs_by_target.fetch(target.fetch('id'), []).each do |run|
-              next unless run['event'] == 'schedule' && run['started_at']
+              next unless run['event'] == 'schedule'
 
-              date = ZONE.to_local(Time.iso8601(run['started_at'])).to_date.iso8601
-              by_date[date] << [kind, run]
+              run.fetch('cells').each do |cell|
+                next if cell['status'] == 'missing'
+
+                timestamp = cell['completed_at'] || run['completed_at']
+                yield kind, cell, Time.iso8601(timestamp) if timestamp
+              end
             end
-          end
-          by_date.keys.sort.reverse.first(7).map do |date|
-            { 'date' => date, 'groups' => summarize(by_date.fetch(date)) }
           end
         end
 
-        private
-
-        def summarize(runs)
-          groups = %w[all site supervisor].to_h do |kind|
+        def empty_groups
+          %w[all site supervisor].to_h do |kind|
             [kind, { 'reports' => 0, 'measured' => 0, 'tests_run' => 0, 'by_type' => {}, 'total' => {} }]
           end
-          runs.each do |kind, run|
-            run.fetch('cells').each do |cell|
-              next if cell['status'] == 'missing'
-
-              tests_run = cell['test_outcomes']&.count { |_id, outcome| %w[passed failed errored].include?(outcome) }
-              [groups['all'], groups[kind]].each { |group| add_report(group, cell['traffic'], tests_run) }
-            end
-          end
-          groups
         end
 
         def add_report(group, traffic, tests_run)
