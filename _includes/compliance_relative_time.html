@@ -1,23 +1,29 @@
 <script>
-  document.querySelectorAll('time[data-relative-time]').forEach(function(element) {
-    var date = new Date(element.dateTime);
-    if (Number.isNaN(date.getTime())) return;
+(function () {
+  const now = Date.now();
+  const day = 24 * 60 * 60 * 1000;
+  const formatter = new Intl.RelativeTimeFormat('en', { numeric: 'always' });
 
-    var relativeSeconds = Math.round((date.getTime() - Date.now()) / 1000);
-    var relativeUnits = [
-      ['year', 31536000],
-      ['month', 2592000],
-      ['week', 604800],
-      ['day', 86400],
-      ['hour', 3600],
-      ['minute', 60],
-      ['second', 1]
-    ];
-    var formatter = new Intl.RelativeTimeFormat('en', { numeric: 'auto' });
-    var unit = relativeUnits.find(function(candidate) {
-      return Math.abs(relativeSeconds) >= candidate[1] || candidate[0] == 'second';
-    });
+  document.querySelectorAll('time[data-relative-time]').forEach(function (element) {
+    const timestamp = Date.parse(element.dateTime);
+    if (Number.isNaN(timestamp)) return;
 
-    element.textContent = formatter.format(Math.round(relativeSeconds / unit[1]), unit[0]);
+    const days = Math.abs(now - timestamp) / day;
+    let unit = 'day';
+    let amount = days;
+    if (days >= 365) {
+      unit = 'year';
+      amount = days / 365;
+    } else if (days >= 60) {
+      unit = 'month';
+      amount = days / 30;
+    } else if (days > 30) {
+      unit = 'week';
+      amount = days / 7;
+    }
+
+    const wholeUnits = Math.floor(amount);
+    element.textContent = formatter.format(timestamp <= now ? -wholeUnits : wholeUnits, unit);
   });
+})();
 </script>

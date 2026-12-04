@@ -21,3 +21,14 @@ collected pairs. Records without artifact IDs are downloaded again when they
 fall within the collection window, then saved with their IDs. Failed downloads
 are not cached. The collector's `--full` option ignores existing records and
 downloads reports again within the configured lookback window.
+
+The Testhub Statistics table shows the latest collected scheduled night,
+using the workflow start date in Europe/Copenhagen.
+The nightly cards count executed tests from individual passed, failed, and
+errored outcomes and sum messages sent and received by the validator. Each
+card shows a total when all collected reports for that night provide its data.
+The collector persists each report's traffic in its matrix cell and publishes
+per-type counts and JSON payload bytes in `_data/compliance/traffic.json`.
+A null traffic field means the artifact was checked and supplied no counters.
+Older cached artifacts in the collection window are read once to backfill it.
+Average payload is summed payload bytes divided by summed message count.

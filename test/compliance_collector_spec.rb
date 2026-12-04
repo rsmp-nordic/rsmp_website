@@ -279,6 +279,7 @@ describe RSMP::Website::Compliance::TargetVersions do
       expect(version['last_status']).to be == 'failed'
       expect(version.dig('latest_run', 'run_id')).to be == 3
       expect(version.dig('latest_passing_run', 'run_id')).to be == 2
+      expect(version.dig('latest_failing_run', 'run_id')).to be == 3
     end
   end
 
@@ -290,6 +291,15 @@ describe RSMP::Website::Compliance::TargetVersions do
     older = ComplianceCollectorSpec.stored_run(1, 'passed', '2026-06-15T00:00:00Z')
 
     expect(subject.new(previous: previous, runs: [older]).to_a).to be == previous
+  end
+
+  it 'retains a failure from a legacy pair summary after a subsequent pass' do
+    fail_run = ComplianceCollectorSpec.stored_run(1, 'failed', '2026-06-15T00:00:00Z')
+    pass_run = ComplianceCollectorSpec.stored_run(2, 'passed', '2026-06-16T00:00:00Z')
+    legacy = subject.new(previous: [], runs: [fail_run]).to_a.first.except('latest_failing_run')
+    pair = subject.new(previous: [legacy], runs: [pass_run]).to_a.first
+    expect(pair.dig('latest_failing_run', 'run_id')).to be == 1
+    expect(pair.dig('latest_passing_run', 'run_id')).to be == 2
   end
 
   it 'prefers the higher run attempt when completion timestamps match' do

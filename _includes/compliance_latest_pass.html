@@ -13,4 +13,6 @@
   {% if passing_tests != nil %}
     <br><span class="compliance-passed-tests">{{ passing_tests }} test{% unless passing_tests == 1 %}s{% endunless %} passed</span>
   {% endif %}
+{% else %}
+  -
 {% endif %}

@@ -1,0 +1,26 @@
+{% assign night = site.data.compliance.traffic | first %}
+{% if night %}
+  {% assign all = night.groups.all %}
+  <section class="compliance-nightly" aria-label="Nightly totals">
+    <p>Night of <time datetime="{{ night.date }}">{{ night.date | date: "%-d %B %Y" }}</time></p>
+    <div class="compliance-nightly-cards">
+      <div role="group" aria-labelledby="nightly-tests-label">
+        <strong id="nightly-tests-label">Tests run</strong>
+        {% if all.reports > 0 and all.tests_run != nil %}
+          <data data-nightly-count value="{{ all.tests_run }}">{{ all.tests_run }}</data>
+        {% else %}
+          <span>Total unavailable</span>
+        {% endif %}
+      </div>
+      <div role="group" aria-labelledby="nightly-messages-label">
+        <strong id="nightly-messages-label">Messages exchanged</strong>
+        {% if all.reports > 0 and all.measured == all.reports %}
+          {% assign messages = all.total.sent.count | default: 0 | plus: all.total.received.count %}
+          <data data-nightly-count value="{{ messages }}">{{ messages }}</data>
+        {% else %}
+          <span>Total unavailable</span>
+        {% endif %}
+      </div>
+    </div>
+  </section>
+{% endif %}

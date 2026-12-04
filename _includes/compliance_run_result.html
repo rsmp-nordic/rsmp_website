@@ -1,5 +1,4 @@
 {% assign run = include.run %}
-{% assign missing_text = include.missing_text | default: "Not run" %}
 
 {% if run %}
   {% include compliance_run_date.html time=run.completed_at url=run.run_url %}
@@ -27,5 +26,5 @@
     Passed
   {% endif %}
 {% else %}
-  {{ missing_text }}
+  -
 {% endif %}

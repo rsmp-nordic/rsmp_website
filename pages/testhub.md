@@ -6,6 +6,9 @@ parent: Documentation
 ---
 
 # RSMP Test Hub
+
+![A test instrument exchanges signals with a traffic light and controller.]({% link assets/images/test-hub.png %})
+
 The RSMP Test Hub is used for continuous validation of RSMP compliance of equipment and systems. Results can optionally be published at the [compliance page]({% link pages/compliance.md %}).
 
 You should not test device/system located on street or in production, because testing will send commands, raise alarms, etc. which can interfere with normal operation and cause unsafe situation.

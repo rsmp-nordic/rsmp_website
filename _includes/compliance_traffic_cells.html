@@ -1,0 +1,7 @@
+{%- assign sent = include.row.sent -%}
+{%- assign received = include.row.received -%}
+{%- assign count = sent.count | default: 0 | plus: received.count -%}
+{%- assign bytes = sent.payload_bytes | default: 0 | plus: received.payload_bytes -%}
+<td data-count="{{ sent.count | default: 0 }}" data-bytes="{{ sent.payload_bytes | default: 0 }}">{{ sent.count | default: 0 }}</td>
+<td data-count="{{ received.count | default: 0 }}" data-bytes="{{ received.payload_bytes | default: 0 }}">{{ received.count | default: 0 }}</td>
+<td data-count="{{ count }}" data-bytes="{{ bytes }}">{{ count }}</td>

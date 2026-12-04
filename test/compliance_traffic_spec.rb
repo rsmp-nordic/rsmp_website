@@ -1,0 +1,60 @@
+require_relative 'support/compliance_fixtures'
+
+describe RSMP::Website::Compliance::Collector do
+  it 'backfills traffic once and totals scheduled reports by the Copenhagen start date and tested role' do
+    at = '2026-06-17T22:30:00Z' # 00:30 on June 18 in Copenhagen
+    site = ComplianceFixtures.report(at: '2026-06-19T00:05:00Z', status: 'failed')
+    site.merge!('report_artifact_id' => 101, 'workflow_started_at' => at)
+    site['test_outcomes'] = { 'a' => 'passed', 'b' => 'failed', 'c' => 'skipped' }
+    site['traffic'] = {
+      'sent' => { 'by_type' => { 'Version' => { 'count' => 2, 'payload_bytes' => 400 } } },
+      'received' => { 'by_type' => {} }
+    }
+    supervisor = ComplianceFixtures.report(id: 43).merge('report_artifact_id' => 102, 'workflow_started_at' => at)
+    supervisor['target'] = { 'id' => 'central', 'kind' => 'supervisor', 'name' => 'Central' }
+    supervisor['test_outcomes'] = { 'a' => 'passed', 'b' => 'errored', 'c' => 'skipped' }
+    supervisor['traffic'] = {
+      'sent' => { 'by_type' => { 'Version' => { 'count' => 1, 'payload_bytes' => 50 } } },
+      'received' => { 'by_type' => { 'Version' => { 'count' => 1, 'payload_bytes' => 150 } } }
+    }
+    legacy = ComplianceFixtures.report(id: 44).merge('report_artifact_id' => 103, 'workflow_started_at' => at)
+    pr = site.merge('run' => site['run'].merge('id' => 45), 'workflow' => { 'event' => 'pull_request' },
+                    'report_artifact_id' => 104)
+    source = ComplianceFixtures::Reports.new([site, supervisor, legacy, pr])
+    Dir.mktmpdir do |dir|
+      collector = subject.new(github: source, website_dir: dir, data_dir: File.join(dir, 'data'),
+                              source_repo: 'example/devices', now: Time.utc(2026, 6, 19))
+      collector.collect
+      path = File.join(dir, 'data/runs/demo/42-1.json')
+      record = JSON.parse(File.read(path))
+      record['cells'].first.delete('traffic') # existing cache written by the previous collector
+      File.write(path, JSON.generate(record))
+
+      collector.collect
+      expect(JSON.parse(File.read(path))['cells'].first.fetch('traffic')).to be == site['traffic']
+      stats = File.join(dir, '_data/compliance/traffic.json')
+      nights = JSON.parse(File.read(stats))
+      expect(nights.map { |night| night['date'] }).to be == ['2026-06-18']
+      groups = nights.first.fetch('groups')
+      expect(groups['all']['tests_run']).to be == nil
+      expect(groups['supervisor']['tests_run']).to be == 2
+      expect(groups['all'].slice('reports', 'measured')).to be == { 'reports' => 3, 'measured' => 2 }
+      expect(groups.dig('site', 'total', 'sent')).to be == { 'count' => 2, 'payload_bytes' => 400 }
+      expect(groups.dig('supervisor', 'total', 'received')).to be == { 'count' => 1, 'payload_bytes' => 150 }
+      expect(groups.dig('all', 'by_type', 'Version')).to be == {
+        'sent' => { 'count' => 3, 'payload_bytes' => 450 }, 'received' => { 'count' => 1, 'payload_bytes' => 150 }
+      }
+      source.reports = []
+      collector.collect
+      expect(JSON.parse(File.read(stats))).to be == nights
+
+      legacy['test_outcomes'] = { 'a' => 'passed', 'b' => 'passed', 'c' => 'skipped' }
+      source.reports = [site, supervisor, legacy, pr]
+      subject.new(github: source, website_dir: dir, data_dir: File.join(dir, 'data'),
+                  source_repo: 'example/devices', now: Time.utc(2026, 6, 19), full: true).collect
+      all = JSON.parse(File.read(stats)).first.dig('groups', 'all')
+      expect(all['tests_run']).to be == 6
+      expect(all.dig('total', 'sent', 'count') + all.dig('total', 'received', 'count')).to be == 4
+    end
+  end
+end

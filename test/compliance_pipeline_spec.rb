@@ -22,8 +22,8 @@ describe RSMP::Website::Compliance::GitHubClient do
     reports = client.reports_since(since: Time.utc(2026, 6, 17))
     expect(reports).to be == [
       first.merge('workflow' => first['workflow'].merge('name' => 'Device tests', 'file' => 'device.yaml'),
-                  'report_artifact_id' => 101),
-      second.merge('report_artifact_id' => 103)
+                  'report_artifact_id' => 101, 'workflow_started_at' => '2026-06-01T00:00:00Z'),
+      second.merge('report_artifact_id' => 103, 'workflow_started_at' => '2026-06-01T00:00:00Z')
     ]
     expect(client.requests.size).to be == 6
     storage_request = client.requests.find { |request| request.uri.host == 'artifacts.example.test' }

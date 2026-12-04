@@ -1,0 +1,50 @@
+{% assign version = include.version %}
+{% assign recent_pairs = 0 %}
+{% assign pairs_with_pass = 0 %}
+{% assign latest_passes = 0 %}
+{% assign latest_pass = nil %}
+{% assign symbol = '' %}
+{% assign status_explanation = 'No results within the last 30 days.' %}
+
+{% if version or include.all_pairs %}
+  {% for pair in include.target.versions %}
+    {% assign matches_version = include.all_pairs %}
+    {% if version.core %}
+      {% if pair.core == version.core %}
+        {% assign matches_version = true %}
+      {% endif %}
+    {% elsif version and pair.sxls[version.name] == version.version %}
+      {% assign matches_version = true %}
+    {% endif %}
+    {% if matches_version and pair.last_30_days.total_runs > 0 %}
+      {% assign recent_pairs = recent_pairs | plus: 1 %}
+      {% if pair.latest_passing_run %}
+        {% if latest_pass == nil or pair.latest_passing_run.completed_at > latest_pass.completed_at %}
+          {% assign latest_pass = pair.latest_passing_run %}
+        {% endif %}
+      {% endif %}
+      {% if pair.last_30_days.passed_runs > 0 %}
+        {% assign pairs_with_pass = pairs_with_pass | plus: 1 %}
+      {% endif %}
+      {% if pair.last_status == 'passed' %}
+        {% assign latest_passes = latest_passes | plus: 1 %}
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+
+{% if recent_pairs > 0 and pairs_with_pass == recent_pairs %}
+  {% assign symbol = '√' %}
+  {% assign status_explanation = 'Every recently tested pair’s latest result passed.' %}
+  {% assign pass_label = 'Latest results passed for all recently tested pairings. Latest passing pair:' %}
+  {% unless latest_passes == recent_pairs %}
+    {% assign symbol = '(√)' %}
+    {% assign status_explanation = 'Every recently tested pair passed within 30 days, but some latest results failed.' %}
+    {% assign pass_label = 'All recently tested pairings passed within 30 days; some latest results failed. Latest passing pair:' %}
+  {% endunless %}
+{% elsif recent_pairs > 0 %}
+  {% assign symbol = '×' %}
+  {% assign status_explanation = 'At least one recently tested pair has no passing result within 30 days.' %}
+{% elsif version.latest_run or include.all_pairs and include.target.versions.size > 0 %}
+  {% assign symbol = '—' %}
+{% endif %}

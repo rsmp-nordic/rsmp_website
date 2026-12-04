@@ -23,13 +23,12 @@
       {% if device_sxls.size > 1 %}
       <tfoot><tr><th scope="row" title="Combined result across SXL versions">All</th>
         {% for device_core in device_cores %}<td class="compliance-overall">{% include compliance_axis_cell.html target=include.target anchor=include.anchor version=device_core %}</td>{% endfor %}
-        {% if device_cores.size > 1 %}<td></td>{% endif %}
+        {% if device_cores.size > 1 %}<td class="compliance-overall">{% include compliance_axis_cell.html target=include.target anchor=include.anchor all_pairs=true %}</td>{% endif %}
       </tr></tfoot>
       {% endif %}
     </table>
   </div>
   <div class="compliance-details" data-compliance-panel>
-    <p data-compliance-prompt>Select a cell above to view results.</p>
     <button type="button" class="compliance-close" data-compliance-close aria-label="Close details" title="Close details" hidden><span aria-hidden="true">×</span></button>
     {% for device_core in device_cores %}
       {% for device_sxl in device_sxls %}
@@ -38,6 +37,21 @@
       {% if device_sxls.size > 1 %}{% include compliance_axis_details.html target=include.target anchor=include.anchor version=device_core %}{% endif %}
     {% endfor %}
     {% if device_cores.size > 1 %}{% for device_sxl in device_sxls %}{% include compliance_axis_details.html target=include.target anchor=include.anchor version=device_sxl %}{% endfor %}{% endif %}
+    {% if device_cores.size > 1 and device_sxls.size > 1 %}
+      {% include compliance_combined_status.html target=include.target all_pairs=true %}
+      {% assign overall_id = include.anchor | append: '-overall-all' %}
+      <section id="{{ overall_id }}" class="compliance-detail compliance-axis-details" tabindex="-1" aria-labelledby="{{ overall_id }}-title">
+        <h5 id="{{ overall_id }}-title">All Core and SXL versions</h5>
+        <dl class="compliance-detail-stats">
+          <div><dt>Pairs tested in 30 days</dt><dd>{{ recent_pairs }}</dd></div>
+          <div><dt>Pairs whose latest result passed</dt><dd>{{ latest_passes }}</dd></div>
+          <div><dt>Pairs that passed within 30 days</dt><dd>{{ pairs_with_pass }}</dd></div>
+        </dl>
+        <dl class="compliance-detail-stats">
+          {% include compliance_latest_outcomes.html record=include.target %}
+        </dl>
+      </section>
+    {% endif %}
   </div>
 </div>
 {% else %}
