@@ -64,7 +64,7 @@ jobs:
           cd rsmp_website
           git config user.name "GitHub Action"
           git config user.email "actions@github.com"
-          git add _data/compliance/summary.json
+          git add _data/compliance/summary.json _data/compliance/traffic.json
           if git diff --cached --quiet; then
             echo "No website summary changes"
             exit 0

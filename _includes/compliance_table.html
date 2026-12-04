@@ -108,12 +108,12 @@
 
 {% for target in targets %}
 {% assign target_anchor = target.id | default: target.name | slugify | prepend: 'compliance-' %}
-<h4 id="{{ target_anchor }}" class="compliance-device-heading">
+<h3 id="{{ target_anchor }}" class="compliance-device-heading">
   {{ target.name }}
   {% if target.product_url %}
     <a class="compliance-product-link" href="{{ target.product_url }}" title="Product page" aria-label="Product page for {{ target.name }}">↗</a>
   {% endif %}
-</h4>
+</h3>
 
 {% include compliance_device_matrix.html target=target anchor=target_anchor %}
 {% endfor %}

@@ -21,7 +21,9 @@ module RSMP
             normalized = normalize_version(version)
             # Rebuild records represented by stored runs, including timestamps
             # previously inherited from the whole workflow.
-            %w[latest_run latest_passing_run].each do |field|
+            latest = normalized['latest_run']
+            normalized['latest_failing_run'] ||= latest if latest && latest['status'] == 'failed'
+            %w[latest_run latest_passing_run latest_failing_run].each do |field|
               record = normalized[field]
               key = [record&.values_at('run_id', 'run_attempt'), version_key(normalized)]
               normalized[field] = nil if record&.fetch('status', nil) == 'missing' || observed_records.key?(key)
@@ -30,7 +32,7 @@ module RSMP
           end
           @runs.each { |run| merge_run_versions(merged, run) }
           merged.each_value do |version|
-            version['latest_run'] ||= version['latest_passing_run']
+            version['latest_run'] ||= latest_record(version.values_at('latest_passing_run', 'latest_failing_run'))
             version['last_status'] = version.dig('latest_run', 'status')
           end
           merged.reject! { |_key, version| version['latest_run'].nil? }
@@ -60,14 +62,15 @@ module RSMP
           version_fields(cell).merge(
             'last_status' => latest['status'],
             'latest_run' => latest,
-            'latest_passing_run' => latest_passing_run(previous, candidate)
+            'latest_passing_run' => latest_with_status(previous, candidate, 'latest_passing_run', 'passed'),
+            'latest_failing_run' => latest_with_status(previous, candidate, 'latest_failing_run', 'failed')
           )
         end
 
-        def latest_passing_run(previous, candidate)
+        def latest_with_status(previous, candidate, field, status)
           latest_record([
-            previous&.fetch('latest_passing_run', nil),
-            candidate['status'] == 'passed' ? candidate : nil
+            previous&.fetch(field, nil),
+            candidate['status'] == status ? candidate : nil
           ])
         end
 

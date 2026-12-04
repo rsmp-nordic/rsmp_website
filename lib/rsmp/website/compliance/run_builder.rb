@@ -32,6 +32,7 @@ module RSMP
             'run_attempt' => run_key.last,
             'run_url' => first_value(cells, 'run', 'url'),
             'event' => first_value(cells, 'workflow', 'event'),
+            'started_at' => first_value(cells, 'workflow_started_at'),
             'completed_at' => completed_at(cells),
             'status' => run_status(normalized_cells),
             'passed_cells' => normalized_cells.count { |cell| cell['status'] == 'passed' },
@@ -79,6 +80,7 @@ module RSMP
             'report_artifact_id' => report['report_artifact_id'],
             'failures' => Array(report['failures']).first(10)
           }.compact
+          summary['traffic'] = report['traffic']
           sxls = report_sxls(report)
           summary['sxls'] = sxls unless sxls.empty?
           summary

@@ -50,6 +50,10 @@ module ComplianceRenderingSpec
       end
   end
 
+  def outcome(panel, label)
+    panel.css('dt').find { |term| term.text == label }.next_element
+  end
+
   def axis_panel(document, version)
     id = detail_cell(document, version)['aria-controls']
     document.at_css("section[id='#{id}']")
@@ -75,12 +79,45 @@ describe 'Compliance table rendering' do
         expect(row.element_children.size).to be == columns
       end
       totals = (core_count > 1 ? sxl_count : 0) + (sxl_count > 1 ? core_count : 0)
+      totals += 1 if core_count > 1 && sxl_count > 1
       expect(device.css('.compliance-axis-cell').size).to be == totals
       expect(device.css('.compliance-axis-details').size).to be == totals
       device.css('[data-compliance-select]').each do |link|
         expect(device.css("section[id='#{link['aria-controls']}']").size).to be == 1
       end
       expect(device.at_css('.compliance-matrix-help').text.include?('All')).to be == (totals > 0)
+    end
+  end
+
+  it 'combines distinct recently tested pairs in the All by All cell for sites and supervisors' do
+    old = '2026-05-01T00:00:00Z'
+    base = ComplianceRenderingSpec.report
+    other = ComplianceRenderingSpec.report(core: '3.3.0', sxl: '1.0.15', id: 43, at: '2026-06-17T01:00:00Z')
+    failure = ComplianceRenderingSpec.report(core: '3.3.0', sxl: '1.0.15', id: 44,
+                                             at: '2026-06-18T00:00:00Z', status: 'failed')
+    [
+      [[base, other.merge('generated_at' => old)], '√', %w[1 1 1]],
+      [[base, other, failure], '(√)', %w[2 1 2]],
+      [[base, failure], '×', %w[2 1 1]],
+      [[base.merge('generated_at' => old), other.merge('generated_at' => '2026-05-02T00:00:00Z')], '—', %w[0 0 0]]
+    ].each do |reports, mark, counts|
+      %w[site supervisor].each do |kind|
+        target = ComplianceRenderingSpec.target(reports).merge('kind' => kind)
+        document = ComplianceRenderingSpec.render(target)
+        link = document.at_css('tfoot td:last-child [data-version="all"]')
+        expect(link.text.strip).to be == mark
+        panel = document.at_css("section[id='#{link['aria-controls']}']")
+        expect(panel.css('dl:first-of-type dd').map(&:text)).to be == counts
+        %w[passed failed].zip(['Latest Pass', 'Latest Fail']).each do |status, label|
+          latest = reports.select { |r| r.dig('summary', 'status') == status }.max_by { |r| [r['generated_at'], r.dig('run', 'id')] }
+          value = ComplianceRenderingSpec.outcome(panel, label)
+          if latest
+            expect(value.at_css('a')['href']).to be == latest.dig('run', 'url')
+          else
+            expect(value.text.strip).to be == '-'
+          end
+        end
+      end
     end
   end
 
@@ -95,11 +132,11 @@ describe 'Compliance table rendering' do
       report['summary'].merge!(counts)
       document = ComplianceRenderingSpec.render(ComplianceRenderingSpec.target([report]))
       pair_detail = document.at_css('.compliance-pair-detail')
-      latest_pass = pair_detail.at_css('.compliance-detail-stats > div:last-child dd')
+      latest_pass = ComplianceRenderingSpec.outcome(pair_detail, 'Latest Pass')
       expect(latest_pass.at_css('.compliance-passed-tests')&.text).to be == expected
       expect(latest_pass.at_css('time')['datetime']).to be == report['generated_at']
       document.css('.compliance-axis-details').each do |row|
-        expect(row.css('dd')[2].at_css('.compliance-passed-tests')&.text).to be == expected
+        expect(ComplianceRenderingSpec.outcome(row, 'Latest Pass').at_css('.compliance-passed-tests')&.text).to be == expected
       end
       expect(document.css('[data-compliance-panel]').text.include?('%')).to be == false
       expect(document.css('.compliance-detail > p').size).to be == 0
@@ -123,7 +160,7 @@ describe 'Compliance table rendering' do
     expect(rows.map { |row| row.at_css('th').text.strip }).to be == ['TLC 1.0.7', 'TLC 1.0.15', 'TLC 1.2.0', 'TLC 1.2.1']
     expect(rows.map { |row| row.css('td a').map { |cell| cell.text.strip } })
       .to be == [['—', '', '—'], ['×', '', '×'], ['(√)', '', '(√)'], ['√', '√', '√']]
-    expect(matrix.css('tfoot td a').map { |cell| cell.text.strip }).to be == ['×', '√']
+    expect(matrix.css('tfoot td a').map { |cell| cell.text.strip }).to be == ['×', '√', '×']
 
     {
       'core-3-2-2-tlc-1-0-7' => 'No results within the last 30 days.',
@@ -140,11 +177,11 @@ describe 'Compliance table rendering' do
       expect(detail.at_css('.compliance-status-explanation')).to be == nil
     end
     stale = device.at_css('#compliance-demo-core-3-2-2-tlc-1-0-7')
-    expect(stale.css('time').map { |time| time['datetime'] }).to be == ['2026-05-01T00:00:00Z'] * 2
+    expect(stale.css('time').map { |time| time['datetime'] }).to be == ['2026-05-01T00:00:00Z']
     grace = device.at_css('#compliance-demo-core-3-2-2-tlc-1-2-0')
     expect(grace.at_css('dd').text.gsub(/\s+/, ' ').strip).to be == '1/2 runs passed'
     expect(grace.css('time').map { |time| time['datetime'] })
-      .to be == ['2026-06-17T00:00:00Z', '2026-06-16T00:00:00Z']
+      .to be == ['2026-06-16T00:00:00Z', '2026-06-17T00:00:00Z']
     device.css('[data-compliance-select]').each do |link|
       expect(device.css("section[id='#{link['data-compliance-select']}']").size).to be == 1
     end
@@ -169,7 +206,7 @@ describe 'Compliance table rendering' do
     detail = document.at_css('#compliance-demo-overall-core-3-2-2')
     expect(detail.at_css('h5').text).to be == 'Overall Core 3.2.2'
     document.css('.compliance-detail').each do |panel|
-      expect(panel.css('dt').map(&:text)).to be == ['30 Days', 'Latest Run', 'Latest Pass']
+      expect(panel.css('dt').map(&:text)).to be == ['30 Days', 'Latest Pass', 'Latest Fail']
       expect(panel.css('table, ul, [data-compliance-select]').size).to be == 0
     end
   end
@@ -233,41 +270,28 @@ describe 'Compliance table rendering' do
     end
   end
 
-  it 'shows passing tests out of tests that ran, excluding skips but including errors' do
-    [
-      [{ 'test_count' => 50, 'passed_count' => 34, 'skipped_count' => 4,
-         'failed_count' => 11, 'errored_count' => 1, 'status' => 'failed' }, '34/46 tests passed'],
-      [{ 'test_count' => 133, 'skipped_count' => 0, 'failed_count' => 1, 'errored_count' => 0 }, '132/133 tests passed'],
-      [{ 'test_count' => 133, 'passed_count' => 118, 'skipped_count' => 14,
-         'failed_count' => 1, 'errored_count' => 0 }, '118/119 tests passed'],
-      [{ 'test_count' => 133, 'passed_count' => 0, 'skipped_count' => 132,
-         'failed_count' => 0, 'errored_count' => 1 }, '0/1 tests passed'],
-      [{ 'test_count' => 133, 'passed_count' => 133, 'failed_count' => 0, 'errored_count' => 0 }, 'All 133 tests passed'],
-      [{ 'test_count' => 130, 'passed_count' => 120, 'skipped_count' => 10 }, 'All 120 tests passed'],
-      [{ 'test_count' => 130, 'skipped_count' => 10 }, 'All 120 tests passed'],
-      [{ 'test_count' => 130, 'passed_count' => 0, 'skipped_count' => 130 }, 'No tests ran'],
-      [{ 'test_count' => 144, 'failed_count' => 28, 'status' => 'failed' }, ''],
-      [{ 'test_count' => 144, 'failed_count' => 0, 'status' => 'passed' }, 'Passed']
-    ].each do |counts, expected|
-      report = ComplianceRenderingSpec.report
-      report['summary'].merge!(counts)
-      document = ComplianceRenderingSpec.render(ComplianceRenderingSpec.target([report]))
-      pair_result = document.at_css('.compliance-pair-detail .compliance-detail-stats > div:nth-child(2) dd')
-      expect(pair_result.text.gsub(/\s+/, ' ').strip.end_with?(expected)).to be == true
-      rows = document.css('.compliance-pair-detail')
-      expect(rows.size).to be == 1
-      rows.each do |row|
-        latest_run = row.css('dd')[1].children.reverse.take_while { |node| node.name != 'br' }.reverse.map(&:text).join.strip.gsub(/\s+/, ' ')
-        expect(latest_run).to be == expected
-      end
-    end
+  it 'keeps the previous failure visible after a pass and uses dashes for missing outcomes' do
+    failed = ComplianceRenderingSpec.report(id: 40, status: 'failed', at: '2026-06-16T00:00:00Z')
+    failed['summary'].merge!('test_count' => 50, 'passed_count' => 34, 'skipped_count' => 4,
+                             'failed_count' => 11, 'errored_count' => 1)
+    reports = [failed, ComplianceRenderingSpec.report, ComplianceRenderingSpec.report(core: '3.3.0', sxl: '1.0.15')]
+    doc = ComplianceRenderingSpec.render(ComplianceRenderingSpec.target(reports))
+    pair = doc.at_css('#compliance-demo-core-3-2-2-tlc-1-2-1')
+    latest_fail = ComplianceRenderingSpec.outcome(pair, 'Latest Fail')
+    expect(latest_fail.text.strip.end_with?('34/46 tests passed')).to be == true
+    expect(latest_fail.at_css('a')['href']).to be == failed.dig('run', 'url')
+    expect(ComplianceRenderingSpec.outcome(pair, 'Latest Pass').at_css('a')['href']).to be == reports[1].dig('run', 'url')
+    untested = doc.at_css('#compliance-demo-core-3-2-2-tlc-1-0-15')
+    expect(untested.css('dd').map { |dd| dd.text.strip }).to be == %w[- - -]
+    passing = doc.at_css('#compliance-demo-core-3-3-0-tlc-1-0-15')
+    expect(ComplianceRenderingSpec.outcome(passing, 'Latest Fail').text.strip).to be == '-'
   end
 
   [
     ['Core', '3.2.2', 'core 3.2.2', { sxl: '1.0.15' }],
     ['Traffic Light Controller SXL', '1.2.1', 'tlc 1.2.1', { core: '3.3.0' }]
   ].each do |heading, version, detail_label, other_pair|
-    it "lists #{heading} pairs tested and not tested in Latest Run and Latest Pass" do
+    it "lists #{heading} pairs tested and not tested in Latest Pass and Latest Fail" do
       old_pair = heading == 'Core' ? { sxl: '1.0.7' } : { core: '3.1.2' }
       target = ComplianceRenderingSpec.target([
         ComplianceRenderingSpec.report(id: 39, **old_pair, at: '2026-05-01T00:00:00Z'),
@@ -282,12 +306,12 @@ describe 'Compliance table rendering' do
       expect(row.css('dd')[0].text.strip.gsub(/\s+/, ' ')).to be == '1/4 runs passed 2/5 pairs passed'
       tested = heading == 'Core' ? 'SXL: tlc 1.2.1' : 'Core: 3.2.2'
       untested = heading == 'Core' ? 'SXL: tlc 1.0.15' : 'Core: 3.3.0'
-      latest_pass, latest_run = row.css('dd').to_a.values_at(2, 1)
+      latest_pass, latest_fail = row.css('dd').to_a.values_at(1, 2)
       expect(latest_pass.at_css('.compliance-pair-count').text.strip).to be == '1 pair passed'
       expect(latest_pass.at_css('.compliance-pair-count')['title']).to be == "#{tested} — passed"
-      expect(latest_run.at_css('.compliance-pair-count').text.strip).to be == '0/1 pair passed'
-      expect(latest_run.at_css('.compliance-pair-count')['title']).to be == "#{tested} — failed"
-      [latest_pass, latest_run].each do |cell|
+      expect(latest_fail.at_css('.compliance-pair-count').text.strip).to be == '0/1 pair passed'
+      expect(latest_fail.at_css('.compliance-pair-count')['title']).to be == "#{tested} — failed"
+      [latest_pass, latest_fail].each do |cell|
         expect(cell.at_css('.compliance-untested-pairs').text.strip).to be == '1 pair not tested'
         expect(cell.at_css('.compliance-untested-pairs')['title'])
           .to be == "#{untested}. Tested within 30 days, but not in this run."
@@ -304,7 +328,7 @@ describe 'Compliance table rendering' do
       document = ComplianceRenderingSpec.render(target)
       detail = ComplianceRenderingSpec.detail_cell(document, detail_label)
       overview = ComplianceRenderingSpec.overview_cell(document, heading, version)
-      expect(ComplianceRenderingSpec.axis_panel(document, detail_label).css('dd')[2].text.strip).to be == ''
+      expect(ComplianceRenderingSpec.outcome(ComplianceRenderingSpec.axis_panel(document, detail_label), 'Latest Pass').text.strip).to be == '-'
       expect(ComplianceRenderingSpec.axis_panel(document, detail_label).css('dd')[0].text.strip.gsub(/\s+/, ' ')).to be == '0/2 runs passed 2/4 pairs passed'
       expect(detail.text.strip).to be == '(√)'
       expect(overview.text.strip).to be == '(√)'
@@ -341,15 +365,15 @@ describe 'Compliance table rendering' do
 
         document = ComplianceRenderingSpec.render(target)
         row = ComplianceRenderingSpec.axis_panel(document, detail_label)
-        expect(row.css('dd')[1].text.strip.gsub(/\s+/, ' '))
+        expect(ComplianceRenderingSpec.outcome(row, 'Latest Fail').text.strip.gsub(/\s+/, ' '))
           .to be == "2026-06-17 02:00 UTC 1/2 pairs passed 190/200 tests passed"
-        expect(row.css('dd')[1].at_css('a')['href']).to be == 'https://github.com/example/devices/actions/runs/41'
+        expect(ComplianceRenderingSpec.outcome(row, 'Latest Fail').at_css('a')['href']).to be == 'https://github.com/example/devices/actions/runs/41'
         expected_results = heading == 'Core' ? 'SXL: tlc 1.0.15 — failed; tlc 1.2.1 — passed' : 'Core: 3.2.2 — passed; 3.3.0 — failed'
-        expect(row.css('dd')[1].at_css('.compliance-pair-count')['title']).to be == expected_results
-        expect(row.css('dd')[1].at_css('.compliance-untested-pairs')).to be == nil
-        expect(row.css('dd')[2].text.strip.gsub(/\s+/, ' '))
+        expect(ComplianceRenderingSpec.outcome(row, 'Latest Fail').at_css('.compliance-pair-count')['title']).to be == expected_results
+        expect(ComplianceRenderingSpec.outcome(row, 'Latest Fail').at_css('.compliance-untested-pairs')).to be == nil
+        expect(ComplianceRenderingSpec.outcome(row, 'Latest Pass').text.strip.gsub(/\s+/, ' '))
           .to be == "2026-06-16 02:00 UTC All 2 pairs passed 200 tests passed"
-        expect(row.css('dd')[2].at_css('a')['href']).to be == 'https://github.com/example/devices/actions/runs/40'
+        expect(ComplianceRenderingSpec.outcome(row, 'Latest Pass').at_css('a')['href']).to be == 'https://github.com/example/devices/actions/runs/40'
         expect(ComplianceRenderingSpec.detail_cell(document, detail_label).text.strip).to be == '(√)'
         expect(ComplianceRenderingSpec.overview_cell(document, heading, version).at_css('a')['title'])
           .to be == 'All recently tested pairings passed within 30 days; some latest results failed. Latest passing pair: 2026-06-17 02:00 UTC'
@@ -361,6 +385,7 @@ describe 'Compliance table rendering' do
       target = ComplianceRenderingSpec.target(reports)
       axis = heading == 'Core' ? target['core_versions'].find { |v| v['core'] == version } : target['sxl_versions'].find { |v| v['version'] == version }
       expect(axis.dig('latest_passing_run', 'run_id')).to be == 42
+      expect(axis.dig('latest_failing_run', 'run_id')).to be == 41
       expect(axis.dig('latest_passing_run', 'total_cells')).to be == 1
       expect(axis['last_30_days'].except('passed_pairs', 'total_pairs')).to be == { 'passed_runs' => 2, 'total_runs' => 3, 'pass_percentage' => 66.7 }
       expect(axis['last_30_days'].slice('passed_pairs', 'total_pairs')).to be == { 'passed_pairs' => 4, 'total_pairs' => 5 }

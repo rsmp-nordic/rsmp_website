@@ -21,6 +21,7 @@ module RSMP
           @target.merge(
             'latest_run' => latest_run,
             'latest_passing_run' => latest_passing_run,
+            'latest_failing_run' => latest_failing_run,
             'best_run' => best_run,
             'last_30_days' => last_month_stats,
             'passed_versions' => passed_versions,
@@ -39,6 +40,15 @@ module RSMP
 
         def latest_passing_run
           compact_run(latest_passing_run_record)
+        end
+
+        def latest_failing_run
+          history = recent_run_values
+          cached = @previous['latest_failing_run'] || @previous['latest_run']
+          if cached && history.none? { |run| run_key(run) == run_key(cached) }
+            history << cached
+          end
+          compact_run(latest_record(history.select { |run| run['status'] == 'failed' }))
         end
 
         def new_passing_runs
@@ -113,6 +123,7 @@ module RSMP
             'last_status' => latest&.fetch('status', nil),
             'latest_run' => with_pair_coverage(latest, recent_pairs),
             'latest_passing_run' => with_pair_coverage(latest_record(runs.select { |run| run['status'] == 'passed' }), recent_pairs),
+            'latest_failing_run' => with_pair_coverage(latest_record(runs.select { |run| run['status'] == 'failed' }), recent_pairs),
             'last_30_days' => {
               'passed_runs' => passed, 'total_runs' => recent.size,
               'pass_percentage' => pass_percentage(passed, recent.size),

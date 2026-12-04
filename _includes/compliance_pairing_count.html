@@ -1,7 +1,7 @@
 {% assign pairing_run = include.run %}
 {% if pairing_run.total_cells != nil %}
   {% capture tested_pairs_title %}{% include compliance_pair_list.html pairs=pairing_run.pairs partner=include.partner results=true %}{% endcapture %}
-  <span class="compliance-pair-count" title="{{ tested_pairs_title | strip | escape }}">
+  <span class="compliance-pair-count"{% if pairing_run.pairs.size > 0 %} title="{{ tested_pairs_title | strip | escape }}"{% endif %}>
     {% if pairing_run.passed_cells == pairing_run.total_cells %}
       {% unless pairing_run.total_cells == 1 %}All {% endunless %}{{ pairing_run.total_cells }} pair{% unless pairing_run.total_cells == 1 %}s{% endunless %} passed
     {% else %}

@@ -1,7 +1,7 @@
 document.querySelectorAll('[data-compliance-device]').forEach(function(device) {
   var sections = Array.from(device.querySelectorAll('.compliance-detail'));
   var links = Array.from(device.querySelectorAll('[data-compliance-select]'));
-  var prompt = device.querySelector('[data-compliance-prompt]');
+  var panel = device.querySelector('[data-compliance-panel]');
   var close = device.querySelector('[data-compliance-close]');
   var selectedLink = null;
 
@@ -11,8 +11,7 @@ document.querySelectorAll('[data-compliance-device]').forEach(function(device) {
       link.setAttribute('aria-expanded', 'false');
       link.classList.remove('is-selected');
     });
-    prompt.hidden = false;
-    close.hidden = true;
+    panel.hidden = true;
   }
 
   function select(link, focus) {
@@ -22,8 +21,7 @@ document.querySelectorAll('[data-compliance-device]').forEach(function(device) {
     reset();
     selectedLink = device.querySelector('.compliance-cell[data-compliance-select="' + id + '"]') || link;
     section.hidden = false;
-    prompt.hidden = true;
-    close.hidden = false;
+    panel.hidden = false;
     links.filter(function(item) { return item.getAttribute('data-compliance-select') === id; }).forEach(function(item) {
       item.setAttribute('aria-expanded', 'true');
       item.classList.add('is-selected');
@@ -35,6 +33,8 @@ document.querySelectorAll('[data-compliance-device]').forEach(function(device) {
   }
 
   reset();
+  panel.classList.add('is-interactive');
+  close.hidden = false;
   links.forEach(function(link) {
     link.addEventListener('click', function(event) {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
@@ -47,7 +47,7 @@ document.querySelectorAll('[data-compliance-device]').forEach(function(device) {
     if (selectedLink) selectedLink.focus();
   });
   device.addEventListener('keydown', function(event) {
-    if (event.key === 'Escape' && !close.hidden) {
+    if (event.key === 'Escape' && !panel.hidden) {
       event.preventDefault();
       close.click();
     }

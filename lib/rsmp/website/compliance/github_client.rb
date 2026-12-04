@@ -37,13 +37,14 @@ module RSMP
 
         def reports_for_workflow(workflow, since:, known_ids:)
           workflow_runs(workflow.fetch('id'), since: since)
-                 .flat_map { |run| reports_for_run(run.fetch('id'), workflow, known_ids: known_ids) }
+                 .flat_map { |run| reports_for_run(run, workflow, known_ids: known_ids) }
         end
 
-        def reports_for_run(run_id, workflow = nil, known_ids: Set.new)
-          report_artifacts(run_id).reject { |artifact| known_ids.include?(artifact.fetch('id')) }.flat_map do |artifact|
+        def reports_for_run(run, workflow, known_ids: Set.new)
+          report_artifacts(run.fetch('id')).reject { |artifact| known_ids.include?(artifact.fetch('id')) }.flat_map do |artifact|
             download_report_artifact(artifact).map do |report|
-              enrich_workflow_metadata(report, workflow).merge('report_artifact_id' => artifact.fetch('id'))
+              enrich_workflow_metadata(report, workflow).merge('report_artifact_id' => artifact.fetch('id'),
+                                                              'workflow_started_at' => run.fetch('created_at'))
             end
           end
         end

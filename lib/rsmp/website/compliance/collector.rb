@@ -7,6 +7,7 @@ require_relative 'compliance_data_store'
 require_relative 'github_client'
 require_relative 'run_builder'
 require_relative 'summary'
+require_relative 'nightly_traffic'
 
 module RSMP
   module Website
@@ -43,7 +44,8 @@ module RSMP
             previous_summary: previous_summary,
             now: @now
           ).to_h
-          write_data(summary, new_runs)
+          traffic = NightlyTraffic.new(summary.fetch('targets'), summary_runs).nights
+          write_data(summary, new_runs, traffic)
           summary
         end
 
@@ -51,7 +53,7 @@ module RSMP
 
         def stored_artifact_ids(stored_runs)
           stored_runs.values.flatten.flat_map do |run|
-            Array(run['cells']).filter_map { |cell| cell['report_artifact_id'] }
+            Array(run['cells']).filter_map { |cell| cell['report_artifact_id'] if cell.key?('traffic') }
           end.to_set
         end
 
@@ -78,7 +80,7 @@ module RSMP
 
               # Pin legacy cells to their original fallback time when a late
               # artifact extends the workflow's completion time.
-              cells[key] = cell.merge('completed_at' => cell['completed_at'] || source['completed_at']).compact
+              cells[key] = cell.merge('completed_at' => cell['completed_at'] || source['completed_at'])
             end
           end
           merged_cells = cells.sort_by { |key, _cell| key }.map(&:last)
@@ -151,15 +153,16 @@ module RSMP
           @now - (@lookback_days * SECONDS_PER_DAY)
         end
 
-        def write_data(summary, runs)
+        def write_data(summary, runs, traffic)
           @store.write_summary(summary)
           runs.each { |target_id, target_runs| target_runs.each { |run| @store.write_run(target_id, run) } }
-          write_website_summary(summary)
+          write_website_summary(summary, traffic)
         end
 
-        def write_website_summary(summary)
+        def write_website_summary(summary, traffic)
           data_dir = File.join(@website_dir, '_data', 'compliance')
           FileUtils.mkdir_p(data_dir)
+          File.write(File.join(data_dir, 'traffic.json'), "#{JSON.pretty_generate(traffic)}\n")
           File.write(File.join(data_dir, 'summary.json'), "#{JSON.pretty_generate(summary)}\n")
         end
 

@@ -1,0 +1,48 @@
+{% assign night = site.data.compliance.traffic | first %}
+{% if night %}
+<div class="testhub-statistics" data-traffic-statistics>
+  <p>Night starting <time datetime="{{ night.date }}">{{ night.date }}</time></p>
+  <div class="traffic-controls" hidden>
+    <fieldset>
+      <legend>Tests</legend>
+      <div class="traffic-segments">
+        <label><input type="radio" name="traffic-role" value="site"><span>Site</span></label>
+        <label><input type="radio" name="traffic-role" value="supervisor"><span>Supervisor</span></label>
+        <label><input type="radio" name="traffic-role" value="all" checked><span>All</span></label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Metric</legend>
+      <div class="traffic-segments">
+        <label><input type="radio" name="traffic-metric" value="count" checked><span>Messages</span></label>
+        <label><input type="radio" name="traffic-metric" value="payload"><span>Payload</span></label>
+        <label><input type="radio" name="traffic-metric" value="average"><span>Average payload</span></label>
+      </div>
+    </fieldset>
+  </div>
+  {% for entry in night.groups %}
+    {% assign role = entry[0] %}
+    {% assign group = entry[1] %}
+    <div data-role="{{ role }}"{% unless role == 'all' %} hidden{% endunless %}>
+      {% if group.measured > 0 %}
+        <table aria-label="Testhub statistics for {{ night.date }}, {% if role == 'all' %}all tests{% else %}{{ role }} tests{% endif %}">
+          <thead><tr><th scope="col">Message type</th><th scope="col">Sent</th><th scope="col">Received</th><th scope="col">Total</th></tr></thead>
+          <tbody>
+            {% assign types = group.by_type | sort %}
+            {% for type in types %}
+              {% assign row = type[1] %}
+              <tr><th scope="row">{{ type[0] | escape }}</th>{% include compliance_traffic_cells.html row=row %}</tr>
+            {% endfor %}
+          </tbody>
+          <tfoot><tr><th scope="row">Total</th>{% include compliance_traffic_cells.html row=group.total %}</tr></tfoot>
+        </table>
+        <p>{{ group.measured }} of {{ group.reports }} collected reports include traffic counts.</p>
+      {% else %}
+        <p>No traffic counts are available for this selection.</p>
+      {% endif %}
+    </div>
+  {% endfor %}
+</div>
+{% else %}
+<p>Nightly traffic statistics will appear when the collector receives traffic counts.</p>
+{% endif %}
