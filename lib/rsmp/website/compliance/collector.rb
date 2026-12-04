@@ -46,7 +46,8 @@ module RSMP
             now: @now
           ).to_h
           traffic = NightlyTraffic.new(summary.fetch('targets'), summary_runs).intervals(
-            previous: published_traffic, last_collection: parse_time(saved_summary['generated_at']), as_of: @now
+            previous: published_traffic, last_collection: parse_time(saved_summary['generated_at']), as_of: @now,
+            rebuild_since: @full ? Time.at(lookback_start.to_i).utc : nil
           )
           write_data(summary, new_runs, traffic)
           summary

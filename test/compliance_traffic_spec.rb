@@ -20,6 +20,9 @@ describe RSMP::Website::Compliance::Collector do
       expect(initial['from']).to be == (first - 24 * 3600).iso8601
       expect(initial.dig('groups', 'all', 'tests_run')).to be == 1
 
+      retry_time = first + 19 * 3600
+      expect(collect.call(retry_time)['from']).to be == (retry_time - 24 * 3600).iso8601
+
       source.reports = [after]
       daily = collect.call(next_day)
       expect(daily.values_at('from', 'to')).to be == [first.iso8601, next_day.iso8601]
@@ -34,6 +37,35 @@ describe RSMP::Website::Compliance::Collector do
       following = collect.call(next_day + 20 * 3600 + 60)
       expect(following['from']).to be == (next_day + 60).iso8601
       expect(following.dig('groups', 'all', 'tests_run')).to be == 0
+    end
+  end
+
+  it 'preserves published traffic outside the lookback of a full rebuild' do
+    first = Time.utc(2026, 12, 1, 8)
+    source = ComplianceFixtures::Reports.new([])
+    Dir.mktmpdir do |dir|
+      options = { github: source, website_dir: dir, data_dir: File.join(dir, 'data'), source_repo: 'example/devices' }
+      stats = File.join(dir, '_data/compliance/traffic.json')
+      3.times do |day|
+        at = first + day * 86_400
+        report = ComplianceFixtures.report(id: day + 1, at: (at - 3600).iso8601)
+        report['test_outcomes'] = { 'a' => 'passed' }
+        source.reports = [report]
+        subject.new(**options, now: at).collect
+      end
+      previous = JSON.parse(File.read(stats))
+      source.reports.first['test_outcomes']['b'] = 'errored'
+      subject.new(**options, now: first + 2 * 86_400, full: true, lookback_days: 1).collect
+      rebuilt = JSON.parse(File.read(stats))
+      expect(rebuilt.first.dig('groups', 'all', 'tests_run')).to be == 2
+      expect(rebuilt.drop(1)).to be == previous.drop(1)
+
+      # The lookback now starts halfway through the most recently published window.
+      later = first + 2 * 86_400 + 12 * 3600
+      subject.new(**options, now: later, full: true, lookback_days: 1).collect
+      partial = JSON.parse(File.read(stats))
+      expect(partial.first.values_at('from', 'to')).to be == [(later - 86_400).iso8601, later.iso8601]
+      expect(partial.drop(1).map { |period| period['groups'] }).to be == rebuilt.map { |period| period['groups'] }
     end
   end
 

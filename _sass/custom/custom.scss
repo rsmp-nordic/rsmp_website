@@ -246,7 +246,11 @@ tr.compliance-section-row td:first-child {
 
 .compliance-nightly {
   margin: 1.5rem 0;
-  > p { margin-bottom: 0.5rem; font-weight: 600; }
+  > p {
+    margin: 0.5rem 0 0;
+    color: $grey-dk-100;
+    font-size: 0.875rem;
+  }
 }
 
 .compliance-nightly-cards {

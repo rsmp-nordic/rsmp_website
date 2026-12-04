@@ -24,11 +24,14 @@ downloads reports again within the configured lookback window.
 
 The cards and Testhub Statistics table show scheduled reports completed between
 the latest collection and the most recent earlier collection at least 20 hours
-before it. If there is no eligible cutoff yet, the first window uses 24 hours.
+before it. Until a collection is at least 20 hours old, each window covers
+the preceding 24 hours.
 A manual refresh can therefore overlap the preceding window. Each window
 counts a Core/SXL report once, using its completion time, up to and including
 the end timestamp. The collector recalculates the seven most recent windows
-with distinct start times so late artifacts can update earlier totals.
+with distinct start times so late artifacts can update earlier totals. A full
+rebuild limits its new window to the requested lookback and keeps published
+totals for earlier windows that the lookback only partly covers or misses.
 
 The cards count executed tests from individual passed, failed, and errored
 outcomes and sum messages sent and received by the validator. Each card shows

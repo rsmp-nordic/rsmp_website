@@ -77,6 +77,7 @@ describe 'Compliance table rendering' do
       html = Nokogiri::HTML.fragment(template.render!(data, registers: { site: site }))
       periods = html.css('p').select { |p| p.text.include?('Within the last 25 hours') }
       expect(periods.size).to be == 2
+      expect(html.at_css('.compliance-nightly-cards + p')).to be == periods.first
       periods.each { |p| expect(p.css('time').map { |time| time['datetime'] }).to be == [from, to] }
       expect(html.css('[data-nightly-count]').map(&:text)).to be == %w[0 0]
     end

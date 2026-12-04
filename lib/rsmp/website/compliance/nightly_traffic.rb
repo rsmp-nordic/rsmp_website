@@ -15,23 +15,30 @@ module RSMP
           @runs_by_target = runs_by_target
         end
 
-        def intervals(previous:, last_collection:, as_of:)
+        def intervals(previous:, last_collection:, as_of:, rebuild_since: nil)
           # Previously published daily records have no collection boundaries.
-          windows = previous.filter_map do |entry|
-            [Time.iso8601(entry.fetch('from')), Time.iso8601(entry.fetch('to'))] if entry['from'] && entry['to']
+          published = {}
+          previous.each do |entry|
+            next unless entry['from'] && entry['to']
+
+            published[[Time.iso8601(entry['from']), Time.iso8601(entry['to'])]] = entry.fetch('groups')
           end
           finish = Time.at(as_of.to_i).utc
           # Preserve short manual collections as candidate cutoffs, even when
           # more than seven of them fall within the last twenty hours.
           cutoffs = Array(previous.first&.fetch('collection_times', [])).map { |time| Time.iso8601(time) }
-          cutoffs.concat(windows.flatten).append(last_collection, finish)
+          cutoffs.concat(published.keys.map(&:last)).append(last_collection, finish)
           cutoffs = cutoffs.compact.uniq.sort
           start = cutoffs.reverse.find { |time| time <= finish - MINIMUM_SPAN } || finish - 86_400
-          windows = ([[start, finish]] + windows.reject { |from, _to| from == start }).first(7)
+          # A full rebuild can only compute totals for the reports it requested.
+          from = [start, rebuild_since].compact.max
+          windows = ([[from, finish]] + published.keys.reject { |old_from, _to| old_from == from }).first(7)
 
-          totals = windows.to_h { |window| [window, empty_groups] }
+          covered = windows.select { |window_start, _to| !rebuild_since || window_start >= rebuild_since }
+          totals = covered.to_h { |window| [window, empty_groups] }
+          earliest = covered.map(&:first).min
           each_scheduled_report do |kind, cell, completed|
-            next if completed <= windows.last.first || completed > finish
+            next if completed <= earliest || completed > finish
 
             tests = cell['test_outcomes']&.count { |_id, outcome| %w[passed failed errored].include?(outcome) }
             totals.each do |(from, to), groups|
@@ -40,10 +47,12 @@ module RSMP
               [groups['all'], groups[kind]].each { |group| add_report(group, cell['traffic'], tests) }
             end
           end
-          periods = totals.map do |(from, to), groups|
-            { 'from' => from.utc.iso8601, 'to' => to.utc.iso8601, 'groups' => groups }
+          periods = windows.map do |window|
+            window_start, window_end = window
+            groups = totals.fetch(window) { published.fetch(window) }
+            { 'from' => window_start.utc.iso8601, 'to' => window_end.utc.iso8601, 'groups' => groups }
           end
-          periods.first['collection_times'] = cutoffs.select { |time| start < time && time <= finish }.map(&:iso8601)
+          periods.first['collection_times'] = cutoffs.select { |time| start <= time && time <= finish }.map(&:iso8601)
           periods
         end
 
