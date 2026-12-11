@@ -61,10 +61,11 @@ module ComplianceRenderingSpec
 end
 
 describe 'Compliance table rendering' do
-  it 'shows the same elapsed hours and exact collection window on both statistics sections' do
-    from = '2026-12-03T07:00:00Z'
-    to = '2026-12-04T08:10:00Z'
-    group = { 'reports' => 0, 'measured' => 0, 'tests_run' => 0 }
+  it 'normalizes the cards over the exact collection window and keeps the table totals' do
+    from = '2026-12-09T22:10:13Z'
+    to = '2026-12-10T23:48:35Z'
+    group = { 'reports' => 1, 'measured' => 1, 'tests_run' => 14_995, 'by_type' => {},
+              'total' => { 'sent' => { 'count' => 153_413 }, 'received' => { 'count' => 153_896 } } }
     traffic = [{ 'from' => from, 'to' => to, 'groups' => { 'all' => group } }]
     Dir.mktmpdir do |dir|
       site = Jekyll::Site.new(Jekyll.configuration(
@@ -75,11 +76,12 @@ describe 'Compliance table rendering' do
       )
       data = { 'site' => { 'data' => { 'compliance' => { 'traffic' => traffic } } } }
       html = Nokogiri::HTML.fragment(template.render!(data, registers: { site: site }))
-      periods = html.css('p').select { |p| p.text.include?('Within the last 25 hours') }
+      periods = html.css('p').select { |p| p.text.include?('Within the last 26 hours') }
       expect(periods.size).to be == 2
       expect(html.at_css('.compliance-nightly-cards + p')).to be == periods.first
       periods.each { |p| expect(p.css('time').map { |time| time['datetime'] }).to be == [from, to] }
-      expect(html.css('[data-nightly-count]').map(&:text)).to be == %w[0 0]
+      expect(html.css('[data-nightly-count]').map(&:text)).to be == %w[14036 287659]
+      expect(html.at_css('tfoot td:last-child').text).to be == '307309'
     end
   end
 
