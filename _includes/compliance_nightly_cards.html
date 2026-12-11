@@ -1,23 +1,30 @@
 {% assign period = site.data.compliance.traffic | first %}
 {% if period %}
   {% assign all = period.groups.all %}
-  <section class="compliance-nightly" aria-label="Collection totals">
+  {% assign elapsed_seconds = 0 %}
+  {% if period.from and period.to %}
+    {% assign start_seconds = period.from | date: "%s" | plus: 0 %}
+    {% assign elapsed_seconds = period.to | date: "%s" | minus: start_seconds %}
+  {% endif %}
+  <section class="compliance-nightly" aria-label="Daily rates">
     <div class="compliance-nightly-cards">
       <div role="group" aria-labelledby="nightly-tests-label">
-        <strong id="nightly-tests-label">Tests run</strong>
-        {% if all.tests_run != nil %}
-          <data data-nightly-count value="{{ all.tests_run }}">{{ all.tests_run }}</data>
+        <strong id="nightly-tests-label">Tests per day</strong>
+        {% if elapsed_seconds > 0 and all.tests_run != nil %}
+          {% assign tests_per_day = all.tests_run | times: 86400.0 | divided_by: elapsed_seconds | round %}
+          <data data-nightly-count value="{{ tests_per_day }}">{{ tests_per_day }}</data>
         {% else %}
-          <span>Total unavailable</span>
+          <span>Rate unavailable</span>
         {% endif %}
       </div>
       <div role="group" aria-labelledby="nightly-messages-label">
-        <strong id="nightly-messages-label">Messages exchanged</strong>
-        {% if all.measured == all.reports %}
+        <strong id="nightly-messages-label">Messages per day</strong>
+        {% if elapsed_seconds > 0 and all.measured == all.reports %}
           {% assign messages = all.total.sent.count | default: 0 | plus: all.total.received.count %}
-          <data data-nightly-count value="{{ messages }}">{{ messages }}</data>
+          {% assign messages_per_day = messages | times: 86400.0 | divided_by: elapsed_seconds | round %}
+          <data data-nightly-count value="{{ messages_per_day }}">{{ messages_per_day }}</data>
         {% else %}
-          <span>Total unavailable</span>
+          <span>Rate unavailable</span>
         {% endif %}
       </div>
     </div>

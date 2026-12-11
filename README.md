@@ -34,8 +34,11 @@ rebuild limits its new window to the requested lookback and keeps published
 totals for earlier windows that the lookback only partly covers or misses.
 
 The cards count executed tests from individual passed, failed, and errored
-outcomes and sum messages sent and received by the validator. Each card shows
-a total when all collected reports for that interval provide its data.
+outcomes and sum messages sent and received by the validator. Each card converts
+its interval total to a daily rate by multiplying by 86,400 and dividing by the
+elapsed seconds, then rounds to the nearest whole number. A rate requires a
+known, positive interval and counts from all collected reports for that metric.
+The Testhub Statistics table shows the measured interval totals.
 The collector persists each report's traffic in its matrix cell and publishes
 per-type counts and JSON payload bytes in `_data/compliance/traffic.json`.
 A null traffic field means the artifact was checked and supplied no counters.
