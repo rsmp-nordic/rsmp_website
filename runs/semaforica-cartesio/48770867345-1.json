@@ -1,0 +1,2041 @@
+{
+  "target_id": "semaforica-cartesio",
+  "run_id": 48770867345,
+  "run_attempt": 1,
+  "run_url": "https://github.com/rsmp-nordic/rsmp_validator/actions/runs/48770867345",
+  "event": "schedule",
+  "started_at": "2026-12-11T11:12:15Z",
+  "completed_at": "2026-12-11T17:18:03Z",
+  "status": "failed",
+  "passed_cells": 4,
+  "total_cells": 7,
+  "cells": [
+    {
+      "core": "3.1.2",
+      "completed_at": "2026-12-11T16:54:03Z",
+      "status": "passed",
+      "test_count": 147,
+      "passed_count": 119,
+      "skipped_count": 28,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/site/core/aggregated_status_spec.rb#Site::Core#Aggregated Status#can be requested": "skipped",
+        "test/site/core/aggregated_status_spec.rb#Site::Core#Aggregated Status#uses null for functional position/state": "passed",
+        "test/site/core/aggregated_status_spec.rb#Site::Core#Aggregated Status#omits functional position/state": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.1": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.2": "passed",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.3": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.4": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.5": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.2.0": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.2.1": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.2.2": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.3.0": "skipped",
+        "test/site/core/disconnect_spec.rb#Site::Core#Connection#is closed if watchdogs are not acknowledged": "passed",
+        "test/site/core/disconnect_spec.rb#Site::Core#Connection#is not closed if watchdogs are not received": "passed",
+        "test/site/core/message_buffer_spec.rb#Site::Core#Message Buffer#sends status updates timestamped during the communication outage": "skipped",
+        "test/site/core/message_buffer_spec.rb#Site::Core#Message Buffer#marks buffered status values as old for rsmp 3.2.0 and later": "skipped",
+        "test/site/tlc/alarm_spec.rb#Site::Tlc::Alarm#raises A0302 when input is activated": "passed",
+        "test/site/tlc/alarm_spec.rb#Site::Tlc::Alarm#can acknowledge A0302": "passed",
+        "test/site/tlc/alarm_spec.rb#Site::Tlc::Alarm#can suspende and resume A0302": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#can be read with S0096": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#can be set with M0104": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for S0096 status response": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for S0096 response timestamp": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for aggregated status timestamp": "skipped",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for M0001 response timestamp": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for M0104 response timestamp": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for alarm timestamp": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for watchdog timestamp": "passed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#list size is read with S0016": "passed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#status is read with S0002": "passed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#forcing is read with S0021": "passed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#forcing is set with M0008": "passed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#sensitivity is read with S0031": "passed",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#emergency route is read with S0006": "skipped",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#emergency route is read with S0035": "skipped",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#can be activated with M0005 and read with S0006": "skipped",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#emergency routes can be activated with M0005 and read with S0035": "skipped",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#is read with S0003 with extended input status": "skipped",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#is read with S0003": "passed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#forcing is read with S0029": "passed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#forcing is set with M0019": "passed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#is activated with M0006": "passed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#series is activated with M0013": "passed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#sensitivity is set with M0021": "passed",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns a command response with age=undefined if compoent id is unknown": "skipped",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns NotAck if command code id is unknown": "passed",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns NotAck if attribute is missing": "passed",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns NotAck if command name is bad": "passed",
+        "test/site/tlc/invalid_status_spec.rb#Site::Tlc::InvalidStatus#return a command response with age=undefined when component id is unknown": "skipped",
+        "test/site/tlc/invalid_status_spec.rb#Site::Tlc::InvalidStatus#returns NotAck when status code is unknown": "passed",
+        "test/site/tlc/invalid_status_spec.rb#Site::Tlc::InvalidStatus#returns NotAck when status name is unknown": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#control mode is read with S0020": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#startup status is read with S0005": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#startup status is read with S0005 by intersection": "skipped",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#switched on is read with S0007": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#switched on is read with S0007 with source": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#manual control is read with S0008": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#fixed time control is read with S0009": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#fixed time control can be activated with M0007": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#isolated control is read with S0010": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#coordinated control is read with S0032": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#yellow flash can be read with S0011": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#yellow flash can be activated with M0001": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#yellow flash affects all signal groups": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#all red can be read with S0012": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#police key can be read with S0013": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#dark mode can be activated with M0001": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#can use yellow flash with a timeout of one minute": "passed",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#is read with S0004 with extended output status": "skipped",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#is read with S0004": "passed",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#forcing is read with S0030": "passed",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#forcing is set with M0020": "passed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#is ordered to green with M0010": "passed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#is ordered to red with M0011": "passed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#state is read with S0001": "passed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#red/green predictions is read with S0025": "passed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#list size is read with S0017": "passed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#follow startup sequence after yellow flash": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#currently active is read with S0014": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#currently active is set with M0002": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#list size is read with S0018": "skipped",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#list is read with S0022": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#week table is read with S0026": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#week table is set with M0016": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#day table is read with S0027": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#day table is set with M0017": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#version is read with S0097": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#config is read with S0098": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#dynamic bands are read with S0023": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#dynamic bands are set with M0014": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#dynamic bands values can be changed and read back": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#timeout for dynamic bands is set with M0023": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#offset is read with S0024": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#offset is set with M0015": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#cycle time is read with S0028": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#cycle time is set with M0018": "passed",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#can be requested with M0022": "skipped",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#status can be fetched with S0033": "skipped",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#status can be subscribed to with S0033": "skipped",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#becomes completed when cancelled": "skipped",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#becomes stale if not cancelled": "skipped",
+        "test/site/tlc/subscribe_spec.rb#Site::Tlc::Subscribe#can be turned on and off for S0001": "passed",
+        "test/site/tlc/subscribe_spec.rb#Site::Tlc::Subscribe#can change interval during active subscription": "passed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#operator logged in/out of OP-panel is read with S0091": "passed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#operator logged in/out of web-interface is read with S0092": "passed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#version is read with S0095": "passed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#security code is set with M0103": "passed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#security code is rejected when incorrect": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#number of vehicles for a single detector is read with S0201": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#number of vehicles for all detectors is read with S0205": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#vehicle speed for a single detector is read with S0202": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#vehicle speed for all detectors is read with S0206": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#occupancy for a single detector is read with S0203": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#occupancy for all detectors is read with S0207": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#classification for a single detector is read with S0204": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#classification for all detectors is read with S0208": "passed",
+        "test/site/tlc/traffic_situations_spec.rb#Site::Tlc::TrafficSituations#is read with S0015": "passed",
+        "test/site/tlc/traffic_situations_spec.rb#Site::Tlc::TrafficSituations#is set with M0003": "passed",
+        "test/site/tlc/traffic_situations_spec.rb#Site::Tlc::TrafficSituations#list size is read with S0019": "passed"
+      },
+      "log_artifact": "validator-tecsen-lasemaforica-cartesio-core-3.1.2-run-48770867345-1430-1.log",
+      "report_artifact": "compliance-tecsen-lasemaforica-cartesio-core-3.1.2-run-48770867345-1430-1.json",
+      "report_artifact_id": 16546297907,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 1445,
+          "bytes": 518935,
+          "by_type": {
+            "Version": {
+              "count": 6,
+              "payload_bytes": 1668,
+              "min_payload_bytes": 278,
+              "max_payload_bytes": 278
+            },
+            "MessageAck": {
+              "count": 336,
+              "payload_bytes": 29568,
+              "min_payload_bytes": 88,
+              "max_payload_bytes": 88
+            },
+            "Watchdog": {
+              "count": 26,
+              "payload_bytes": 3120,
+              "min_payload_bytes": 120,
+              "max_payload_bytes": 120
+            },
+            "AggregatedStatus": {
+              "count": 5,
+              "payload_bytes": 1490,
+              "min_payload_bytes": 298,
+              "max_payload_bytes": 298
+            },
+            "Alarm": {
+              "count": 804,
+              "payload_bytes": 347765,
+              "min_payload_bytes": 333,
+              "max_payload_bytes": 496
+            },
+            "CommandResponse": {
+              "count": 101,
+              "payload_bytes": 43878,
+              "min_payload_bytes": 314,
+              "max_payload_bytes": 610
+            },
+            "StatusUpdate": {
+              "count": 105,
+              "payload_bytes": 33348,
+              "min_payload_bytes": 247,
+              "max_payload_bytes": 448
+            },
+            "StatusResponse": {
+              "count": 56,
+              "payload_bytes": 55934,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 36752
+            },
+            "MessageNotAck": {
+              "count": 6,
+              "payload_bytes": 719,
+              "min_payload_bytes": 118,
+              "max_payload_bytes": 122
+            }
+          }
+        },
+        "sent": {
+          "messages": 1444,
+          "bytes": 178752,
+          "by_type": {
+            "MessageAck": {
+              "count": 1101,
+              "payload_bytes": 91383,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 6,
+              "payload_bytes": 906,
+              "min_payload_bytes": 151,
+              "max_payload_bytes": 151
+            },
+            "Watchdog": {
+              "count": 13,
+              "payload_bytes": 1469,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusUnsubscribe": {
+              "count": 78,
+              "payload_bytes": 17663,
+              "min_payload_bytes": 166,
+              "max_payload_bytes": 3474
+            },
+            "CommandRequest": {
+              "count": 105,
+              "payload_bytes": 38053,
+              "min_payload_bytes": 136,
+              "max_payload_bytes": 508
+            },
+            "StatusSubscribe": {
+              "count": 78,
+              "payload_bytes": 15368,
+              "min_payload_bytes": 174,
+              "max_payload_bytes": 252
+            },
+            "Alarm": {
+              "count": 5,
+              "payload_bytes": 894,
+              "min_payload_bytes": 171,
+              "max_payload_bytes": 209
+            },
+            "StatusRequest": {
+              "count": 58,
+              "payload_bytes": 11572,
+              "min_payload_bytes": 159,
+              "max_payload_bytes": 397
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.2.1"
+      }
+    },
+    {
+      "core": "3.1.3",
+      "completed_at": "2026-12-11T17:06:03Z",
+      "status": "passed",
+      "test_count": 145,
+      "passed_count": 119,
+      "skipped_count": 26,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/site/core/aggregated_status_spec.rb#Site::Core#Aggregated Status#can be requested": "skipped",
+        "test/site/core/aggregated_status_spec.rb#Site::Core#Aggregated Status#uses null for functional position/state": "passed",
+        "test/site/core/aggregated_status_spec.rb#Site::Core#Aggregated Status#omits functional position/state": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.1": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.2": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.3": "passed",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.4": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.5": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.2.0": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.2.1": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.2.2": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.3.0": "skipped",
+        "test/site/core/disconnect_spec.rb#Site::Core#Connection#is closed if watchdogs are not acknowledged": "passed",
+        "test/site/core/disconnect_spec.rb#Site::Core#Connection#is not closed if watchdogs are not received": "passed",
+        "test/site/core/message_buffer_spec.rb#Site::Core#Message Buffer#sends status updates timestamped during the communication outage": "skipped",
+        "test/site/core/message_buffer_spec.rb#Site::Core#Message Buffer#marks buffered status values as old for rsmp 3.2.0 and later": "skipped",
+        "test/site/tlc/alarm_spec.rb#Site::Tlc::Alarm#raises A0302 when input is activated": "passed",
+        "test/site/tlc/alarm_spec.rb#Site::Tlc::Alarm#can acknowledge A0302": "passed",
+        "test/site/tlc/alarm_spec.rb#Site::Tlc::Alarm#can suspende and resume A0302": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#can be read with S0096": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#can be set with M0104": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for S0096 status response": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for S0096 response timestamp": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for aggregated status timestamp": "skipped",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for M0001 response timestamp": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for M0104 response timestamp": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for alarm timestamp": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for watchdog timestamp": "passed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#list size is read with S0016": "passed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#status is read with S0002": "passed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#forcing is read with S0021": "passed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#forcing is set with M0008": "passed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#sensitivity is read with S0031": "passed",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#emergency route is read with S0006": "skipped",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#emergency route is read with S0035": "skipped",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#can be activated with M0005 and read with S0006": "skipped",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#emergency routes can be activated with M0005 and read with S0035": "skipped",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#is read with S0003 with extended input status": "skipped",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#is read with S0003": "passed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#forcing is read with S0029": "passed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#forcing is set with M0019": "passed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#is activated with M0006": "passed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#series is activated with M0013": "passed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#sensitivity is set with M0021": "passed",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns a command response with age=undefined if compoent id is unknown": "passed",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns NotAck if command code id is unknown": "passed",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns NotAck if attribute is missing": "passed",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns NotAck if command name is bad": "passed",
+        "test/site/tlc/invalid_status_spec.rb#Site::Tlc::InvalidStatus#return a command response with age=undefined when component id is unknown": "passed",
+        "test/site/tlc/invalid_status_spec.rb#Site::Tlc::InvalidStatus#returns NotAck when status code is unknown": "passed",
+        "test/site/tlc/invalid_status_spec.rb#Site::Tlc::InvalidStatus#returns NotAck when status name is unknown": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#control mode is read with S0020": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#startup status is read with S0005": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#startup status is read with S0005 by intersection": "skipped",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#switched on is read with S0007": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#switched on is read with S0007 with source": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#manual control is read with S0008": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#fixed time control is read with S0009": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#fixed time control can be activated with M0007": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#isolated control is read with S0010": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#coordinated control is read with S0032": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#yellow flash can be read with S0011": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#yellow flash can be activated with M0001": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#yellow flash affects all signal groups": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#all red can be read with S0012": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#police key can be read with S0013": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#dark mode can be activated with M0001": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#can use yellow flash with a timeout of one minute": "passed",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#is read with S0004 with extended output status": "skipped",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#is read with S0004": "passed",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#forcing is read with S0030": "passed",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#forcing is set with M0020": "passed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#is ordered to green with M0010": "passed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#is ordered to red with M0011": "passed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#state is read with S0001": "passed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#red/green predictions is read with S0025": "passed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#list size is read with S0017": "passed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#follow startup sequence after yellow flash": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#currently active is read with S0014": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#currently active is set with M0002": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#list size is read with S0018": "skipped",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#list is read with S0022": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#week table is read with S0026": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#week table is set with M0016": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#day table is read with S0027": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#day table is set with M0017": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#version is read with S0097": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#config is read with S0098": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#dynamic bands are read with S0023": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#dynamic bands are set with M0014": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#dynamic bands values can be changed and read back": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#timeout for dynamic bands is set with M0023": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#offset is read with S0024": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#offset is set with M0015": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#cycle time is read with S0028": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#cycle time is set with M0018": "passed",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#can be requested with M0022": "skipped",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#status can be fetched with S0033": "skipped",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#status can be subscribed to with S0033": "skipped",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#becomes completed when cancelled": "skipped",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#becomes stale if not cancelled": "skipped",
+        "test/site/tlc/subscribe_spec.rb#Site::Tlc::Subscribe#can be turned on and off for S0001": "passed",
+        "test/site/tlc/subscribe_spec.rb#Site::Tlc::Subscribe#can change interval during active subscription": "passed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#operator logged in/out of OP-panel is read with S0091": "passed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#operator logged in/out of web-interface is read with S0092": "passed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#version is read with S0095": "passed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#security code is set with M0103": "passed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#security code is rejected when incorrect": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#number of vehicles for a single detector is read with S0201": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#number of vehicles for all detectors is read with S0205": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#vehicle speed for a single detector is read with S0202": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#vehicle speed for all detectors is read with S0206": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#occupancy for a single detector is read with S0203": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#occupancy for all detectors is read with S0207": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#classification for a single detector is read with S0204": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#classification for all detectors is read with S0208": "passed",
+        "test/site/tlc/traffic_situations_spec.rb#Site::Tlc::TrafficSituations#is read with S0015": "passed",
+        "test/site/tlc/traffic_situations_spec.rb#Site::Tlc::TrafficSituations#is set with M0003": "passed",
+        "test/site/tlc/traffic_situations_spec.rb#Site::Tlc::TrafficSituations#list size is read with S0019": "passed"
+      },
+      "log_artifact": "validator-tecsen-lasemaforica-cartesio-core-3.1.3-run-48770867345-1430-1.log",
+      "report_artifact": "compliance-tecsen-lasemaforica-cartesio-core-3.1.3-run-48770867345-1430-1.json",
+      "report_artifact_id": 16548496021,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 1451,
+          "bytes": 520081,
+          "by_type": {
+            "Version": {
+              "count": 6,
+              "payload_bytes": 1668,
+              "min_payload_bytes": 278,
+              "max_payload_bytes": 278
+            },
+            "MessageAck": {
+              "count": 338,
+              "payload_bytes": 29744,
+              "min_payload_bytes": 88,
+              "max_payload_bytes": 88
+            },
+            "Watchdog": {
+              "count": 26,
+              "payload_bytes": 3120,
+              "min_payload_bytes": 120,
+              "max_payload_bytes": 120
+            },
+            "AggregatedStatus": {
+              "count": 5,
+              "payload_bytes": 1410,
+              "min_payload_bytes": 282,
+              "max_payload_bytes": 282
+            },
+            "Alarm": {
+              "count": 805,
+              "payload_bytes": 347844,
+              "min_payload_bytes": 333,
+              "max_payload_bytes": 496
+            },
+            "CommandResponse": {
+              "count": 102,
+              "payload_bytes": 44321,
+              "min_payload_bytes": 314,
+              "max_payload_bytes": 610
+            },
+            "StatusUpdate": {
+              "count": 106,
+              "payload_bytes": 33599,
+              "min_payload_bytes": 247,
+              "max_payload_bytes": 448
+            },
+            "StatusResponse": {
+              "count": 57,
+              "payload_bytes": 56205,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 36752
+            },
+            "MessageNotAck": {
+              "count": 6,
+              "payload_bytes": 719,
+              "min_payload_bytes": 118,
+              "max_payload_bytes": 122
+            }
+          }
+        },
+        "sent": {
+          "messages": 1450,
+          "bytes": 179628,
+          "by_type": {
+            "MessageAck": {
+              "count": 1105,
+              "payload_bytes": 91715,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 6,
+              "payload_bytes": 906,
+              "min_payload_bytes": 151,
+              "max_payload_bytes": 151
+            },
+            "Watchdog": {
+              "count": 13,
+              "payload_bytes": 1469,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusUnsubscribe": {
+              "count": 78,
+              "payload_bytes": 17663,
+              "min_payload_bytes": 166,
+              "max_payload_bytes": 3474
+            },
+            "CommandRequest": {
+              "count": 106,
+              "payload_bytes": 38425,
+              "min_payload_bytes": 136,
+              "max_payload_bytes": 508
+            },
+            "StatusSubscribe": {
+              "count": 78,
+              "payload_bytes": 15368,
+              "min_payload_bytes": 174,
+              "max_payload_bytes": 252
+            },
+            "Alarm": {
+              "count": 5,
+              "payload_bytes": 894,
+              "min_payload_bytes": 171,
+              "max_payload_bytes": 209
+            },
+            "StatusRequest": {
+              "count": 59,
+              "payload_bytes": 11738,
+              "min_payload_bytes": 159,
+              "max_payload_bytes": 397
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.2.1"
+      }
+    },
+    {
+      "core": "3.1.4",
+      "completed_at": "2026-12-11T12:00:30Z",
+      "status": "failed",
+      "test_count": 144,
+      "passed_count": 29,
+      "skipped_count": 25,
+      "failed_count": 76,
+      "errored_count": 14,
+      "test_outcomes": {
+        "test/site/core/aggregated_status_spec.rb#Site::Core#Aggregated Status#can be requested": "skipped",
+        "test/site/core/aggregated_status_spec.rb#Site::Core#Aggregated Status#uses null for functional position/state": "passed",
+        "test/site/core/aggregated_status_spec.rb#Site::Core#Aggregated Status#omits functional position/state": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.1": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.2": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.3": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.4": "passed",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.5": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.2.0": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.2.1": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.2.2": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.3.0": "skipped",
+        "test/site/core/disconnect_spec.rb#Site::Core#Connection#is closed if watchdogs are not acknowledged": "passed",
+        "test/site/core/disconnect_spec.rb#Site::Core#Connection#is not closed if watchdogs are not received": "passed",
+        "test/site/core/message_buffer_spec.rb#Site::Core#Message Buffer#marks buffered status values as old for rsmp 3.2.0 and later": "skipped",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for aggregated status timestamp": "skipped",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#emergency route is read with S0006": "skipped",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#emergency route is read with S0035": "skipped",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#can be activated with M0005 and read with S0006": "skipped",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#emergency routes can be activated with M0005 and read with S0035": "skipped",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#is read with S0003 with extended input status": "skipped",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#startup status is read with S0005 by intersection": "skipped",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#is read with S0004 with extended output status": "skipped",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#list size is read with S0018": "skipped",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#can be requested with M0022": "skipped",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#status can be fetched with S0033": "skipped",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#status can be subscribed to with S0033": "skipped",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#becomes completed when cancelled": "skipped",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#becomes stale if not cancelled": "skipped",
+        "test/site/core/message_buffer_spec.rb#Site::Core#Message Buffer#sends status updates timestamped during the communication outage": "failed",
+        "test/site/tlc/alarm_spec.rb#Site::Tlc::Alarm#raises A0302 when input is activated": "failed",
+        "test/site/tlc/alarm_spec.rb#Site::Tlc::Alarm#can acknowledge A0302": "failed",
+        "test/site/tlc/alarm_spec.rb#Site::Tlc::Alarm#can suspende and resume A0302": "failed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#can be read with S0096": "failed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#can be set with M0104": "failed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#list size is read with S0016": "failed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#status is read with S0002": "failed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#forcing is read with S0021": "failed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#forcing is set with M0008": "failed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#sensitivity is read with S0031": "failed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#is read with S0003": "failed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#forcing is read with S0029": "failed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#is activated with M0006": "failed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#series is activated with M0013": "failed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#sensitivity is set with M0021": "failed",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns a command response with age=undefined if compoent id is unknown": "failed",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns NotAck if command code id is unknown": "failed",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns NotAck if attribute is missing": "failed",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns NotAck if command name is bad": "failed",
+        "test/site/tlc/invalid_status_spec.rb#Site::Tlc::InvalidStatus#return a command response with age=undefined when component id is unknown": "failed",
+        "test/site/tlc/invalid_status_spec.rb#Site::Tlc::InvalidStatus#returns NotAck when status code is unknown": "failed",
+        "test/site/tlc/invalid_status_spec.rb#Site::Tlc::InvalidStatus#returns NotAck when status name is unknown": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#control mode is read with S0020": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#startup status is read with S0005": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#switched on is read with S0007": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#switched on is read with S0007 with source": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#manual control is read with S0008": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#fixed time control is read with S0009": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#isolated control is read with S0010": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#coordinated control is read with S0032": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#yellow flash can be read with S0011": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#all red can be read with S0012": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#police key can be read with S0013": "failed",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#is read with S0004": "failed",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#forcing is read with S0030": "failed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#is ordered to green with M0010": "failed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#is ordered to red with M0011": "failed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#state is read with S0001": "failed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#red/green predictions is read with S0025": "failed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#list size is read with S0017": "failed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#follow startup sequence after yellow flash": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#currently active is read with S0014": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#currently active is set with M0002": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#list is read with S0022": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#week table is read with S0026": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#week table is set with M0016": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#day table is read with S0027": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#day table is set with M0017": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#version is read with S0097": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#config is read with S0098": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#dynamic bands are read with S0023": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#dynamic bands are set with M0014": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#dynamic bands values can be changed and read back": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#timeout for dynamic bands is set with M0023": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#offset is read with S0024": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#offset is set with M0015": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#cycle time is read with S0028": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#cycle time is set with M0018": "failed",
+        "test/site/tlc/subscribe_spec.rb#Site::Tlc::Subscribe#can be turned on and off for S0001": "failed",
+        "test/site/tlc/subscribe_spec.rb#Site::Tlc::Subscribe#can change interval during active subscription": "failed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#operator logged in/out of OP-panel is read with S0091": "failed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#operator logged in/out of web-interface is read with S0092": "failed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#version is read with S0095": "failed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#security code is set with M0103": "failed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#security code is rejected when incorrect": "failed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#number of vehicles for a single detector is read with S0201": "failed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#number of vehicles for all detectors is read with S0205": "failed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#vehicle speed for a single detector is read with S0202": "failed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#vehicle speed for all detectors is read with S0206": "failed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#occupancy for a single detector is read with S0203": "failed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#occupancy for all detectors is read with S0207": "failed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#classification for a single detector is read with S0204": "failed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#classification for all detectors is read with S0208": "failed",
+        "test/site/tlc/traffic_situations_spec.rb#Site::Tlc::TrafficSituations#is read with S0015": "failed",
+        "test/site/tlc/traffic_situations_spec.rb#Site::Tlc::TrafficSituations#list size is read with S0019": "failed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for S0096 status response": "errored",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for S0096 response timestamp": "errored",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for M0001 response timestamp": "errored",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for M0104 response timestamp": "errored",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for alarm timestamp": "errored",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for watchdog timestamp": "errored",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#forcing is set with M0019": "errored",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#fixed time control can be activated with M0007": "errored",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#yellow flash can be activated with M0001": "errored",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#yellow flash affects all signal groups": "errored",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#dark mode can be activated with M0001": "errored",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#can use yellow flash with a timeout of one minute": "errored",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#forcing is set with M0020": "errored",
+        "test/site/tlc/traffic_situations_spec.rb#Site::Tlc::TrafficSituations#is set with M0003": "errored"
+      },
+      "log_artifact": "validator-tecsen-lasemaforica-cartesio-core-3.1.4-run-48770867345-1430-1.log",
+      "report_artifact": "compliance-tecsen-lasemaforica-cartesio-core-3.1.4-run-48770867345-1430-1.json",
+      "report_artifact_id": 16519298460,
+      "failures": [
+        {
+          "id": "test/site/core/message_buffer_spec.rb:100",
+          "message": "describe Message Buffer it sends status updates timestamped during the communication outage test/site/core/message_buffer_spec.rb:97\n\t✗ Connection ended (internal_failure) test/site/core/message_buffer_spec.rb:100",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/core/message_buffer_spec.rb",
+            "line": 100
+          },
+          "type": "Sus::Assertions::Assert"
+        },
+        {
+          "id": "test/site/tlc/alarm_spec.rb:28",
+          "message": "describe Site::Tlc::Alarm it raises A0302 when input is activated test/site/tlc/alarm_spec.rb:27\n\t✗ Connection ended (internal_failure) test/site/tlc/alarm_spec.rb:28",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/tlc/alarm_spec.rb",
+            "line": 28
+          },
+          "type": "Sus::Assertions::Assert"
+        },
+        {
+          "id": "test/site/tlc/alarm_spec.rb:57",
+          "message": "describe Site::Tlc::Alarm it can acknowledge A0302 test/site/tlc/alarm_spec.rb:56\n\t✗ Connection ended (internal_failure) test/site/tlc/alarm_spec.rb:57",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/tlc/alarm_spec.rb",
+            "line": 57
+          },
+          "type": "Sus::Assertions::Assert"
+        },
+        {
+          "id": "test/site/tlc/alarm_spec.rb:115",
+          "message": "describe Site::Tlc::Alarm it can suspende and resume A0302 test/site/tlc/alarm_spec.rb:114\n\t✗ Cannot send Alarm: connection is disconnected test/site/tlc/alarm_spec.rb:115",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/tlc/alarm_spec.rb",
+            "line": 115
+          },
+          "type": "Sus::Assertions::Assert"
+        },
+        {
+          "id": "test/site/tlc/clock_spec.rb:20",
+          "message": "describe Site::Tlc::Clock it can be read with S0096 test/site/tlc/clock_spec.rb:19\n\t✗ Connection ended (internal_failure) test/site/tlc/clock_spec.rb:20",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/tlc/clock_spec.rb",
+            "line": 20
+          },
+          "type": "Sus::Assertions::Assert"
+        },
+        {
+          "id": "test/site/tlc/clock_spec.rb:32",
+          "message": "describe Site::Tlc::Clock it can be set with M0104 test/site/tlc/clock_spec.rb:31\n\t✗ Connection ended (internal_failure) test/site/tlc/clock_spec.rb:32",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/tlc/clock_spec.rb",
+            "line": 32
+          },
+          "type": "Sus::Assertions::Assert"
+        },
+        {
+          "id": "test/site/tlc/detector_logics_spec.rb:11",
+          "message": "describe Site::Tlc::DetectorLogics it list size is read with S0016 test/site/tlc/detector_logics_spec.rb:10\n\t✗ Connection ended (internal_failure) test/site/tlc/detector_logics_spec.rb:11",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/tlc/detector_logics_spec.rb",
+            "line": 11
+          },
+          "type": "Sus::Assertions::Assert"
+        },
+        {
+          "id": "test/site/tlc/detector_logics_spec.rb:23",
+          "message": "describe Site::Tlc::DetectorLogics it status is read with S0002 test/site/tlc/detector_logics_spec.rb:22\n\t✗ Connection ended (internal_failure) test/site/tlc/detector_logics_spec.rb:23",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/tlc/detector_logics_spec.rb",
+            "line": 23
+          },
+          "type": "Sus::Assertions::Assert"
+        },
+        {
+          "id": "test/site/tlc/detector_logics_spec.rb:35",
+          "message": "describe Site::Tlc::DetectorLogics it forcing is read with S0021 test/site/tlc/detector_logics_spec.rb:34\n\t✗ Connection ended (internal_failure) test/site/tlc/detector_logics_spec.rb:35",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/tlc/detector_logics_spec.rb",
+            "line": 35
+          },
+          "type": "Sus::Assertions::Assert"
+        },
+        {
+          "id": "test/site/tlc/detector_logics_spec.rb:47",
+          "message": "describe Site::Tlc::DetectorLogics it forcing is set with M0008 test/site/tlc/detector_logics_spec.rb:46\n\t✗ Connection ended (internal_failure) test/site/tlc/detector_logics_spec.rb:47",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/tlc/detector_logics_spec.rb",
+            "line": 47
+          },
+          "type": "Sus::Assertions::Assert"
+        }
+      ],
+      "traffic": {
+        "received": {
+          "messages": 44640,
+          "bytes": 20249805,
+          "by_type": {
+            "Version": {
+              "count": 275,
+              "payload_bytes": 75985,
+              "min_payload_bytes": 273,
+              "max_payload_bytes": 278
+            },
+            "MessageAck": {
+              "count": 193,
+              "payload_bytes": 16984,
+              "min_payload_bytes": 88,
+              "max_payload_bytes": 88
+            },
+            "Watchdog": {
+              "count": 183,
+              "payload_bytes": 21960,
+              "min_payload_bytes": 120,
+              "max_payload_bytes": 120
+            },
+            "AggregatedStatus": {
+              "count": 97,
+              "payload_bytes": 25929,
+              "min_payload_bytes": 267,
+              "max_payload_bytes": 282
+            },
+            "Alarm": {
+              "count": 43892,
+              "payload_bytes": 20064307,
+              "min_payload_bytes": 292,
+              "max_payload_bytes": 511
+            }
+          }
+        },
+        "sent": {
+          "messages": 44454,
+          "bytes": 3803301,
+          "by_type": {
+            "MessageAck": {
+              "count": 43459,
+              "payload_bytes": 3607097,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 92,
+              "payload_bytes": 13447,
+              "min_payload_bytes": 146,
+              "max_payload_bytes": 151
+            },
+            "Watchdog": {
+              "count": 92,
+              "payload_bytes": 10396,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusUnsubscribe": {
+              "count": 2,
+              "payload_bytes": 3646,
+              "min_payload_bytes": 172,
+              "max_payload_bytes": 3474
+            },
+            "MessageNotAck": {
+              "count": 716,
+              "payload_bytes": 100284,
+              "min_payload_bytes": 130,
+              "max_payload_bytes": 147
+            },
+            "StatusSubscribe": {
+              "count": 6,
+              "payload_bytes": 1133,
+              "min_payload_bytes": 180,
+              "max_payload_bytes": 217
+            },
+            "CommandRequest": {
+              "count": 36,
+              "payload_bytes": 12773,
+              "min_payload_bytes": 136,
+              "max_payload_bytes": 507
+            },
+            "Alarm": {
+              "count": 2,
+              "payload_bytes": 343,
+              "min_payload_bytes": 171,
+              "max_payload_bytes": 172
+            },
+            "StatusRequest": {
+              "count": 49,
+              "payload_bytes": 9728,
+              "min_payload_bytes": 159,
+              "max_payload_bytes": 397
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.2.1"
+      }
+    },
+    {
+      "core": "3.1.5",
+      "completed_at": "2026-12-11T13:44:58Z",
+      "status": "failed",
+      "test_count": 142,
+      "passed_count": 28,
+      "skipped_count": 23,
+      "failed_count": 76,
+      "errored_count": 15,
+      "test_outcomes": {
+        "test/site/core/aggregated_status_spec.rb#Site::Core#Aggregated Status#can be requested": "passed",
+        "test/site/core/aggregated_status_spec.rb#Site::Core#Aggregated Status#uses null for functional position/state": "passed",
+        "test/site/core/aggregated_status_spec.rb#Site::Core#Aggregated Status#omits functional position/state": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.1": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.2": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.3": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.4": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.5": "passed",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.2.0": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.2.1": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.2.2": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.3.0": "skipped",
+        "test/site/core/disconnect_spec.rb#Site::Core#Connection#is closed if watchdogs are not acknowledged": "passed",
+        "test/site/core/disconnect_spec.rb#Site::Core#Connection#is not closed if watchdogs are not received": "passed",
+        "test/site/core/message_buffer_spec.rb#Site::Core#Message Buffer#marks buffered status values as old for rsmp 3.2.0 and later": "skipped",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#emergency route is read with S0006": "skipped",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#emergency route is read with S0035": "skipped",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#can be activated with M0005 and read with S0006": "skipped",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#emergency routes can be activated with M0005 and read with S0035": "skipped",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#is read with S0003 with extended input status": "skipped",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#startup status is read with S0005 by intersection": "skipped",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#is read with S0004 with extended output status": "skipped",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#list size is read with S0018": "skipped",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#can be requested with M0022": "skipped",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#status can be fetched with S0033": "skipped",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#status can be subscribed to with S0033": "skipped",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#becomes completed when cancelled": "skipped",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#becomes stale if not cancelled": "skipped",
+        "test/site/core/message_buffer_spec.rb#Site::Core#Message Buffer#sends status updates timestamped during the communication outage": "failed",
+        "test/site/tlc/alarm_spec.rb#Site::Tlc::Alarm#raises A0302 when input is activated": "failed",
+        "test/site/tlc/alarm_spec.rb#Site::Tlc::Alarm#can acknowledge A0302": "failed",
+        "test/site/tlc/alarm_spec.rb#Site::Tlc::Alarm#can suspende and resume A0302": "failed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#can be read with S0096": "failed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#can be set with M0104": "failed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#list size is read with S0016": "failed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#status is read with S0002": "failed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#forcing is read with S0021": "failed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#forcing is set with M0008": "failed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#sensitivity is read with S0031": "failed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#is read with S0003": "failed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#forcing is read with S0029": "failed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#is activated with M0006": "failed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#series is activated with M0013": "failed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#sensitivity is set with M0021": "failed",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns a command response with age=undefined if compoent id is unknown": "failed",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns NotAck if command code id is unknown": "failed",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns NotAck if attribute is missing": "failed",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns NotAck if command name is bad": "failed",
+        "test/site/tlc/invalid_status_spec.rb#Site::Tlc::InvalidStatus#return a command response with age=undefined when component id is unknown": "failed",
+        "test/site/tlc/invalid_status_spec.rb#Site::Tlc::InvalidStatus#returns NotAck when status code is unknown": "failed",
+        "test/site/tlc/invalid_status_spec.rb#Site::Tlc::InvalidStatus#returns NotAck when status name is unknown": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#control mode is read with S0020": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#startup status is read with S0005": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#switched on is read with S0007": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#switched on is read with S0007 with source": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#manual control is read with S0008": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#fixed time control is read with S0009": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#isolated control is read with S0010": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#coordinated control is read with S0032": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#yellow flash can be read with S0011": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#all red can be read with S0012": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#police key can be read with S0013": "failed",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#is read with S0004": "failed",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#forcing is read with S0030": "failed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#is ordered to green with M0010": "failed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#is ordered to red with M0011": "failed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#state is read with S0001": "failed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#red/green predictions is read with S0025": "failed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#list size is read with S0017": "failed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#follow startup sequence after yellow flash": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#currently active is read with S0014": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#currently active is set with M0002": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#list is read with S0022": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#week table is read with S0026": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#week table is set with M0016": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#day table is read with S0027": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#day table is set with M0017": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#version is read with S0097": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#config is read with S0098": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#dynamic bands are read with S0023": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#dynamic bands are set with M0014": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#dynamic bands values can be changed and read back": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#timeout for dynamic bands is set with M0023": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#offset is read with S0024": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#offset is set with M0015": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#cycle time is read with S0028": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#cycle time is set with M0018": "failed",
+        "test/site/tlc/subscribe_spec.rb#Site::Tlc::Subscribe#can be turned on and off for S0001": "failed",
+        "test/site/tlc/subscribe_spec.rb#Site::Tlc::Subscribe#can change interval during active subscription": "failed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#operator logged in/out of OP-panel is read with S0091": "failed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#operator logged in/out of web-interface is read with S0092": "failed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#version is read with S0095": "failed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#security code is set with M0103": "failed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#security code is rejected when incorrect": "failed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#number of vehicles for a single detector is read with S0201": "failed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#number of vehicles for all detectors is read with S0205": "failed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#vehicle speed for a single detector is read with S0202": "failed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#vehicle speed for all detectors is read with S0206": "failed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#occupancy for a single detector is read with S0203": "failed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#occupancy for all detectors is read with S0207": "failed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#classification for a single detector is read with S0204": "failed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#classification for all detectors is read with S0208": "failed",
+        "test/site/tlc/traffic_situations_spec.rb#Site::Tlc::TrafficSituations#is read with S0015": "failed",
+        "test/site/tlc/traffic_situations_spec.rb#Site::Tlc::TrafficSituations#list size is read with S0019": "failed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for S0096 status response": "errored",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for S0096 response timestamp": "errored",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for aggregated status timestamp": "errored",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for M0001 response timestamp": "errored",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for M0104 response timestamp": "errored",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for alarm timestamp": "errored",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for watchdog timestamp": "errored",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#forcing is set with M0019": "errored",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#fixed time control can be activated with M0007": "errored",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#yellow flash can be activated with M0001": "errored",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#yellow flash affects all signal groups": "errored",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#dark mode can be activated with M0001": "errored",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#can use yellow flash with a timeout of one minute": "errored",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#forcing is set with M0020": "errored",
+        "test/site/tlc/traffic_situations_spec.rb#Site::Tlc::TrafficSituations#is set with M0003": "errored"
+      },
+      "log_artifact": "validator-tecsen-lasemaforica-cartesio-core-3.1.5-run-48770867345-1430-1.log",
+      "report_artifact": "compliance-tecsen-lasemaforica-cartesio-core-3.1.5-run-48770867345-1430-1.json",
+      "report_artifact_id": 16526618603,
+      "failures": [
+        {
+          "id": "test/site/core/message_buffer_spec.rb:100",
+          "message": "describe Message Buffer it sends status updates timestamped during the communication outage test/site/core/message_buffer_spec.rb:97\n\t✗ Connection ended (internal_failure) test/site/core/message_buffer_spec.rb:100",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/core/message_buffer_spec.rb",
+            "line": 100
+          },
+          "type": "Sus::Assertions::Assert"
+        },
+        {
+          "id": "test/site/tlc/alarm_spec.rb:28",
+          "message": "describe Site::Tlc::Alarm it raises A0302 when input is activated test/site/tlc/alarm_spec.rb:27\n\t✗ Connection ended (internal_failure) test/site/tlc/alarm_spec.rb:28",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/tlc/alarm_spec.rb",
+            "line": 28
+          },
+          "type": "Sus::Assertions::Assert"
+        },
+        {
+          "id": "test/site/tlc/alarm_spec.rb:57",
+          "message": "describe Site::Tlc::Alarm it can acknowledge A0302 test/site/tlc/alarm_spec.rb:56\n\t✗ Connection ended (internal_failure) test/site/tlc/alarm_spec.rb:57",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/tlc/alarm_spec.rb",
+            "line": 57
+          },
+          "type": "Sus::Assertions::Assert"
+        },
+        {
+          "id": "test/site/tlc/alarm_spec.rb:115",
+          "message": "describe Site::Tlc::Alarm it can suspende and resume A0302 test/site/tlc/alarm_spec.rb:114\n\t✗ Cannot send Alarm: connection is disconnected test/site/tlc/alarm_spec.rb:115",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/tlc/alarm_spec.rb",
+            "line": 115
+          },
+          "type": "Sus::Assertions::Assert"
+        },
+        {
+          "id": "test/site/tlc/clock_spec.rb:20",
+          "message": "describe Site::Tlc::Clock it can be read with S0096 test/site/tlc/clock_spec.rb:19\n\t✗ Connection ended (internal_failure) test/site/tlc/clock_spec.rb:20",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/tlc/clock_spec.rb",
+            "line": 20
+          },
+          "type": "Sus::Assertions::Assert"
+        },
+        {
+          "id": "test/site/tlc/clock_spec.rb:32",
+          "message": "describe Site::Tlc::Clock it can be set with M0104 test/site/tlc/clock_spec.rb:31\n\t✗ Connection ended (internal_failure) test/site/tlc/clock_spec.rb:32",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/tlc/clock_spec.rb",
+            "line": 32
+          },
+          "type": "Sus::Assertions::Assert"
+        },
+        {
+          "id": "test/site/tlc/detector_logics_spec.rb:11",
+          "message": "describe Site::Tlc::DetectorLogics it list size is read with S0016 test/site/tlc/detector_logics_spec.rb:10\n\t✗ Connection ended (internal_failure) test/site/tlc/detector_logics_spec.rb:11",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/tlc/detector_logics_spec.rb",
+            "line": 11
+          },
+          "type": "Sus::Assertions::Assert"
+        },
+        {
+          "id": "test/site/tlc/detector_logics_spec.rb:23",
+          "message": "describe Site::Tlc::DetectorLogics it status is read with S0002 test/site/tlc/detector_logics_spec.rb:22\n\t✗ Connection ended (internal_failure) test/site/tlc/detector_logics_spec.rb:23",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/tlc/detector_logics_spec.rb",
+            "line": 23
+          },
+          "type": "Sus::Assertions::Assert"
+        },
+        {
+          "id": "test/site/tlc/detector_logics_spec.rb:35",
+          "message": "describe Site::Tlc::DetectorLogics it forcing is read with S0021 test/site/tlc/detector_logics_spec.rb:34\n\t✗ Connection ended (internal_failure) test/site/tlc/detector_logics_spec.rb:35",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/tlc/detector_logics_spec.rb",
+            "line": 35
+          },
+          "type": "Sus::Assertions::Assert"
+        },
+        {
+          "id": "test/site/tlc/detector_logics_spec.rb:47",
+          "message": "describe Site::Tlc::DetectorLogics it forcing is set with M0008 test/site/tlc/detector_logics_spec.rb:46\n\t✗ Connection ended (internal_failure) test/site/tlc/detector_logics_spec.rb:47",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/tlc/detector_logics_spec.rb",
+            "line": 47
+          },
+          "type": "Sus::Assertions::Assert"
+        }
+      ],
+      "traffic": {
+        "received": {
+          "messages": 45255,
+          "bytes": 20533585,
+          "by_type": {
+            "Version": {
+              "count": 278,
+              "payload_bytes": 76814,
+              "min_payload_bytes": 273,
+              "max_payload_bytes": 278
+            },
+            "MessageAck": {
+              "count": 197,
+              "payload_bytes": 17336,
+              "min_payload_bytes": 88,
+              "max_payload_bytes": 88
+            },
+            "Watchdog": {
+              "count": 186,
+              "payload_bytes": 22320,
+              "min_payload_bytes": 120,
+              "max_payload_bytes": 120
+            },
+            "AggregatedStatus": {
+              "count": 100,
+              "payload_bytes": 26745,
+              "min_payload_bytes": 267,
+              "max_payload_bytes": 282
+            },
+            "Alarm": {
+              "count": 44494,
+              "payload_bytes": 20345115,
+              "min_payload_bytes": 302,
+              "max_payload_bytes": 511
+            }
+          }
+        },
+        "sent": {
+          "messages": 45066,
+          "bytes": 3855087,
+          "by_type": {
+            "MessageAck": {
+              "count": 44071,
+              "payload_bytes": 3657893,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 93,
+              "payload_bytes": 13593,
+              "min_payload_bytes": 146,
+              "max_payload_bytes": 151
+            },
+            "Watchdog": {
+              "count": 93,
+              "payload_bytes": 10509,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusUnsubscribe": {
+              "count": 2,
+              "payload_bytes": 3646,
+              "min_payload_bytes": 172,
+              "max_payload_bytes": 3474
+            },
+            "AggregatedStatusRequest": {
+              "count": 1,
+              "payload_bytes": 136,
+              "min_payload_bytes": 136,
+              "max_payload_bytes": 136
+            },
+            "MessageNotAck": {
+              "count": 712,
+              "payload_bytes": 99680,
+              "min_payload_bytes": 140,
+              "max_payload_bytes": 140
+            },
+            "StatusSubscribe": {
+              "count": 6,
+              "payload_bytes": 1213,
+              "min_payload_bytes": 192,
+              "max_payload_bytes": 239
+            },
+            "CommandRequest": {
+              "count": 37,
+              "payload_bytes": 13280,
+              "min_payload_bytes": 136,
+              "max_payload_bytes": 507
+            },
+            "Alarm": {
+              "count": 2,
+              "payload_bytes": 343,
+              "min_payload_bytes": 171,
+              "max_payload_bytes": 172
+            },
+            "StatusRequest": {
+              "count": 49,
+              "payload_bytes": 9728,
+              "min_payload_bytes": 159,
+              "max_payload_bytes": 397
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.2.1"
+      }
+    },
+    {
+      "core": "3.2.0",
+      "completed_at": "2026-12-11T16:43:03Z",
+      "status": "passed",
+      "test_count": 133,
+      "passed_count": 119,
+      "skipped_count": 14,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/site/core/aggregated_status_spec.rb#Site::Core#Aggregated Status#can be requested": "passed",
+        "test/site/core/aggregated_status_spec.rb#Site::Core#Aggregated Status#uses null for functional position/state": "passed",
+        "test/site/core/aggregated_status_spec.rb#Site::Core#Aggregated Status#omits functional position/state": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.1": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.2": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.3": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.4": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.5": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.2.0": "passed",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.2.1": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.2.2": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.3.0": "skipped",
+        "test/site/core/disconnect_spec.rb#Site::Core#Connection#is closed if watchdogs are not acknowledged": "passed",
+        "test/site/core/disconnect_spec.rb#Site::Core#Connection#is not closed if watchdogs are not received": "passed",
+        "test/site/core/message_buffer_spec.rb#Site::Core#Message Buffer#sends status updates timestamped during the communication outage": "passed",
+        "test/site/core/message_buffer_spec.rb#Site::Core#Message Buffer#marks buffered status values as old for rsmp 3.2.0 and later": "passed",
+        "test/site/tlc/alarm_spec.rb#Site::Tlc::Alarm#raises A0302 when input is activated": "passed",
+        "test/site/tlc/alarm_spec.rb#Site::Tlc::Alarm#can acknowledge A0302": "passed",
+        "test/site/tlc/alarm_spec.rb#Site::Tlc::Alarm#can suspende and resume A0302": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#can be read with S0096": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#can be set with M0104": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for S0096 status response": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for S0096 response timestamp": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for aggregated status timestamp": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for M0001 response timestamp": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for M0104 response timestamp": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for alarm timestamp": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for watchdog timestamp": "passed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#list size is read with S0016": "passed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#status is read with S0002": "passed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#forcing is read with S0021": "passed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#forcing is set with M0008": "passed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#sensitivity is read with S0031": "passed",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#emergency route is read with S0006": "skipped",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#emergency route is read with S0035": "passed",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#can be activated with M0005 and read with S0006": "skipped",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#emergency routes can be activated with M0005 and read with S0035": "passed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#is read with S0003 with extended input status": "skipped",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#is read with S0003": "passed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#forcing is read with S0029": "passed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#forcing is set with M0019": "passed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#is activated with M0006": "passed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#series is activated with M0013": "passed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#sensitivity is set with M0021": "passed",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns a command response with age=undefined if compoent id is unknown": "passed",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns NotAck if command code id is unknown": "passed",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns NotAck if attribute is missing": "passed",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns NotAck if command name is bad": "passed",
+        "test/site/tlc/invalid_status_spec.rb#Site::Tlc::InvalidStatus#return a command response with age=undefined when component id is unknown": "passed",
+        "test/site/tlc/invalid_status_spec.rb#Site::Tlc::InvalidStatus#returns NotAck when status code is unknown": "passed",
+        "test/site/tlc/invalid_status_spec.rb#Site::Tlc::InvalidStatus#returns NotAck when status name is unknown": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#control mode is read with S0020": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#startup status is read with S0005": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#startup status is read with S0005 by intersection": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#switched on is read with S0007": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#switched on is read with S0007 with source": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#manual control is read with S0008": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#fixed time control is read with S0009": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#fixed time control can be activated with M0007": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#isolated control is read with S0010": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#coordinated control is read with S0032": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#yellow flash can be read with S0011": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#yellow flash can be activated with M0001": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#yellow flash affects all signal groups": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#all red can be read with S0012": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#police key can be read with S0013": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#dark mode can be activated with M0001": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#can use yellow flash with a timeout of one minute": "passed",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#is read with S0004 with extended output status": "skipped",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#is read with S0004": "passed",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#forcing is read with S0030": "passed",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#forcing is set with M0020": "passed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#is ordered to green with M0010": "passed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#is ordered to red with M0011": "passed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#state is read with S0001": "passed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#red/green predictions is read with S0025": "passed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#list size is read with S0017": "passed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#follow startup sequence after yellow flash": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#currently active is read with S0014": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#currently active is set with M0002": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#list size is read with S0018": "skipped",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#list is read with S0022": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#week table is read with S0026": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#week table is set with M0016": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#day table is read with S0027": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#day table is set with M0017": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#version is read with S0097": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#config is read with S0098": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#dynamic bands are read with S0023": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#dynamic bands are set with M0014": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#dynamic bands values can be changed and read back": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#timeout for dynamic bands is set with M0023": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#offset is read with S0024": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#offset is set with M0015": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#cycle time is read with S0028": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#cycle time is set with M0018": "passed",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#can be requested with M0022": "passed",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#status can be fetched with S0033": "passed",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#status can be subscribed to with S0033": "passed",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#becomes completed when cancelled": "passed",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#becomes stale if not cancelled": "passed",
+        "test/site/tlc/subscribe_spec.rb#Site::Tlc::Subscribe#can be turned on and off for S0001": "passed",
+        "test/site/tlc/subscribe_spec.rb#Site::Tlc::Subscribe#can change interval during active subscription": "passed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#operator logged in/out of OP-panel is read with S0091": "passed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#operator logged in/out of web-interface is read with S0092": "passed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#version is read with S0095": "passed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#security code is set with M0103": "passed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#security code is rejected when incorrect": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#number of vehicles for a single detector is read with S0201": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#number of vehicles for all detectors is read with S0205": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#vehicle speed for a single detector is read with S0202": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#vehicle speed for all detectors is read with S0206": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#occupancy for a single detector is read with S0203": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#occupancy for all detectors is read with S0207": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#classification for a single detector is read with S0204": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#classification for all detectors is read with S0208": "passed",
+        "test/site/tlc/traffic_situations_spec.rb#Site::Tlc::TrafficSituations#is read with S0015": "passed",
+        "test/site/tlc/traffic_situations_spec.rb#Site::Tlc::TrafficSituations#is set with M0003": "passed",
+        "test/site/tlc/traffic_situations_spec.rb#Site::Tlc::TrafficSituations#list size is read with S0019": "passed"
+      },
+      "log_artifact": "validator-tecsen-lasemaforica-cartesio-core-3.2.0-run-48770867345-1430-1.log",
+      "report_artifact": "compliance-tecsen-lasemaforica-cartesio-core-3.2.0-run-48770867345-1430-1.json",
+      "report_artifact_id": 16547135084,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 1979,
+          "bytes": 742444,
+          "by_type": {
+            "Version": {
+              "count": 8,
+              "payload_bytes": 2224,
+              "min_payload_bytes": 278,
+              "max_payload_bytes": 278
+            },
+            "MessageAck": {
+              "count": 377,
+              "payload_bytes": 33176,
+              "min_payload_bytes": 88,
+              "max_payload_bytes": 88
+            },
+            "Watchdog": {
+              "count": 33,
+              "payload_bytes": 3960,
+              "min_payload_bytes": 120,
+              "max_payload_bytes": 120
+            },
+            "AggregatedStatus": {
+              "count": 9,
+              "payload_bytes": 2538,
+              "min_payload_bytes": 282,
+              "max_payload_bytes": 282
+            },
+            "Alarm": {
+              "count": 1223,
+              "payload_bytes": 539496,
+              "min_payload_bytes": 302,
+              "max_payload_bytes": 496
+            },
+            "StatusUpdate": {
+              "count": 148,
+              "payload_bytes": 50348,
+              "min_payload_bytes": 246,
+              "max_payload_bytes": 623
+            },
+            "CommandResponse": {
+              "count": 115,
+              "payload_bytes": 50965,
+              "min_payload_bytes": 310,
+              "max_payload_bytes": 610
+            },
+            "StatusResponse": {
+              "count": 60,
+              "payload_bytes": 57039,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 36752
+            },
+            "MessageNotAck": {
+              "count": 6,
+              "payload_bytes": 719,
+              "min_payload_bytes": 118,
+              "max_payload_bytes": 122
+            }
+          }
+        },
+        "sent": {
+          "messages": 1977,
+          "bytes": 232144,
+          "by_type": {
+            "MessageAck": {
+              "count": 1594,
+              "payload_bytes": 132302,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 8,
+              "payload_bytes": 1208,
+              "min_payload_bytes": 151,
+              "max_payload_bytes": 151
+            },
+            "Watchdog": {
+              "count": 15,
+              "payload_bytes": 1695,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusUnsubscribe": {
+              "count": 86,
+              "payload_bytes": 19040,
+              "min_payload_bytes": 166,
+              "max_payload_bytes": 3474
+            },
+            "AggregatedStatusRequest": {
+              "count": 2,
+              "payload_bytes": 272,
+              "min_payload_bytes": 136,
+              "max_payload_bytes": 136
+            },
+            "StatusSubscribe": {
+              "count": 86,
+              "payload_bytes": 18177,
+              "min_payload_bytes": 185,
+              "max_payload_bytes": 285
+            },
+            "CommandRequest": {
+              "count": 119,
+              "payload_bytes": 44332,
+              "min_payload_bytes": 136,
+              "max_payload_bytes": 521
+            },
+            "Alarm": {
+              "count": 5,
+              "payload_bytes": 894,
+              "min_payload_bytes": 171,
+              "max_payload_bytes": 209
+            },
+            "StatusRequest": {
+              "count": 62,
+              "payload_bytes": 12247,
+              "min_payload_bytes": 159,
+              "max_payload_bytes": 397
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.2.1"
+      }
+    },
+    {
+      "core": "3.2.1",
+      "completed_at": "2026-12-11T17:18:03Z",
+      "status": "passed",
+      "test_count": 133,
+      "passed_count": 119,
+      "skipped_count": 14,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/site/core/aggregated_status_spec.rb#Site::Core#Aggregated Status#can be requested": "passed",
+        "test/site/core/aggregated_status_spec.rb#Site::Core#Aggregated Status#uses null for functional position/state": "passed",
+        "test/site/core/aggregated_status_spec.rb#Site::Core#Aggregated Status#omits functional position/state": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.1": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.2": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.3": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.4": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.5": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.2.0": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.2.1": "passed",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.2.2": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.3.0": "skipped",
+        "test/site/core/disconnect_spec.rb#Site::Core#Connection#is closed if watchdogs are not acknowledged": "passed",
+        "test/site/core/disconnect_spec.rb#Site::Core#Connection#is not closed if watchdogs are not received": "passed",
+        "test/site/core/message_buffer_spec.rb#Site::Core#Message Buffer#sends status updates timestamped during the communication outage": "passed",
+        "test/site/core/message_buffer_spec.rb#Site::Core#Message Buffer#marks buffered status values as old for rsmp 3.2.0 and later": "passed",
+        "test/site/tlc/alarm_spec.rb#Site::Tlc::Alarm#raises A0302 when input is activated": "passed",
+        "test/site/tlc/alarm_spec.rb#Site::Tlc::Alarm#can acknowledge A0302": "passed",
+        "test/site/tlc/alarm_spec.rb#Site::Tlc::Alarm#can suspende and resume A0302": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#can be read with S0096": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#can be set with M0104": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for S0096 status response": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for S0096 response timestamp": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for aggregated status timestamp": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for M0001 response timestamp": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for M0104 response timestamp": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for alarm timestamp": "passed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for watchdog timestamp": "passed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#list size is read with S0016": "passed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#status is read with S0002": "passed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#forcing is read with S0021": "passed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#forcing is set with M0008": "passed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#sensitivity is read with S0031": "passed",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#emergency route is read with S0006": "skipped",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#emergency route is read with S0035": "passed",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#can be activated with M0005 and read with S0006": "skipped",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#emergency routes can be activated with M0005 and read with S0035": "passed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#is read with S0003 with extended input status": "skipped",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#is read with S0003": "passed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#forcing is read with S0029": "passed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#forcing is set with M0019": "passed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#is activated with M0006": "passed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#series is activated with M0013": "passed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#sensitivity is set with M0021": "passed",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns a command response with age=undefined if compoent id is unknown": "passed",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns NotAck if command code id is unknown": "passed",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns NotAck if attribute is missing": "passed",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns NotAck if command name is bad": "passed",
+        "test/site/tlc/invalid_status_spec.rb#Site::Tlc::InvalidStatus#return a command response with age=undefined when component id is unknown": "passed",
+        "test/site/tlc/invalid_status_spec.rb#Site::Tlc::InvalidStatus#returns NotAck when status code is unknown": "passed",
+        "test/site/tlc/invalid_status_spec.rb#Site::Tlc::InvalidStatus#returns NotAck when status name is unknown": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#control mode is read with S0020": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#startup status is read with S0005": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#startup status is read with S0005 by intersection": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#switched on is read with S0007": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#switched on is read with S0007 with source": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#manual control is read with S0008": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#fixed time control is read with S0009": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#fixed time control can be activated with M0007": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#isolated control is read with S0010": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#coordinated control is read with S0032": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#yellow flash can be read with S0011": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#yellow flash can be activated with M0001": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#yellow flash affects all signal groups": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#all red can be read with S0012": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#police key can be read with S0013": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#dark mode can be activated with M0001": "passed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#can use yellow flash with a timeout of one minute": "passed",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#is read with S0004 with extended output status": "skipped",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#is read with S0004": "passed",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#forcing is read with S0030": "passed",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#forcing is set with M0020": "passed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#is ordered to green with M0010": "passed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#is ordered to red with M0011": "passed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#state is read with S0001": "passed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#red/green predictions is read with S0025": "passed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#list size is read with S0017": "passed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#follow startup sequence after yellow flash": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#currently active is read with S0014": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#currently active is set with M0002": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#list size is read with S0018": "skipped",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#list is read with S0022": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#week table is read with S0026": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#week table is set with M0016": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#day table is read with S0027": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#day table is set with M0017": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#version is read with S0097": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#config is read with S0098": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#dynamic bands are read with S0023": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#dynamic bands are set with M0014": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#dynamic bands values can be changed and read back": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#timeout for dynamic bands is set with M0023": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#offset is read with S0024": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#offset is set with M0015": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#cycle time is read with S0028": "passed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#cycle time is set with M0018": "passed",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#can be requested with M0022": "passed",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#status can be fetched with S0033": "passed",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#status can be subscribed to with S0033": "passed",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#becomes completed when cancelled": "passed",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#becomes stale if not cancelled": "passed",
+        "test/site/tlc/subscribe_spec.rb#Site::Tlc::Subscribe#can be turned on and off for S0001": "passed",
+        "test/site/tlc/subscribe_spec.rb#Site::Tlc::Subscribe#can change interval during active subscription": "passed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#operator logged in/out of OP-panel is read with S0091": "passed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#operator logged in/out of web-interface is read with S0092": "passed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#version is read with S0095": "passed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#security code is set with M0103": "passed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#security code is rejected when incorrect": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#number of vehicles for a single detector is read with S0201": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#number of vehicles for all detectors is read with S0205": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#vehicle speed for a single detector is read with S0202": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#vehicle speed for all detectors is read with S0206": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#occupancy for a single detector is read with S0203": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#occupancy for all detectors is read with S0207": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#classification for a single detector is read with S0204": "passed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#classification for all detectors is read with S0208": "passed",
+        "test/site/tlc/traffic_situations_spec.rb#Site::Tlc::TrafficSituations#is read with S0015": "passed",
+        "test/site/tlc/traffic_situations_spec.rb#Site::Tlc::TrafficSituations#is set with M0003": "passed",
+        "test/site/tlc/traffic_situations_spec.rb#Site::Tlc::TrafficSituations#list size is read with S0019": "passed"
+      },
+      "log_artifact": "validator-tecsen-lasemaforica-cartesio-core-3.2.1-run-48770867345-1430-1.log",
+      "report_artifact": "compliance-tecsen-lasemaforica-cartesio-core-3.2.1-run-48770867345-1430-1.json",
+      "report_artifact_id": 16552160243,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 1992,
+          "bytes": 748937,
+          "by_type": {
+            "Version": {
+              "count": 8,
+              "payload_bytes": 2224,
+              "min_payload_bytes": 278,
+              "max_payload_bytes": 278
+            },
+            "MessageAck": {
+              "count": 377,
+              "payload_bytes": 33176,
+              "min_payload_bytes": 88,
+              "max_payload_bytes": 88
+            },
+            "Watchdog": {
+              "count": 33,
+              "payload_bytes": 3960,
+              "min_payload_bytes": 120,
+              "max_payload_bytes": 120
+            },
+            "AggregatedStatus": {
+              "count": 9,
+              "payload_bytes": 2538,
+              "min_payload_bytes": 282,
+              "max_payload_bytes": 282
+            },
+            "Alarm": {
+              "count": 1237,
+              "payload_bytes": 546051,
+              "min_payload_bytes": 302,
+              "max_payload_bytes": 496
+            },
+            "StatusUpdate": {
+              "count": 147,
+              "payload_bytes": 50268,
+              "min_payload_bytes": 246,
+              "max_payload_bytes": 623
+            },
+            "CommandResponse": {
+              "count": 115,
+              "payload_bytes": 50965,
+              "min_payload_bytes": 310,
+              "max_payload_bytes": 610
+            },
+            "StatusResponse": {
+              "count": 60,
+              "payload_bytes": 57044,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 36752
+            },
+            "MessageNotAck": {
+              "count": 6,
+              "payload_bytes": 719,
+              "min_payload_bytes": 118,
+              "max_payload_bytes": 122
+            }
+          }
+        },
+        "sent": {
+          "messages": 1990,
+          "bytes": 233236,
+          "by_type": {
+            "MessageAck": {
+              "count": 1607,
+              "payload_bytes": 133381,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 8,
+              "payload_bytes": 1208,
+              "min_payload_bytes": 151,
+              "max_payload_bytes": 151
+            },
+            "Watchdog": {
+              "count": 15,
+              "payload_bytes": 1695,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusUnsubscribe": {
+              "count": 86,
+              "payload_bytes": 19040,
+              "min_payload_bytes": 166,
+              "max_payload_bytes": 3474
+            },
+            "AggregatedStatusRequest": {
+              "count": 2,
+              "payload_bytes": 272,
+              "min_payload_bytes": 136,
+              "max_payload_bytes": 136
+            },
+            "StatusSubscribe": {
+              "count": 86,
+              "payload_bytes": 18177,
+              "min_payload_bytes": 185,
+              "max_payload_bytes": 285
+            },
+            "CommandRequest": {
+              "count": 119,
+              "payload_bytes": 44332,
+              "min_payload_bytes": 136,
+              "max_payload_bytes": 521
+            },
+            "Alarm": {
+              "count": 5,
+              "payload_bytes": 894,
+              "min_payload_bytes": 171,
+              "max_payload_bytes": 209
+            },
+            "StatusRequest": {
+              "count": 62,
+              "payload_bytes": 12247,
+              "min_payload_bytes": 159,
+              "max_payload_bytes": 397
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.2.1"
+      }
+    },
+    {
+      "core": "3.2.2",
+      "completed_at": "2026-12-11T12:56:25Z",
+      "status": "failed",
+      "test_count": 133,
+      "passed_count": 17,
+      "skipped_count": 14,
+      "failed_count": 87,
+      "errored_count": 15,
+      "test_outcomes": {
+        "test/site/core/aggregated_status_spec.rb#Site::Core#Aggregated Status#uses null for functional position/state": "passed",
+        "test/site/core/aggregated_status_spec.rb#Site::Core#Aggregated Status#omits functional position/state": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.1": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.2": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.3": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.4": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.1.5": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.2.0": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.2.1": "skipped",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.2.2": "passed",
+        "test/site/core/connect_spec.rb#Site::Core#Connection Sequence#is correct for rsmp version 3.3.0": "skipped",
+        "test/site/core/disconnect_spec.rb#Site::Core#Connection#is closed if watchdogs are not acknowledged": "passed",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#emergency route is read with S0006": "skipped",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#can be activated with M0005 and read with S0006": "skipped",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#is read with S0003 with extended input status": "skipped",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#is read with S0004 with extended output status": "skipped",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#list size is read with S0018": "skipped",
+        "test/site/core/aggregated_status_spec.rb#Site::Core#Aggregated Status#can be requested": "failed",
+        "test/site/core/disconnect_spec.rb#Site::Core#Connection#is not closed if watchdogs are not received": "failed",
+        "test/site/core/message_buffer_spec.rb#Site::Core#Message Buffer#sends status updates timestamped during the communication outage": "failed",
+        "test/site/core/message_buffer_spec.rb#Site::Core#Message Buffer#marks buffered status values as old for rsmp 3.2.0 and later": "failed",
+        "test/site/tlc/alarm_spec.rb#Site::Tlc::Alarm#raises A0302 when input is activated": "failed",
+        "test/site/tlc/alarm_spec.rb#Site::Tlc::Alarm#can acknowledge A0302": "failed",
+        "test/site/tlc/alarm_spec.rb#Site::Tlc::Alarm#can suspende and resume A0302": "failed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#can be read with S0096": "failed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#can be set with M0104": "failed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#list size is read with S0016": "failed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#status is read with S0002": "failed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#forcing is read with S0021": "failed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#forcing is set with M0008": "failed",
+        "test/site/tlc/detector_logics_spec.rb#Site::Tlc::DetectorLogics#sensitivity is read with S0031": "failed",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#emergency route is read with S0035": "failed",
+        "test/site/tlc/emergency_routes_spec.rb#Site::Tlc::EmergencyRoutes#emergency routes can be activated with M0005 and read with S0035": "failed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#is read with S0003": "failed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#forcing is read with S0029": "failed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#is activated with M0006": "failed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#series is activated with M0013": "failed",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#sensitivity is set with M0021": "failed",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns a command response with age=undefined if compoent id is unknown": "failed",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns NotAck if command code id is unknown": "failed",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns NotAck if attribute is missing": "failed",
+        "test/site/tlc/invalid_command_spec.rb#Site::Tlc::InvalidCommand#returns NotAck if command name is bad": "failed",
+        "test/site/tlc/invalid_status_spec.rb#Site::Tlc::InvalidStatus#return a command response with age=undefined when component id is unknown": "failed",
+        "test/site/tlc/invalid_status_spec.rb#Site::Tlc::InvalidStatus#returns NotAck when status code is unknown": "failed",
+        "test/site/tlc/invalid_status_spec.rb#Site::Tlc::InvalidStatus#returns NotAck when status name is unknown": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#control mode is read with S0020": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#startup status is read with S0005": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#startup status is read with S0005 by intersection": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#switched on is read with S0007": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#switched on is read with S0007 with source": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#manual control is read with S0008": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#fixed time control is read with S0009": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#isolated control is read with S0010": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#coordinated control is read with S0032": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#yellow flash can be read with S0011": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#all red can be read with S0012": "failed",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#police key can be read with S0013": "failed",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#is read with S0004": "failed",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#forcing is read with S0030": "failed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#is ordered to green with M0010": "failed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#is ordered to red with M0011": "failed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#state is read with S0001": "failed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#red/green predictions is read with S0025": "failed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#list size is read with S0017": "failed",
+        "test/site/tlc/signal_groups_spec.rb#Site::Tlc::SignalGroups#follow startup sequence after yellow flash": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#currently active is read with S0014": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#currently active is set with M0002": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#list is read with S0022": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#week table is read with S0026": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#week table is set with M0016": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#day table is read with S0027": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#day table is set with M0017": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#version is read with S0097": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#config is read with S0098": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#dynamic bands are read with S0023": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#dynamic bands are set with M0014": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#dynamic bands values can be changed and read back": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#timeout for dynamic bands is set with M0023": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#offset is read with S0024": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#offset is set with M0015": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#cycle time is read with S0028": "failed",
+        "test/site/tlc/signal_plans_spec.rb#Site::Tlc::SignalPlans#cycle time is set with M0018": "failed",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#can be requested with M0022": "failed",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#status can be fetched with S0033": "failed",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#status can be subscribed to with S0033": "failed",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#becomes completed when cancelled": "failed",
+        "test/site/tlc/signal_priority_spec.rb#Site::Tlc::SignalPriority#becomes stale if not cancelled": "failed",
+        "test/site/tlc/subscribe_spec.rb#Site::Tlc::Subscribe#can be turned on and off for S0001": "failed",
+        "test/site/tlc/subscribe_spec.rb#Site::Tlc::Subscribe#can change interval during active subscription": "failed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#operator logged in/out of OP-panel is read with S0091": "failed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#operator logged in/out of web-interface is read with S0092": "failed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#version is read with S0095": "failed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#security code is set with M0103": "failed",
+        "test/site/tlc/system_spec.rb#Site::Tlc::System#security code is rejected when incorrect": "failed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#number of vehicles for a single detector is read with S0201": "failed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#number of vehicles for all detectors is read with S0205": "failed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#vehicle speed for a single detector is read with S0202": "failed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#vehicle speed for all detectors is read with S0206": "failed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#occupancy for a single detector is read with S0203": "failed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#occupancy for all detectors is read with S0207": "failed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#classification for a single detector is read with S0204": "failed",
+        "test/site/tlc/traffic_data_spec.rb#Site::Tlc::TrafficData#classification for all detectors is read with S0208": "failed",
+        "test/site/tlc/traffic_situations_spec.rb#Site::Tlc::TrafficSituations#is read with S0015": "failed",
+        "test/site/tlc/traffic_situations_spec.rb#Site::Tlc::TrafficSituations#list size is read with S0019": "failed",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for S0096 status response": "errored",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for S0096 response timestamp": "errored",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for aggregated status timestamp": "errored",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for M0001 response timestamp": "errored",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for M0104 response timestamp": "errored",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for alarm timestamp": "errored",
+        "test/site/tlc/clock_spec.rb#Site::Tlc::Clock#is used for watchdog timestamp": "errored",
+        "test/site/tlc/input_spec.rb#Site::Tlc::Input#forcing is set with M0019": "errored",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#fixed time control can be activated with M0007": "errored",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#yellow flash can be activated with M0001": "errored",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#yellow flash affects all signal groups": "errored",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#dark mode can be activated with M0001": "errored",
+        "test/site/tlc/modes_spec.rb#Site::Tlc::Modes#can use yellow flash with a timeout of one minute": "errored",
+        "test/site/tlc/output_spec.rb#Site::Tlc::Output#forcing is set with M0020": "errored",
+        "test/site/tlc/traffic_situations_spec.rb#Site::Tlc::TrafficSituations#is set with M0003": "errored"
+      },
+      "log_artifact": "validator-tecsen-lasemaforica-cartesio-core-3.2.2-run-48770867345-1430-1.log",
+      "report_artifact": "compliance-tecsen-lasemaforica-cartesio-core-3.2.2-run-48770867345-1430-1.json",
+      "report_artifact_id": 16523512309,
+      "failures": [
+        {
+          "id": "test/site/core/aggregated_status_spec.rb:9",
+          "message": "describe Aggregated Status it can be requested test/site/core/aggregated_status_spec.rb:8\n\t✗ Connection ended (internal_failure) test/site/core/aggregated_status_spec.rb:9",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/core/aggregated_status_spec.rb",
+            "line": 9
+          },
+          "type": "Sus::Assertions::Assert"
+        },
+        {
+          "id": "test/site/core/disconnect_spec.rb:39",
+          "message": "describe Connection it is not closed if watchdogs are not received test/site/core/disconnect_spec.rb:32\n\t✗ Site disconnected unexpectedly: #<data RSMP::Result::Success value=:disconnected> test/site/core/disconnect_spec.rb:39",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/core/disconnect_spec.rb",
+            "line": 39
+          },
+          "type": "Sus::Assertions::Assert"
+        },
+        {
+          "id": "test/site/core/message_buffer_spec.rb:105",
+          "message": "describe Message Buffer it sends status updates timestamped during the communication outage test/site/core/message_buffer_spec.rb:97\n\t✗ Received StatusUpdate timestamped within window 2026-12-11 12:03:21.981..12:03:23.358 UTC test/site/core/message_buffer_spec.rb:105",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/core/message_buffer_spec.rb",
+            "line": 105
+          },
+          "type": "Sus::Assertions::Assert"
+        },
+        {
+          "id": "test/site/core/message_buffer_spec.rb:122",
+          "message": "describe Message Buffer it marks buffered status values as old for rsmp 3.2.0 and later test/site/core/message_buffer_spec.rb:119\n\t✗ Connection ended (internal_failure) test/site/core/message_buffer_spec.rb:122",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/core/message_buffer_spec.rb",
+            "line": 122
+          },
+          "type": "Sus::Assertions::Assert"
+        },
+        {
+          "id": "test/site/tlc/alarm_spec.rb:28",
+          "message": "describe Site::Tlc::Alarm it raises A0302 when input is activated test/site/tlc/alarm_spec.rb:27\n\t✗ Connection ended (internal_failure) test/site/tlc/alarm_spec.rb:28",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/tlc/alarm_spec.rb",
+            "line": 28
+          },
+          "type": "Sus::Assertions::Assert"
+        },
+        {
+          "id": "test/site/tlc/alarm_spec.rb:57",
+          "message": "describe Site::Tlc::Alarm it can acknowledge A0302 test/site/tlc/alarm_spec.rb:56\n\t✗ Connection ended (internal_failure) test/site/tlc/alarm_spec.rb:57",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/tlc/alarm_spec.rb",
+            "line": 57
+          },
+          "type": "Sus::Assertions::Assert"
+        },
+        {
+          "id": "test/site/tlc/alarm_spec.rb:115",
+          "message": "describe Site::Tlc::Alarm it can suspende and resume A0302 test/site/tlc/alarm_spec.rb:114\n\t✗ Cannot send Alarm: connection is disconnected test/site/tlc/alarm_spec.rb:115",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/tlc/alarm_spec.rb",
+            "line": 115
+          },
+          "type": "Sus::Assertions::Assert"
+        },
+        {
+          "id": "test/site/tlc/clock_spec.rb:20",
+          "message": "describe Site::Tlc::Clock it can be read with S0096 test/site/tlc/clock_spec.rb:19\n\t✗ Connection ended (internal_failure) test/site/tlc/clock_spec.rb:20",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/tlc/clock_spec.rb",
+            "line": 20
+          },
+          "type": "Sus::Assertions::Assert"
+        },
+        {
+          "id": "test/site/tlc/clock_spec.rb:32",
+          "message": "describe Site::Tlc::Clock it can be set with M0104 test/site/tlc/clock_spec.rb:31\n\t✗ Connection ended (internal_failure) test/site/tlc/clock_spec.rb:32",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/tlc/clock_spec.rb",
+            "line": 32
+          },
+          "type": "Sus::Assertions::Assert"
+        },
+        {
+          "id": "test/site/tlc/detector_logics_spec.rb:11",
+          "message": "describe Site::Tlc::DetectorLogics it list size is read with S0016 test/site/tlc/detector_logics_spec.rb:10\n\t✗ Connection ended (internal_failure) test/site/tlc/detector_logics_spec.rb:11",
+          "location": {
+            "path": "/opt/actions-runner/runner_cartesio/_work/rsmp_validator/rsmp_validator/test/site/tlc/detector_logics_spec.rb",
+            "line": 11
+          },
+          "type": "Sus::Assertions::Assert"
+        }
+      ],
+      "traffic": {
+        "received": {
+          "messages": 52681,
+          "bytes": 23902737,
+          "by_type": {
+            "Version": {
+              "count": 317,
+              "payload_bytes": 87586,
+              "min_payload_bytes": 273,
+              "max_payload_bytes": 278
+            },
+            "MessageAck": {
+              "count": 231,
+              "payload_bytes": 20328,
+              "min_payload_bytes": 88,
+              "max_payload_bytes": 88
+            },
+            "Watchdog": {
+              "count": 215,
+              "payload_bytes": 25800,
+              "min_payload_bytes": 120,
+              "max_payload_bytes": 120
+            },
+            "AggregatedStatus": {
+              "count": 112,
+              "payload_bytes": 29949,
+              "min_payload_bytes": 267,
+              "max_payload_bytes": 282
+            },
+            "Alarm": {
+              "count": 51805,
+              "payload_bytes": 23686116,
+              "min_payload_bytes": 286,
+              "max_payload_bytes": 511
+            },
+            "StatusUpdate": {
+              "count": 1,
+              "payload_bytes": 277,
+              "min_payload_bytes": 277,
+              "max_payload_bytes": 277
+            }
+          }
+        },
+        "sent": {
+          "messages": 52463,
+          "bytes": 4488544,
+          "by_type": {
+            "MessageAck": {
+              "count": 51305,
+              "payload_bytes": 4258315,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 108,
+              "payload_bytes": 15783,
+              "min_payload_bytes": 146,
+              "max_payload_bytes": 151
+            },
+            "Watchdog": {
+              "count": 108,
+              "payload_bytes": 12204,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusUnsubscribe": {
+              "count": 2,
+              "payload_bytes": 3646,
+              "min_payload_bytes": 172,
+              "max_payload_bytes": 3474
+            },
+            "AggregatedStatusRequest": {
+              "count": 1,
+              "payload_bytes": 136,
+              "min_payload_bytes": 136,
+              "max_payload_bytes": 136
+            },
+            "MessageNotAck": {
+              "count": 830,
+              "payload_bytes": 116200,
+              "min_payload_bytes": 140,
+              "max_payload_bytes": 140
+            },
+            "StatusSubscribe": {
+              "count": 10,
+              "payload_bytes": 1965,
+              "min_payload_bytes": 185,
+              "max_payload_bytes": 239
+            },
+            "CommandRequest": {
+              "count": 45,
+              "payload_bytes": 17252,
+              "min_payload_bytes": 136,
+              "max_payload_bytes": 521
+            },
+            "Alarm": {
+              "count": 2,
+              "payload_bytes": 343,
+              "min_payload_bytes": 171,
+              "max_payload_bytes": 172
+            },
+            "StatusRequest": {
+              "count": 52,
+              "payload_bytes": 10237,
+              "min_payload_bytes": 159,
+              "max_payload_bytes": 397
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.2.1"
+      }
+    }
+  ]
+}
