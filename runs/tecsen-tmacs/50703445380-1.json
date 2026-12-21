@@ -1,0 +1,3938 @@
+{
+  "target_id": "tecsen-tmacs",
+  "run_id": 50703445380,
+  "run_attempt": 1,
+  "run_url": "https://github.com/rsmp-nordic/rsmp_validator/actions/runs/50703445380",
+  "event": "schedule",
+  "started_at": "2026-12-21T00:50:01Z",
+  "completed_at": "2026-12-21T01:16:28Z",
+  "status": "passed",
+  "passed_cells": 42,
+  "total_cells": 42,
+  "cells": [
+    {
+      "core": "3.1.2",
+      "completed_at": "2026-12-21T00:52:35Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.1.2-sxl-1.0.13-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.1.2-sxl-1.0.13-run-50703445380-76-1.json",
+      "report_artifact_id": 17397661340,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 11,
+          "bytes": 1191,
+          "by_type": {
+            "MessageAck": {
+              "count": 6,
+              "payload_bytes": 498,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 3,
+              "payload_bytes": 456,
+              "min_payload_bytes": 152,
+              "max_payload_bytes": 152
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            }
+          }
+        },
+        "sent": {
+          "messages": 14,
+          "bytes": 2163,
+          "by_type": {
+            "Version": {
+              "count": 3,
+              "payload_bytes": 636,
+              "min_payload_bytes": 212,
+              "max_payload_bytes": 212
+            },
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 3,
+              "payload_bytes": 339,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 759,
+              "min_payload_bytes": 253,
+              "max_payload_bytes": 253
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.0.13"
+      }
+    },
+    {
+      "core": "3.1.2",
+      "completed_at": "2026-12-21T00:53:37Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.1.2-sxl-1.0.14-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.1.2-sxl-1.0.14-run-50703445380-76-1.json",
+      "report_artifact_id": 17396908396,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 8,
+          "bytes": 870,
+          "by_type": {
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 304,
+              "min_payload_bytes": 152,
+              "max_payload_bytes": 152
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            }
+          }
+        },
+        "sent": {
+          "messages": 12,
+          "bytes": 1866,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 424,
+              "min_payload_bytes": 212,
+              "max_payload_bytes": 212
+            },
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 3,
+              "payload_bytes": 339,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 759,
+              "min_payload_bytes": 253,
+              "max_payload_bytes": 253
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.0.14"
+      }
+    },
+    {
+      "core": "3.1.2",
+      "completed_at": "2026-12-21T00:54:39Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.1.2-sxl-1.0.15-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.1.2-sxl-1.0.15-run-50703445380-76-1.json",
+      "report_artifact_id": 17397815195,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 8,
+          "bytes": 870,
+          "by_type": {
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 304,
+              "min_payload_bytes": 152,
+              "max_payload_bytes": 152
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            }
+          }
+        },
+        "sent": {
+          "messages": 11,
+          "bytes": 1752,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 424,
+              "min_payload_bytes": 212,
+              "max_payload_bytes": 212
+            },
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 759,
+              "min_payload_bytes": 253,
+              "max_payload_bytes": 253
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.0.15"
+      }
+    },
+    {
+      "core": "3.1.2",
+      "completed_at": "2026-12-21T00:55:41Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.1.2-sxl-1.1.0-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.1.2-sxl-1.1.0-run-50703445380-76-1.json",
+      "report_artifact_id": 17397740877,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 8,
+          "bytes": 864,
+          "by_type": {
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 298,
+              "min_payload_bytes": 149,
+              "max_payload_bytes": 149
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            }
+          }
+        },
+        "sent": {
+          "messages": 11,
+          "bytes": 1748,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 420,
+              "min_payload_bytes": 210,
+              "max_payload_bytes": 210
+            },
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 759,
+              "min_payload_bytes": 253,
+              "max_payload_bytes": 253
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.1.0"
+      }
+    },
+    {
+      "core": "3.1.2",
+      "completed_at": "2026-12-21T00:56:43Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.1.2-sxl-1.2.0-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.1.2-sxl-1.2.0-run-50703445380-76-1.json",
+      "report_artifact_id": 17397611844,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 8,
+          "bytes": 864,
+          "by_type": {
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 298,
+              "min_payload_bytes": 149,
+              "max_payload_bytes": 149
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            }
+          }
+        },
+        "sent": {
+          "messages": 11,
+          "bytes": 1748,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 420,
+              "min_payload_bytes": 210,
+              "max_payload_bytes": 210
+            },
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 759,
+              "min_payload_bytes": 253,
+              "max_payload_bytes": 253
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.2.0"
+      }
+    },
+    {
+      "core": "3.1.2",
+      "completed_at": "2026-12-21T00:59:16Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.1.2-sxl-1.2.1-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.1.2-sxl-1.2.1-run-50703445380-76-1.json",
+      "report_artifact_id": 17397434382,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 8,
+          "bytes": 868,
+          "by_type": {
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 302,
+              "min_payload_bytes": 151,
+              "max_payload_bytes": 151
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            }
+          }
+        },
+        "sent": {
+          "messages": 11,
+          "bytes": 1748,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 420,
+              "min_payload_bytes": 210,
+              "max_payload_bytes": 210
+            },
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 759,
+              "min_payload_bytes": 253,
+              "max_payload_bytes": 253
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.2.1"
+      }
+    },
+    {
+      "core": "3.1.3",
+      "completed_at": "2026-12-21T00:59:44Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.1.3-sxl-1.0.13-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.1.3-sxl-1.0.13-run-50703445380-76-1.json",
+      "report_artifact_id": 17397263914,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 8,
+          "bytes": 870,
+          "by_type": {
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 304,
+              "min_payload_bytes": 152,
+              "max_payload_bytes": 152
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            }
+          }
+        },
+        "sent": {
+          "messages": 11,
+          "bytes": 1704,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 424,
+              "min_payload_bytes": 212,
+              "max_payload_bytes": 212
+            },
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.0.13"
+      }
+    },
+    {
+      "core": "3.1.3",
+      "completed_at": "2026-12-21T01:00:14Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.1.3-sxl-1.0.14-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.1.3-sxl-1.0.14-run-50703445380-76-1.json",
+      "report_artifact_id": 17397593463,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 8,
+          "bytes": 870,
+          "by_type": {
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 304,
+              "min_payload_bytes": 152,
+              "max_payload_bytes": 152
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            }
+          }
+        },
+        "sent": {
+          "messages": 11,
+          "bytes": 1704,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 424,
+              "min_payload_bytes": 212,
+              "max_payload_bytes": 212
+            },
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.0.14"
+      }
+    },
+    {
+      "core": "3.1.3",
+      "completed_at": "2026-12-21T01:00:43Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.1.3-sxl-1.0.15-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.1.3-sxl-1.0.15-run-50703445380-76-1.json",
+      "report_artifact_id": 17397588490,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 8,
+          "bytes": 870,
+          "by_type": {
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 304,
+              "min_payload_bytes": 152,
+              "max_payload_bytes": 152
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            }
+          }
+        },
+        "sent": {
+          "messages": 11,
+          "bytes": 1704,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 424,
+              "min_payload_bytes": 212,
+              "max_payload_bytes": 212
+            },
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.0.15"
+      }
+    },
+    {
+      "core": "3.1.3",
+      "completed_at": "2026-12-21T01:01:11Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.1.3-sxl-1.1.0-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.1.3-sxl-1.1.0-run-50703445380-76-1.json",
+      "report_artifact_id": 17397399867,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 8,
+          "bytes": 864,
+          "by_type": {
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 298,
+              "min_payload_bytes": 149,
+              "max_payload_bytes": 149
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            }
+          }
+        },
+        "sent": {
+          "messages": 11,
+          "bytes": 1700,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 420,
+              "min_payload_bytes": 210,
+              "max_payload_bytes": 210
+            },
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.1.0"
+      }
+    },
+    {
+      "core": "3.1.3",
+      "completed_at": "2026-12-21T01:01:39Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.1.3-sxl-1.2.0-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.1.3-sxl-1.2.0-run-50703445380-76-1.json",
+      "report_artifact_id": 17397129609,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 8,
+          "bytes": 864,
+          "by_type": {
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 298,
+              "min_payload_bytes": 149,
+              "max_payload_bytes": 149
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            }
+          }
+        },
+        "sent": {
+          "messages": 11,
+          "bytes": 1700,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 420,
+              "min_payload_bytes": 210,
+              "max_payload_bytes": 210
+            },
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.2.0"
+      }
+    },
+    {
+      "core": "3.1.3",
+      "completed_at": "2026-12-21T01:02:07Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.1.3-sxl-1.2.1-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.1.3-sxl-1.2.1-run-50703445380-76-1.json",
+      "report_artifact_id": 17397970967,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 8,
+          "bytes": 868,
+          "by_type": {
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 302,
+              "min_payload_bytes": 151,
+              "max_payload_bytes": 151
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            }
+          }
+        },
+        "sent": {
+          "messages": 11,
+          "bytes": 1700,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 420,
+              "min_payload_bytes": 210,
+              "max_payload_bytes": 210
+            },
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.2.1"
+      }
+    },
+    {
+      "core": "3.1.4",
+      "completed_at": "2026-12-21T01:02:36Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.1.4-sxl-1.0.13-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.1.4-sxl-1.0.13-run-50703445380-76-1.json",
+      "report_artifact_id": 17397573841,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1850,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 304,
+              "min_payload_bytes": 152,
+              "max_payload_bytes": 152
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 895,
+              "min_payload_bytes": 895,
+              "max_payload_bytes": 895
+            }
+          }
+        },
+        "sent": {
+          "messages": 12,
+          "bytes": 2137,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 424,
+              "min_payload_bytes": 212,
+              "max_payload_bytes": 212
+            },
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "MessageNotAck": {
+              "count": 1,
+              "payload_bytes": 432,
+              "min_payload_bytes": 432,
+              "max_payload_bytes": 432
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.0.13"
+      }
+    },
+    {
+      "core": "3.1.4",
+      "completed_at": "2026-12-21T01:03:05Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.1.4-sxl-1.0.14-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.1.4-sxl-1.0.14-run-50703445380-76-1.json",
+      "report_artifact_id": 17397503423,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1850,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 304,
+              "min_payload_bytes": 152,
+              "max_payload_bytes": 152
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 895,
+              "min_payload_bytes": 895,
+              "max_payload_bytes": 895
+            }
+          }
+        },
+        "sent": {
+          "messages": 12,
+          "bytes": 2137,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 424,
+              "min_payload_bytes": 212,
+              "max_payload_bytes": 212
+            },
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "MessageNotAck": {
+              "count": 1,
+              "payload_bytes": 432,
+              "min_payload_bytes": 432,
+              "max_payload_bytes": 432
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.0.14"
+      }
+    },
+    {
+      "core": "3.1.4",
+      "completed_at": "2026-12-21T01:03:35Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.1.4-sxl-1.0.15-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.1.4-sxl-1.0.15-run-50703445380-76-1.json",
+      "report_artifact_id": 17397622917,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1850,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 304,
+              "min_payload_bytes": 152,
+              "max_payload_bytes": 152
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 895,
+              "min_payload_bytes": 895,
+              "max_payload_bytes": 895
+            }
+          }
+        },
+        "sent": {
+          "messages": 12,
+          "bytes": 2137,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 424,
+              "min_payload_bytes": 212,
+              "max_payload_bytes": 212
+            },
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "MessageNotAck": {
+              "count": 1,
+              "payload_bytes": 432,
+              "min_payload_bytes": 432,
+              "max_payload_bytes": 432
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.0.15"
+      }
+    },
+    {
+      "core": "3.1.4",
+      "completed_at": "2026-12-21T01:04:05Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.1.4-sxl-1.1.0-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.1.4-sxl-1.1.0-run-50703445380-76-1.json",
+      "report_artifact_id": 17397882272,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1895,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 298,
+              "min_payload_bytes": 149,
+              "max_payload_bytes": 149
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 946,
+              "min_payload_bytes": 946,
+              "max_payload_bytes": 946
+            }
+          }
+        },
+        "sent": {
+          "messages": 12,
+          "bytes": 2154,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 420,
+              "min_payload_bytes": 210,
+              "max_payload_bytes": 210
+            },
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "MessageNotAck": {
+              "count": 1,
+              "payload_bytes": 453,
+              "min_payload_bytes": 453,
+              "max_payload_bytes": 453
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.1.0"
+      }
+    },
+    {
+      "core": "3.1.4",
+      "completed_at": "2026-12-21T01:04:34Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.1.4-sxl-1.2.0-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.1.4-sxl-1.2.0-run-50703445380-76-1.json",
+      "report_artifact_id": 17397976522,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1895,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 298,
+              "min_payload_bytes": 149,
+              "max_payload_bytes": 149
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 946,
+              "min_payload_bytes": 946,
+              "max_payload_bytes": 946
+            }
+          }
+        },
+        "sent": {
+          "messages": 12,
+          "bytes": 2154,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 420,
+              "min_payload_bytes": 210,
+              "max_payload_bytes": 210
+            },
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "MessageNotAck": {
+              "count": 1,
+              "payload_bytes": 453,
+              "min_payload_bytes": 453,
+              "max_payload_bytes": 453
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.2.0"
+      }
+    },
+    {
+      "core": "3.1.4",
+      "completed_at": "2026-12-21T01:05:04Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.1.4-sxl-1.2.1-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.1.4-sxl-1.2.1-run-50703445380-76-1.json",
+      "report_artifact_id": 17398330315,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1899,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 302,
+              "min_payload_bytes": 151,
+              "max_payload_bytes": 151
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 946,
+              "min_payload_bytes": 946,
+              "max_payload_bytes": 946
+            }
+          }
+        },
+        "sent": {
+          "messages": 12,
+          "bytes": 2154,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 420,
+              "min_payload_bytes": 210,
+              "max_payload_bytes": 210
+            },
+            "MessageAck": {
+              "count": 4,
+              "payload_bytes": 332,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "MessageNotAck": {
+              "count": 1,
+              "payload_bytes": 453,
+              "min_payload_bytes": 453,
+              "max_payload_bytes": 453
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.2.1"
+      }
+    },
+    {
+      "core": "3.1.5",
+      "completed_at": "2026-12-21T01:05:33Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.1.5-sxl-1.0.13-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.1.5-sxl-1.0.13-run-50703445380-76-1.json",
+      "report_artifact_id": 17397458561,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1850,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 304,
+              "min_payload_bytes": 152,
+              "max_payload_bytes": 152
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 895,
+              "min_payload_bytes": 895,
+              "max_payload_bytes": 895
+            }
+          }
+        },
+        "sent": {
+          "messages": 13,
+          "bytes": 2743,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 424,
+              "min_payload_bytes": 212,
+              "max_payload_bytes": 212
+            },
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "StatusUpdate": {
+              "count": 1,
+              "payload_bytes": 954,
+              "min_payload_bytes": 954,
+              "max_payload_bytes": 954
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.0.13"
+      }
+    },
+    {
+      "core": "3.1.5",
+      "completed_at": "2026-12-21T01:06:01Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.1.5-sxl-1.0.14-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.1.5-sxl-1.0.14-run-50703445380-76-1.json",
+      "report_artifact_id": 17397513222,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1850,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 304,
+              "min_payload_bytes": 152,
+              "max_payload_bytes": 152
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 895,
+              "min_payload_bytes": 895,
+              "max_payload_bytes": 895
+            }
+          }
+        },
+        "sent": {
+          "messages": 13,
+          "bytes": 2743,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 424,
+              "min_payload_bytes": 212,
+              "max_payload_bytes": 212
+            },
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "StatusUpdate": {
+              "count": 1,
+              "payload_bytes": 954,
+              "min_payload_bytes": 954,
+              "max_payload_bytes": 954
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.0.14"
+      }
+    },
+    {
+      "core": "3.1.5",
+      "completed_at": "2026-12-21T01:06:29Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.1.5-sxl-1.0.15-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.1.5-sxl-1.0.15-run-50703445380-76-1.json",
+      "report_artifact_id": 17398255688,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1850,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 304,
+              "min_payload_bytes": 152,
+              "max_payload_bytes": 152
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 895,
+              "min_payload_bytes": 895,
+              "max_payload_bytes": 895
+            }
+          }
+        },
+        "sent": {
+          "messages": 13,
+          "bytes": 2743,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 424,
+              "min_payload_bytes": 212,
+              "max_payload_bytes": 212
+            },
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "StatusUpdate": {
+              "count": 1,
+              "payload_bytes": 954,
+              "min_payload_bytes": 954,
+              "max_payload_bytes": 954
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.0.15"
+      }
+    },
+    {
+      "core": "3.1.5",
+      "completed_at": "2026-12-21T01:06:58Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.1.5-sxl-1.1.0-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.1.5-sxl-1.1.0-run-50703445380-76-1.json",
+      "report_artifact_id": 17397763595,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1895,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 298,
+              "min_payload_bytes": 149,
+              "max_payload_bytes": 149
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 946,
+              "min_payload_bytes": 946,
+              "max_payload_bytes": 946
+            }
+          }
+        },
+        "sent": {
+          "messages": 13,
+          "bytes": 2739,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 420,
+              "min_payload_bytes": 210,
+              "max_payload_bytes": 210
+            },
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "StatusUpdate": {
+              "count": 1,
+              "payload_bytes": 954,
+              "min_payload_bytes": 954,
+              "max_payload_bytes": 954
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.1.0"
+      }
+    },
+    {
+      "core": "3.1.5",
+      "completed_at": "2026-12-21T01:07:26Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.1.5-sxl-1.2.0-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.1.5-sxl-1.2.0-run-50703445380-76-1.json",
+      "report_artifact_id": 17398555325,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1895,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 298,
+              "min_payload_bytes": 149,
+              "max_payload_bytes": 149
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 946,
+              "min_payload_bytes": 946,
+              "max_payload_bytes": 946
+            }
+          }
+        },
+        "sent": {
+          "messages": 13,
+          "bytes": 2739,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 420,
+              "min_payload_bytes": 210,
+              "max_payload_bytes": 210
+            },
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "StatusUpdate": {
+              "count": 1,
+              "payload_bytes": 954,
+              "min_payload_bytes": 954,
+              "max_payload_bytes": 954
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.2.0"
+      }
+    },
+    {
+      "core": "3.1.5",
+      "completed_at": "2026-12-21T01:07:53Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.1.5-sxl-1.2.1-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.1.5-sxl-1.2.1-run-50703445380-76-1.json",
+      "report_artifact_id": 17398235934,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1899,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 302,
+              "min_payload_bytes": 151,
+              "max_payload_bytes": 151
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 946,
+              "min_payload_bytes": 946,
+              "max_payload_bytes": 946
+            }
+          }
+        },
+        "sent": {
+          "messages": 12,
+          "bytes": 1784,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 420,
+              "min_payload_bytes": 210,
+              "max_payload_bytes": 210
+            },
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.2.1"
+      }
+    },
+    {
+      "core": "3.2.0",
+      "completed_at": "2026-12-21T01:08:22Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.2.0-sxl-1.0.13-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.2.0-sxl-1.0.13-run-50703445380-76-1.json",
+      "report_artifact_id": 17397439035,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1846,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 300,
+              "min_payload_bytes": 150,
+              "max_payload_bytes": 150
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 895,
+              "min_payload_bytes": 895,
+              "max_payload_bytes": 895
+            }
+          }
+        },
+        "sent": {
+          "messages": 13,
+          "bytes": 2773,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 454,
+              "min_payload_bytes": 227,
+              "max_payload_bytes": 227
+            },
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "StatusUpdate": {
+              "count": 1,
+              "payload_bytes": 954,
+              "min_payload_bytes": 954,
+              "max_payload_bytes": 954
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.0.13"
+      }
+    },
+    {
+      "core": "3.2.0",
+      "completed_at": "2026-12-21T01:08:50Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.2.0-sxl-1.0.14-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.2.0-sxl-1.0.14-run-50703445380-76-1.json",
+      "report_artifact_id": 17398560310,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1846,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 300,
+              "min_payload_bytes": 150,
+              "max_payload_bytes": 150
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 895,
+              "min_payload_bytes": 895,
+              "max_payload_bytes": 895
+            }
+          }
+        },
+        "sent": {
+          "messages": 13,
+          "bytes": 2773,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 454,
+              "min_payload_bytes": 227,
+              "max_payload_bytes": 227
+            },
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "StatusUpdate": {
+              "count": 1,
+              "payload_bytes": 954,
+              "min_payload_bytes": 954,
+              "max_payload_bytes": 954
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.0.14"
+      }
+    },
+    {
+      "core": "3.2.0",
+      "completed_at": "2026-12-21T01:09:22Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.2.0-sxl-1.0.15-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.2.0-sxl-1.0.15-run-50703445380-76-1.json",
+      "report_artifact_id": 17397743240,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1846,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 300,
+              "min_payload_bytes": 150,
+              "max_payload_bytes": 150
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 895,
+              "min_payload_bytes": 895,
+              "max_payload_bytes": 895
+            }
+          }
+        },
+        "sent": {
+          "messages": 13,
+          "bytes": 2773,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 454,
+              "min_payload_bytes": 227,
+              "max_payload_bytes": 227
+            },
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "StatusUpdate": {
+              "count": 1,
+              "payload_bytes": 954,
+              "min_payload_bytes": 954,
+              "max_payload_bytes": 954
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.0.15"
+      }
+    },
+    {
+      "core": "3.2.0",
+      "completed_at": "2026-12-21T01:09:51Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.2.0-sxl-1.1.0-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.2.0-sxl-1.1.0-run-50703445380-76-1.json",
+      "report_artifact_id": 17397764176,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1891,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 294,
+              "min_payload_bytes": 147,
+              "max_payload_bytes": 147
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 946,
+              "min_payload_bytes": 946,
+              "max_payload_bytes": 946
+            }
+          }
+        },
+        "sent": {
+          "messages": 13,
+          "bytes": 2818,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 450,
+              "min_payload_bytes": 225,
+              "max_payload_bytes": 225
+            },
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "StatusUpdate": {
+              "count": 1,
+              "payload_bytes": 1003,
+              "min_payload_bytes": 1003,
+              "max_payload_bytes": 1003
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.1.0"
+      }
+    },
+    {
+      "core": "3.2.0",
+      "completed_at": "2026-12-21T01:10:20Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.2.0-sxl-1.2.0-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.2.0-sxl-1.2.0-run-50703445380-76-1.json",
+      "report_artifact_id": 17398655217,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1891,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 294,
+              "min_payload_bytes": 147,
+              "max_payload_bytes": 147
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 946,
+              "min_payload_bytes": 946,
+              "max_payload_bytes": 946
+            }
+          }
+        },
+        "sent": {
+          "messages": 13,
+          "bytes": 2818,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 450,
+              "min_payload_bytes": 225,
+              "max_payload_bytes": 225
+            },
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "StatusUpdate": {
+              "count": 1,
+              "payload_bytes": 1003,
+              "min_payload_bytes": 1003,
+              "max_payload_bytes": 1003
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.2.0"
+      }
+    },
+    {
+      "core": "3.2.0",
+      "completed_at": "2026-12-21T01:10:49Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.2.0-sxl-1.2.1-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.2.0-sxl-1.2.1-run-50703445380-76-1.json",
+      "report_artifact_id": 17397847561,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1895,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 298,
+              "min_payload_bytes": 149,
+              "max_payload_bytes": 149
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 946,
+              "min_payload_bytes": 946,
+              "max_payload_bytes": 946
+            }
+          }
+        },
+        "sent": {
+          "messages": 13,
+          "bytes": 2818,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 450,
+              "min_payload_bytes": 225,
+              "max_payload_bytes": 225
+            },
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "StatusUpdate": {
+              "count": 1,
+              "payload_bytes": 1003,
+              "min_payload_bytes": 1003,
+              "max_payload_bytes": 1003
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.2.1"
+      }
+    },
+    {
+      "core": "3.2.1",
+      "completed_at": "2026-12-21T01:11:16Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.2.1-sxl-1.0.13-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.2.1-sxl-1.0.13-run-50703445380-76-1.json",
+      "report_artifact_id": 17398326593,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1850,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 304,
+              "min_payload_bytes": 152,
+              "max_payload_bytes": 152
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 895,
+              "min_payload_bytes": 895,
+              "max_payload_bytes": 895
+            }
+          }
+        },
+        "sent": {
+          "messages": 13,
+          "bytes": 2743,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 424,
+              "min_payload_bytes": 212,
+              "max_payload_bytes": 212
+            },
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "StatusUpdate": {
+              "count": 1,
+              "payload_bytes": 954,
+              "min_payload_bytes": 954,
+              "max_payload_bytes": 954
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.0.13"
+      }
+    },
+    {
+      "core": "3.2.1",
+      "completed_at": "2026-12-21T01:11:45Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.2.1-sxl-1.0.14-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.2.1-sxl-1.0.14-run-50703445380-76-1.json",
+      "report_artifact_id": 17398137916,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1850,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 304,
+              "min_payload_bytes": 152,
+              "max_payload_bytes": 152
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 895,
+              "min_payload_bytes": 895,
+              "max_payload_bytes": 895
+            }
+          }
+        },
+        "sent": {
+          "messages": 13,
+          "bytes": 2743,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 424,
+              "min_payload_bytes": 212,
+              "max_payload_bytes": 212
+            },
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "StatusUpdate": {
+              "count": 1,
+              "payload_bytes": 954,
+              "min_payload_bytes": 954,
+              "max_payload_bytes": 954
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.0.14"
+      }
+    },
+    {
+      "core": "3.2.1",
+      "completed_at": "2026-12-21T01:12:14Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.2.1-sxl-1.0.15-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.2.1-sxl-1.0.15-run-50703445380-76-1.json",
+      "report_artifact_id": 17398103120,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1850,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 304,
+              "min_payload_bytes": 152,
+              "max_payload_bytes": 152
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 895,
+              "min_payload_bytes": 895,
+              "max_payload_bytes": 895
+            }
+          }
+        },
+        "sent": {
+          "messages": 13,
+          "bytes": 2743,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 424,
+              "min_payload_bytes": 212,
+              "max_payload_bytes": 212
+            },
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "StatusUpdate": {
+              "count": 1,
+              "payload_bytes": 954,
+              "min_payload_bytes": 954,
+              "max_payload_bytes": 954
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.0.15"
+      }
+    },
+    {
+      "core": "3.2.1",
+      "completed_at": "2026-12-21T01:12:43Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.2.1-sxl-1.1.0-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.2.1-sxl-1.1.0-run-50703445380-76-1.json",
+      "report_artifact_id": 17397728808,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1895,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 298,
+              "min_payload_bytes": 149,
+              "max_payload_bytes": 149
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 946,
+              "min_payload_bytes": 946,
+              "max_payload_bytes": 946
+            }
+          }
+        },
+        "sent": {
+          "messages": 13,
+          "bytes": 2788,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 420,
+              "min_payload_bytes": 210,
+              "max_payload_bytes": 210
+            },
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "StatusUpdate": {
+              "count": 1,
+              "payload_bytes": 1003,
+              "min_payload_bytes": 1003,
+              "max_payload_bytes": 1003
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.1.0"
+      }
+    },
+    {
+      "core": "3.2.1",
+      "completed_at": "2026-12-21T01:13:11Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.2.1-sxl-1.2.0-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.2.1-sxl-1.2.0-run-50703445380-76-1.json",
+      "report_artifact_id": 17397962391,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1895,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 298,
+              "min_payload_bytes": 149,
+              "max_payload_bytes": 149
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 946,
+              "min_payload_bytes": 946,
+              "max_payload_bytes": 946
+            }
+          }
+        },
+        "sent": {
+          "messages": 13,
+          "bytes": 2788,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 420,
+              "min_payload_bytes": 210,
+              "max_payload_bytes": 210
+            },
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "StatusUpdate": {
+              "count": 1,
+              "payload_bytes": 1003,
+              "min_payload_bytes": 1003,
+              "max_payload_bytes": 1003
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.2.0"
+      }
+    },
+    {
+      "core": "3.2.1",
+      "completed_at": "2026-12-21T01:13:39Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.2.1-sxl-1.2.1-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.2.1-sxl-1.2.1-run-50703445380-76-1.json",
+      "report_artifact_id": 17398087186,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1899,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 302,
+              "min_payload_bytes": 151,
+              "max_payload_bytes": 151
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 946,
+              "min_payload_bytes": 946,
+              "max_payload_bytes": 946
+            }
+          }
+        },
+        "sent": {
+          "messages": 13,
+          "bytes": 2788,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 420,
+              "min_payload_bytes": 210,
+              "max_payload_bytes": 210
+            },
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "StatusUpdate": {
+              "count": 1,
+              "payload_bytes": 1003,
+              "min_payload_bytes": 1003,
+              "max_payload_bytes": 1003
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.2.1"
+      }
+    },
+    {
+      "core": "3.2.2",
+      "completed_at": "2026-12-21T01:14:07Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.2.2-sxl-1.0.13-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.2.2-sxl-1.0.13-run-50703445380-76-1.json",
+      "report_artifact_id": 17397584174,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1850,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 304,
+              "min_payload_bytes": 152,
+              "max_payload_bytes": 152
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 895,
+              "min_payload_bytes": 895,
+              "max_payload_bytes": 895
+            }
+          }
+        },
+        "sent": {
+          "messages": 13,
+          "bytes": 2743,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 424,
+              "min_payload_bytes": 212,
+              "max_payload_bytes": 212
+            },
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "StatusUpdate": {
+              "count": 1,
+              "payload_bytes": 954,
+              "min_payload_bytes": 954,
+              "max_payload_bytes": 954
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.0.13"
+      }
+    },
+    {
+      "core": "3.2.2",
+      "completed_at": "2026-12-21T01:14:35Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.2.2-sxl-1.0.14-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.2.2-sxl-1.0.14-run-50703445380-76-1.json",
+      "report_artifact_id": 17398386607,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1850,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 304,
+              "min_payload_bytes": 152,
+              "max_payload_bytes": 152
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 895,
+              "min_payload_bytes": 895,
+              "max_payload_bytes": 895
+            }
+          }
+        },
+        "sent": {
+          "messages": 13,
+          "bytes": 2743,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 424,
+              "min_payload_bytes": 212,
+              "max_payload_bytes": 212
+            },
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "StatusUpdate": {
+              "count": 1,
+              "payload_bytes": 954,
+              "min_payload_bytes": 954,
+              "max_payload_bytes": 954
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.0.14"
+      }
+    },
+    {
+      "core": "3.2.2",
+      "completed_at": "2026-12-21T01:15:03Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.2.2-sxl-1.0.15-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.2.2-sxl-1.0.15-run-50703445380-76-1.json",
+      "report_artifact_id": 17398098641,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1850,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 304,
+              "min_payload_bytes": 152,
+              "max_payload_bytes": 152
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 895,
+              "min_payload_bytes": 895,
+              "max_payload_bytes": 895
+            }
+          }
+        },
+        "sent": {
+          "messages": 13,
+          "bytes": 2743,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 424,
+              "min_payload_bytes": 212,
+              "max_payload_bytes": 212
+            },
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "StatusUpdate": {
+              "count": 1,
+              "payload_bytes": 954,
+              "min_payload_bytes": 954,
+              "max_payload_bytes": 954
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.0.15"
+      }
+    },
+    {
+      "core": "3.2.2",
+      "completed_at": "2026-12-21T01:15:32Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.2.2-sxl-1.1.0-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.2.2-sxl-1.1.0-run-50703445380-76-1.json",
+      "report_artifact_id": 17398103752,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1895,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 298,
+              "min_payload_bytes": 149,
+              "max_payload_bytes": 149
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 946,
+              "min_payload_bytes": 946,
+              "max_payload_bytes": 946
+            }
+          }
+        },
+        "sent": {
+          "messages": 13,
+          "bytes": 2788,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 420,
+              "min_payload_bytes": 210,
+              "max_payload_bytes": 210
+            },
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "StatusUpdate": {
+              "count": 1,
+              "payload_bytes": 1003,
+              "min_payload_bytes": 1003,
+              "max_payload_bytes": 1003
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.1.0"
+      }
+    },
+    {
+      "core": "3.2.2",
+      "completed_at": "2026-12-21T01:16:00Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.2.2-sxl-1.2.0-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.2.2-sxl-1.2.0-run-50703445380-76-1.json",
+      "report_artifact_id": 17397919497,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1895,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 298,
+              "min_payload_bytes": 149,
+              "max_payload_bytes": 149
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 946,
+              "min_payload_bytes": 946,
+              "max_payload_bytes": 946
+            }
+          }
+        },
+        "sent": {
+          "messages": 13,
+          "bytes": 2788,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 420,
+              "min_payload_bytes": 210,
+              "max_payload_bytes": 210
+            },
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "StatusUpdate": {
+              "count": 1,
+              "payload_bytes": 1003,
+              "min_payload_bytes": 1003,
+              "max_payload_bytes": 1003
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.2.0"
+      }
+    },
+    {
+      "core": "3.2.2",
+      "completed_at": "2026-12-21T01:16:28Z",
+      "status": "passed",
+      "test_count": 18,
+      "passed_count": 10,
+      "skipped_count": 8,
+      "failed_count": 0,
+      "errored_count": 0,
+      "test_outcomes": {
+        "test/supervisor/aggregated_status_spec.rb#Supervisor#Aggregated Status#receives aggregated status": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.2": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.3": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.4": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.1.5": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.0": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.1": "skipped",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.2.2": "passed",
+        "test/supervisor/connect_spec.rb#Supervisor#Connection Sequence#exchanges correct connection sequence of rsmp version 3.3.0": "skipped"
+      },
+      "log_artifact": "validator-tecsen-tmacs-core-3.2.2-sxl-1.2.1-run-50703445380-76-1.log",
+      "report_artifact": "compliance-tecsen-tmacs-core-3.2.2-sxl-1.2.1-run-50703445380-76-1.json",
+      "report_artifact_id": 17398352446,
+      "failures": [],
+      "traffic": {
+        "received": {
+          "messages": 10,
+          "bytes": 1899,
+          "by_type": {
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Version": {
+              "count": 2,
+              "payload_bytes": 302,
+              "min_payload_bytes": 151,
+              "max_payload_bytes": 151
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "StatusSubscribe": {
+              "count": 1,
+              "payload_bytes": 946,
+              "min_payload_bytes": 946,
+              "max_payload_bytes": 946
+            }
+          }
+        },
+        "sent": {
+          "messages": 13,
+          "bytes": 2788,
+          "by_type": {
+            "Version": {
+              "count": 2,
+              "payload_bytes": 420,
+              "min_payload_bytes": 210,
+              "max_payload_bytes": 210
+            },
+            "MessageAck": {
+              "count": 5,
+              "payload_bytes": 415,
+              "min_payload_bytes": 83,
+              "max_payload_bytes": 83
+            },
+            "Watchdog": {
+              "count": 2,
+              "payload_bytes": 226,
+              "min_payload_bytes": 113,
+              "max_payload_bytes": 113
+            },
+            "AggregatedStatus": {
+              "count": 3,
+              "payload_bytes": 711,
+              "min_payload_bytes": 237,
+              "max_payload_bytes": 237
+            },
+            "StatusUpdate": {
+              "count": 1,
+              "payload_bytes": 1003,
+              "min_payload_bytes": 1003,
+              "max_payload_bytes": 1003
+            }
+          }
+        }
+      },
+      "sxls": {
+        "tlc": "1.2.1"
+      }
+    }
+  ]
+}
