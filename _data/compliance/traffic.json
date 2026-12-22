@@ -1,5 +1,362 @@
 [
   {
+    "from": "2026-12-21T16:42:13Z",
+    "to": "2026-12-22T14:50:34Z",
+    "groups": {
+      "all": {
+        "reports": 287,
+        "measured": 287,
+        "tests_run": 14210,
+        "by_type": {
+          "MessageAck": {
+            "sent": {
+              "count": 87609,
+              "payload_bytes": 7271547
+            },
+            "received": {
+              "count": 57882,
+              "payload_bytes": 5273512
+            }
+          },
+          "Version": {
+            "sent": {
+              "count": 1336,
+              "payload_bytes": 224340
+            },
+            "received": {
+              "count": 1406,
+              "payload_bytes": 491381
+            }
+          },
+          "Watchdog": {
+            "sent": {
+              "count": 13196,
+              "payload_bytes": 1491148
+            },
+            "received": {
+              "count": 18275,
+              "payload_bytes": 2168939
+            }
+          },
+          "StatusUnsubscribe": {
+            "sent": {
+              "count": 10803,
+              "payload_bytes": 2418861
+            }
+          },
+          "AggregatedStatusRequest": {
+            "sent": {
+              "count": 198,
+              "payload_bytes": 26500
+            }
+          },
+          "StatusSubscribe": {
+            "sent": {
+              "count": 10803,
+              "payload_bytes": 2225752
+            },
+            "received": {
+              "count": 30,
+              "payload_bytes": 27615
+            }
+          },
+          "CommandRequest": {
+            "sent": {
+              "count": 13403,
+              "payload_bytes": 4942670
+            }
+          },
+          "Alarm": {
+            "sent": {
+              "count": 825,
+              "payload_bytes": 147475
+            },
+            "received": {
+              "count": 28158,
+              "payload_bytes": 12615914
+            }
+          },
+          "StatusRequest": {
+            "sent": {
+              "count": 8205,
+              "payload_bytes": 1615332
+            }
+          },
+          "AggregatedStatus": {
+            "received": {
+              "count": 3667,
+              "payload_bytes": 1310877
+            },
+            "sent": {
+              "count": 366,
+              "payload_bytes": 84680
+            }
+          },
+          "StatusUpdate": {
+            "received": {
+              "count": 16248,
+              "payload_bytes": 8194051
+            },
+            "sent": {
+              "count": 24,
+              "payload_bytes": 23337
+            }
+          },
+          "CommandResponse": {
+            "received": {
+              "count": 12848,
+              "payload_bytes": 7050676
+            }
+          },
+          "StatusResponse": {
+            "received": {
+              "count": 7875,
+              "payload_bytes": 3517126
+            }
+          },
+          "MessageNotAck": {
+            "received": {
+              "count": 886,
+              "payload_bytes": 137663
+            },
+            "sent": {
+              "count": 96,
+              "payload_bytes": 17089
+            }
+          },
+          "ComponentList": {
+            "received": {
+              "count": 88,
+              "payload_bytes": 42064
+            },
+            "sent": {
+              "count": 20,
+              "payload_bytes": 7440
+            }
+          }
+        },
+        "total": {
+          "sent": {
+            "count": 146884,
+            "payload_bytes": 20496171
+          },
+          "received": {
+            "count": 147363,
+            "payload_bytes": 40829818
+          }
+        }
+      },
+      "site": {
+        "reports": 165,
+        "measured": 165,
+        "tests_run": 13966,
+        "by_type": {
+          "MessageAck": {
+            "sent": {
+              "count": 87096,
+              "payload_bytes": 7228968
+            },
+            "received": {
+              "count": 57219,
+              "payload_bytes": 5218483
+            }
+          },
+          "Version": {
+            "sent": {
+              "count": 1091,
+              "payload_bytes": 172358
+            },
+            "received": {
+              "count": 1161,
+              "payload_bytes": 436402
+            }
+          },
+          "Watchdog": {
+            "sent": {
+              "count": 12950,
+              "payload_bytes": 1463350
+            },
+            "received": {
+              "count": 18031,
+              "payload_bytes": 2141367
+            }
+          },
+          "StatusUnsubscribe": {
+            "sent": {
+              "count": 10803,
+              "payload_bytes": 2418861
+            }
+          },
+          "AggregatedStatusRequest": {
+            "sent": {
+              "count": 198,
+              "payload_bytes": 26500
+            }
+          },
+          "StatusSubscribe": {
+            "sent": {
+              "count": 10803,
+              "payload_bytes": 2225752
+            }
+          },
+          "CommandRequest": {
+            "sent": {
+              "count": 13403,
+              "payload_bytes": 4942670
+            }
+          },
+          "Alarm": {
+            "sent": {
+              "count": 825,
+              "payload_bytes": 147475
+            },
+            "received": {
+              "count": 28158,
+              "payload_bytes": 12615914
+            }
+          },
+          "StatusRequest": {
+            "sent": {
+              "count": 8205,
+              "payload_bytes": 1615332
+            }
+          },
+          "AggregatedStatus": {
+            "received": {
+              "count": 3667,
+              "payload_bytes": 1310877
+            }
+          },
+          "StatusUpdate": {
+            "received": {
+              "count": 16248,
+              "payload_bytes": 8194051
+            }
+          },
+          "CommandResponse": {
+            "received": {
+              "count": 12848,
+              "payload_bytes": 7050676
+            }
+          },
+          "StatusResponse": {
+            "received": {
+              "count": 7875,
+              "payload_bytes": 3517126
+            }
+          },
+          "MessageNotAck": {
+            "received": {
+              "count": 886,
+              "payload_bytes": 137663
+            },
+            "sent": {
+              "count": 90,
+              "payload_bytes": 14434
+            }
+          },
+          "ComponentList": {
+            "received": {
+              "count": 88,
+              "payload_bytes": 42064
+            }
+          }
+        },
+        "total": {
+          "sent": {
+            "count": 145464,
+            "payload_bytes": 20255700
+          },
+          "received": {
+            "count": 146181,
+            "payload_bytes": 40664623
+          }
+        }
+      },
+      "supervisor": {
+        "reports": 122,
+        "measured": 122,
+        "tests_run": 244,
+        "by_type": {
+          "Version": {
+            "sent": {
+              "count": 245,
+              "payload_bytes": 51982
+            },
+            "received": {
+              "count": 245,
+              "payload_bytes": 54979
+            }
+          },
+          "MessageAck": {
+            "sent": {
+              "count": 513,
+              "payload_bytes": 42579
+            },
+            "received": {
+              "count": 663,
+              "payload_bytes": 55029
+            }
+          },
+          "Watchdog": {
+            "sent": {
+              "count": 246,
+              "payload_bytes": 27798
+            },
+            "received": {
+              "count": 244,
+              "payload_bytes": 27572
+            }
+          },
+          "AggregatedStatus": {
+            "sent": {
+              "count": 366,
+              "payload_bytes": 84680
+            }
+          },
+          "ComponentList": {
+            "sent": {
+              "count": 20,
+              "payload_bytes": 7440
+            }
+          },
+          "MessageNotAck": {
+            "sent": {
+              "count": 6,
+              "payload_bytes": 2655
+            }
+          },
+          "StatusSubscribe": {
+            "received": {
+              "count": 30,
+              "payload_bytes": 27615
+            }
+          },
+          "StatusUpdate": {
+            "sent": {
+              "count": 24,
+              "payload_bytes": 23337
+            }
+          }
+        },
+        "total": {
+          "sent": {
+            "count": 1420,
+            "payload_bytes": 240471
+          },
+          "received": {
+            "count": 1182,
+            "payload_bytes": 165195
+          }
+        }
+      }
+    },
+    "collection_times": [
+      "2026-12-21T16:42:13Z",
+      "2026-12-22T14:50:34Z"
+    ]
+  },
+  {
     "from": "2026-12-20T13:05:19Z",
     "to": "2026-12-21T16:42:13Z",
     "groups": {
@@ -350,11 +707,7 @@
           }
         }
       }
-    },
-    "collection_times": [
-      "2026-12-20T13:05:19Z",
-      "2026-12-21T16:42:13Z"
-    ]
+    }
   },
   {
     "from": "2026-12-19T12:58:51Z",
@@ -2116,359 +2469,6 @@
           "received": {
             "count": 2359,
             "payload_bytes": 329912
-          }
-        }
-      }
-    }
-  },
-  {
-    "from": "2026-12-13T22:40:49Z",
-    "to": "2026-12-15T03:18:02Z",
-    "groups": {
-      "all": {
-        "reports": 295,
-        "measured": 295,
-        "tests_run": 14995,
-        "by_type": {
-          "MessageAck": {
-            "sent": {
-              "count": 91094,
-              "payload_bytes": 7560802
-            },
-            "received": {
-              "count": 60395,
-              "payload_bytes": 5483437
-            }
-          },
-          "Version": {
-            "sent": {
-              "count": 1394,
-              "payload_bytes": 233350
-            },
-            "received": {
-              "count": 1464,
-              "payload_bytes": 506508
-            }
-          },
-          "Watchdog": {
-            "sent": {
-              "count": 13219,
-              "payload_bytes": 1493747
-            },
-            "received": {
-              "count": 18433,
-              "payload_bytes": 2186942
-            }
-          },
-          "StatusUnsubscribe": {
-            "sent": {
-              "count": 11390,
-              "payload_bytes": 2556171
-            }
-          },
-          "AggregatedStatusRequest": {
-            "sent": {
-              "count": 208,
-              "payload_bytes": 27900
-            }
-          },
-          "StatusSubscribe": {
-            "sent": {
-              "count": 11391,
-              "payload_bytes": 2350671
-            },
-            "received": {
-              "count": 30,
-              "payload_bytes": 27615
-            }
-          },
-          "CommandRequest": {
-            "sent": {
-              "count": 14209,
-              "payload_bytes": 5242503
-            }
-          },
-          "Alarm": {
-            "sent": {
-              "count": 865,
-              "payload_bytes": 154802
-            },
-            "received": {
-              "count": 29003,
-              "payload_bytes": 12987421
-            }
-          },
-          "StatusRequest": {
-            "sent": {
-              "count": 8671,
-              "payload_bytes": 1709928
-            }
-          },
-          "AggregatedStatus": {
-            "received": {
-              "count": 3769,
-              "payload_bytes": 1335449
-            },
-            "sent": {
-              "count": 366,
-              "payload_bytes": 84680
-            }
-          },
-          "StatusUpdate": {
-            "received": {
-              "count": 17351,
-              "payload_bytes": 8560351
-            },
-            "sent": {
-              "count": 24,
-              "payload_bytes": 23337
-            }
-          },
-          "CommandResponse": {
-            "received": {
-              "count": 13622,
-              "payload_bytes": 7365139
-            }
-          },
-          "StatusResponse": {
-            "received": {
-              "count": 8327,
-              "payload_bytes": 3697653
-            }
-          },
-          "MessageNotAck": {
-            "received": {
-              "count": 934,
-              "payload_bytes": 143219
-            },
-            "sent": {
-              "count": 96,
-              "payload_bytes": 17089
-            }
-          },
-          "ComponentList": {
-            "received": {
-              "count": 88,
-              "payload_bytes": 42064
-            },
-            "sent": {
-              "count": 20,
-              "payload_bytes": 7440
-            }
-          }
-        },
-        "total": {
-          "sent": {
-            "count": 152947,
-            "payload_bytes": 21462420
-          },
-          "received": {
-            "count": 153416,
-            "payload_bytes": 42335798
-          }
-        }
-      },
-      "site": {
-        "reports": 173,
-        "measured": 173,
-        "tests_run": 14751,
-        "by_type": {
-          "MessageAck": {
-            "sent": {
-              "count": 90581,
-              "payload_bytes": 7518223
-            },
-            "received": {
-              "count": 59732,
-              "payload_bytes": 5428408
-            }
-          },
-          "Version": {
-            "sent": {
-              "count": 1149,
-              "payload_bytes": 181366
-            },
-            "received": {
-              "count": 1219,
-              "payload_bytes": 451526
-            }
-          },
-          "Watchdog": {
-            "sent": {
-              "count": 12973,
-              "payload_bytes": 1465949
-            },
-            "received": {
-              "count": 18189,
-              "payload_bytes": 2159370
-            }
-          },
-          "StatusUnsubscribe": {
-            "sent": {
-              "count": 11390,
-              "payload_bytes": 2556171
-            }
-          },
-          "AggregatedStatusRequest": {
-            "sent": {
-              "count": 208,
-              "payload_bytes": 27900
-            }
-          },
-          "StatusSubscribe": {
-            "sent": {
-              "count": 11391,
-              "payload_bytes": 2350671
-            }
-          },
-          "CommandRequest": {
-            "sent": {
-              "count": 14209,
-              "payload_bytes": 5242503
-            }
-          },
-          "Alarm": {
-            "sent": {
-              "count": 865,
-              "payload_bytes": 154802
-            },
-            "received": {
-              "count": 29003,
-              "payload_bytes": 12987421
-            }
-          },
-          "StatusRequest": {
-            "sent": {
-              "count": 8671,
-              "payload_bytes": 1709928
-            }
-          },
-          "AggregatedStatus": {
-            "received": {
-              "count": 3769,
-              "payload_bytes": 1335449
-            }
-          },
-          "StatusUpdate": {
-            "received": {
-              "count": 17351,
-              "payload_bytes": 8560351
-            }
-          },
-          "CommandResponse": {
-            "received": {
-              "count": 13622,
-              "payload_bytes": 7365139
-            }
-          },
-          "StatusResponse": {
-            "received": {
-              "count": 8327,
-              "payload_bytes": 3697653
-            }
-          },
-          "MessageNotAck": {
-            "received": {
-              "count": 934,
-              "payload_bytes": 143219
-            },
-            "sent": {
-              "count": 90,
-              "payload_bytes": 14434
-            }
-          },
-          "ComponentList": {
-            "received": {
-              "count": 88,
-              "payload_bytes": 42064
-            }
-          }
-        },
-        "total": {
-          "sent": {
-            "count": 151527,
-            "payload_bytes": 21221947
-          },
-          "received": {
-            "count": 152234,
-            "payload_bytes": 42170600
-          }
-        }
-      },
-      "supervisor": {
-        "reports": 122,
-        "measured": 122,
-        "tests_run": 244,
-        "by_type": {
-          "Version": {
-            "sent": {
-              "count": 245,
-              "payload_bytes": 51984
-            },
-            "received": {
-              "count": 245,
-              "payload_bytes": 54982
-            }
-          },
-          "MessageAck": {
-            "sent": {
-              "count": 513,
-              "payload_bytes": 42579
-            },
-            "received": {
-              "count": 663,
-              "payload_bytes": 55029
-            }
-          },
-          "Watchdog": {
-            "sent": {
-              "count": 246,
-              "payload_bytes": 27798
-            },
-            "received": {
-              "count": 244,
-              "payload_bytes": 27572
-            }
-          },
-          "AggregatedStatus": {
-            "sent": {
-              "count": 366,
-              "payload_bytes": 84680
-            }
-          },
-          "ComponentList": {
-            "sent": {
-              "count": 20,
-              "payload_bytes": 7440
-            }
-          },
-          "MessageNotAck": {
-            "sent": {
-              "count": 6,
-              "payload_bytes": 2655
-            }
-          },
-          "StatusSubscribe": {
-            "received": {
-              "count": 30,
-              "payload_bytes": 27615
-            }
-          },
-          "StatusUpdate": {
-            "sent": {
-              "count": 24,
-              "payload_bytes": 23337
-            }
-          }
-        },
-        "total": {
-          "sent": {
-            "count": 1420,
-            "payload_bytes": 240473
-          },
-          "received": {
-            "count": 1182,
-            "payload_bytes": 165198
           }
         }
       }
